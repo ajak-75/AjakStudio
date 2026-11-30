@@ -87,7 +87,7 @@ export default async function MediaPage({ params }: { params: Promise<{ locale: 
                       <p className="font-sans text-[0.8125rem] text-graphite">{channel.account}</p>
                     </div>
                     <div className="col-span-6 md:col-span-2">
-                      <p className="whitespace-nowrap font-sans text-[0.6875rem] uppercase tracking-[0.1em] text-muted">
+                      <p className="font-sans text-[0.6875rem] uppercase tracking-[0.1em] text-muted xl:whitespace-nowrap">
                         {channel.languages.map((code) => code.toUpperCase()).join(" · ")}
                       </p>
                     </div>

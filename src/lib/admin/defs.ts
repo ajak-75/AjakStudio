@@ -127,8 +127,8 @@ export const entityDefs: Record<string, EntityDef> = {
     eyebrow: "MENU 03 · MEDIA CHANNELS",
     title: bi("SNS 채널", "SNS channels"),
     description: bi(
-      "여덟 개 채널의 주소·프로필·국가·언어·분야·상태를 관리합니다. 새 플랫폼도 추가할 수 있습니다.",
-      "Address, profile, region, language, field and status for all eight channels — plus any new platform.",
+      "채널의 주소·프로필·국가·언어·분야·상태를 관리합니다. 새 플랫폼도 추가할 수 있습니다.",
+      "Address, profile, region, language, field and status for every channel — plus any new platform.",
     ),
     primary: "platform",
     searchKeys: ["platform", "account", "handle", "url"],

@@ -302,10 +302,10 @@ export const games = [
 ] as const;
 
 /**
- * Ten external channels in two shelves — five at home in Korea under 단짠살림
- * and KFN, five abroad under KOMI's Unnie and AjakStudio. A URL appears only
- * when it is documented in the project record; anything unconfirmed stays
- * `null` and renders as "확인 중".
+ * External channels in two shelves — five at home in Korea under 단짠살림
+ * and KFN, six abroad under KOMI's Unnie, AjakStudio and Ajak Lounge. A URL
+ * appears only when it is documented in the project record; anything
+ * unconfirmed stays `null` and renders as "확인 중".
  */
 export const channels: readonly ChannelEntry[] = [
   /* ── 국내 · 단짠살림 & KFN ─────────────────────────────────────────── */
@@ -435,6 +435,19 @@ export const channels: readonly ChannelEntry[] = [
       ko: "채널명과 달리 고유 핸들은 옛 주소를 유지합니다.",
       en: "The unique handle keeps the original address, separate from the channel name.",
     },
+  },
+  {
+    id: "youtube-lounge",
+    platform: "YOUTUBE",
+    account: "Ajak Lounge",
+    handle: "@AjakLounge",
+    url: "https://www.youtube.com/@AjakLounge",
+    scope: "global",
+    region: { ko: "글로벌", en: "Global" },
+    languages: ["en"],
+    field: { ko: "재즈 라운지 · 플레이리스트", en: "Jazz Lounge · Playlists" },
+    status: "active",
+    verified: true,
   },
   {
     id: "xiaohongshu",

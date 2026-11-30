@@ -28,7 +28,7 @@ export function OverviewSection({ onNavigate }: { onNavigate: (id: string) => vo
         no="01"
         eyebrow="THE CONTROL CENTER"
         title="전체 사업 현황"
-        description="다섯 개 앱과 여덟 개 채널, 콘텐츠와 재무까지 한 화면에서 봅니다. 각 숫자를 누르면 해당 메뉴로 이동합니다."
+        description="앱과 채널, 콘텐츠와 재무까지 한 화면에서 봅니다. 각 숫자를 누르면 해당 메뉴로 이동합니다."
         action={
           <Btn variant="primary" onClick={() => onNavigate("hero")}>
             Hero Studio 열기
