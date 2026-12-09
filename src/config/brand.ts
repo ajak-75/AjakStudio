@@ -137,7 +137,7 @@ export const menus: readonly MenuItem[] = [
 ] as const;
 
 /**
- * Seven apps in two groups.
+ * Nine apps in two groups.
  *
  * Group A — KOMI & MOMO Universe: the character IP, its diary app and its games.
  * Group B — Independent & agent apps: apps a visitor would never guess belong to the
@@ -260,6 +260,38 @@ export const apps: readonly AppEntry[] = [
     url: null,
     detail: "apps/abi",
     repo: "https://github.com/ajak-75/ABI-ai-agent",
+    year: "2026",
+  },
+  {
+    id: "snap-rate",
+    name: "SnapRate",
+    group: "independent",
+    tagline: { ko: "여행지 가격을 내 돈으로 바로", en: "Any price abroad, in your own money" },
+    summary: {
+      ko: "여행지 가격표를 카메라로 읽어 내 통화로 바꾸는 앱. 큰 숫자 키패드, 양방향 실시간 환율, 한국 택스프리 계산을 한 화면에 담았습니다.",
+      en: "It reads a price tag abroad with the camera and shows it in your own currency: a large keypad, two-way live exchange rates and Korean tax-free refunds on one screen.",
+    },
+    category: "utility",
+    platform: "web",
+    status: "live",
+    url: "https://ajak-75.github.io/snap-rate/",
+    repo: "https://github.com/ajak-75/ajak-75.github.io",
+    year: "2026",
+  },
+  {
+    id: "kiddo-gallery",
+    name: "Kiddo Gallery",
+    group: "independent",
+    tagline: { ko: "아이 작품을 거는 작은 미술관", en: "A child’s own small gallery" },
+    summary: {
+      ko: "아이의 그림과 만들기를 나무 액자에 걸어 두고 나이·연도로 모아 보는 갤러리. 마음에 드는 작품은 티셔츠·에코백 굿즈로 이어지고, 300 DPI 인쇄 규격은 앱이 맞춰 줍니다.",
+      en: "A gallery that hangs a child’s drawings and makes in real wooden frames, sorted by age and year. A favourite can become a T-shirt or tote bag, with the 300 DPI print standard handled for you.",
+    },
+    category: "culture",
+    platform: "web",
+    status: "live",
+    url: "https://kiddo-gallery.pages.dev",
+    repo: "https://github.com/ajak-75/kiddo-gallery",
     year: "2026",
   },
 ] as const;

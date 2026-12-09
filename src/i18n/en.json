@@ -65,12 +65,12 @@
         "label": "A world that opens in 16 languages"
       },
       {
-        "value": "7 APPS & GAMES",
+        "value": "9 APPS & GAMES",
         "label": "Play instantly, no install"
       },
       {
-        "value": "10 CHANNELS",
-        "label": "5 in Korea · 5 global"
+        "value": "11 CHANNELS",
+        "label": "5 in Korea · 6 global"
       },
       {
         "value": "2 CHARACTERS",
@@ -111,12 +111,12 @@
     "gamesTitle": "Games you can play right now",
     "gamesNote": "The world of KOMI and MOMO widened into play. All of them open in the browser, with nothing to install.",
     "mediaLabel": "MEDIA",
-    "mediaTitle": "Two stages, a line of channels",
-    "mediaNote": "Korean channels run under Danjjan Sallim and KFN; overseas channels under KOMI's Unnie and AjakStudio.",
+    "mediaTitle": "Two stages, one editorial standard",
+    "mediaNote": "Danjjan Sallim and KFN write daily life and broadcast facts in Korean; KOMI's Unnie, AjakStudio and Ajak Lounge carry K-culture and jazz in local languages.",
     "domestic": "Korea · Danjjan Sallim & KFN",
-    "domesticNote": "Life, saving and commerce, written in Korean.",
+    "domesticNote": "A cafe, two blogs, a creator shop and a smart store — home, goods and the things worth buying.",
     "global": "Overseas · Global",
-    "globalNote": "K-culture rewritten in each local language.",
+    "globalNote": "Instagram, Threads, TikTok, two YouTube channels and Xiaohongshu — six channels, each in its own language.",
     "newsLabel": "NEWS",
     "contactLabel": "CONTACT",
     "contactTitle": "The next project, together",
@@ -311,11 +311,11 @@
   "media": {
     "eyebrow": "MEDIA",
     "title": "Two stages, home and abroad",
-    "lead": "One piece of content is rewritten for each channel's language and grammar: Danjjan Sallim and KFN in Korea, KOMI's Unnie and AjakStudio overseas.",
+    "lead": "One piece of content is rewritten for each channel's language and grammar: Danjjan Sallim and KFN in Korea; KOMI's Unnie, AjakStudio and Ajak Lounge overseas.",
     "domesticLabel": "Korea · Danjjan Sallim & KFN",
     "domesticNote": "Life, saving, commerce and broadcast facts, written in Korean.",
     "globalLabel": "Overseas · Global",
-    "globalNote": "K-culture and K-life rewritten for Instagram, Threads, TikTok, YouTube and Xiaohongshu.",
+    "globalNote": "K-culture, K-life and the jazz lounge, rewritten for Instagram, Threads, TikTok, YouTube and Xiaohongshu.",
     "tableHeaders": {
       "channel": "Channel",
       "account": "Account",

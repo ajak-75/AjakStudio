@@ -65,12 +65,12 @@
         "label": "16개 언어로 열리는 세계"
       },
       {
-        "value": "7 APPS & GAMES",
+        "value": "9 APPS & GAMES",
         "label": "설치 없이 바로 실행"
       },
       {
-        "value": "10 CHANNELS",
-        "label": "국내 5 · 글로벌 5"
+        "value": "11 CHANNELS",
+        "label": "국내 5 · 글로벌 6"
       },
       {
         "value": "2 CHARACTERS",
@@ -111,12 +111,12 @@
     "gamesTitle": "지금 바로 플레이할 수 있는 게임",
     "gamesNote": "코미와 모모의 세계를 게임으로 넓혔습니다. 모두 설치 없이 브라우저에서 열립니다.",
     "mediaLabel": "MEDIA",
-    "mediaTitle": "두 개의 무대, 이어지는 채널",
-    "mediaNote": "국내 채널은 단짠살림과 KFN의 이름으로, 국외 채널은 KOMI's Unnie와 AjakStudio의 이름으로 운영합니다.",
+    "mediaTitle": "두 개의 무대, 하나의 편집 기준",
+    "mediaNote": "국내는 단짠살림과 KFN이 생활과 방송 팩트를, 국외는 KOMI's Unnie·AjakStudio·Ajak Lounge가 K-컬처와 재즈 라운지를 맡습니다.",
     "domestic": "국내 · 단짠살림 & KFN",
-    "domesticNote": "생활·커머스 콘텐츠를 한국어로 운영합니다.",
+    "domesticNote": "카페·블로그 두 곳·크리에이터샵·스마트스토어로 살림과 물건을 전합니다.",
     "global": "국외 · 글로벌",
-    "globalNote": "K-컬처를 현지 언어와 문법으로 다시 씁니다.",
+    "globalNote": "인스타그램·스레드·틱톡·유튜브 두 채널·샤오홍슈, 여섯 채널이 각자의 언어로 다시 씁니다.",
     "newsLabel": "NEWS",
     "contactLabel": "CONTACT",
     "contactTitle": "다음 프로젝트를 함께",
@@ -311,11 +311,11 @@
   "media": {
     "eyebrow": "MEDIA",
     "title": "국내와 국외, 두 개의 무대",
-    "lead": "같은 콘텐츠를 채널의 언어와 문법에 맞게 다시 씁니다. 국내는 단짠살림과 KFN, 국외는 KOMI's Unnie와 AjakStudio의 이름으로 운영합니다.",
+    "lead": "같은 콘텐츠를 채널의 언어와 문법에 맞게 다시 씁니다. 국내는 단짠살림과 KFN, 국외는 KOMI's Unnie와 AjakStudio, 그리고 Ajak Lounge입니다.",
     "domesticLabel": "국내 · 단짠살림 & KFN",
     "domesticNote": "생활·절약·커머스와 방송 팩트 콘텐츠를 한국어로 운영합니다.",
     "globalLabel": "국외 · 글로벌",
-    "globalNote": "K-컬처와 K-라이프를 인스타그램·스레드·틱톡·유튜브·샤오홍슈로 다시 씁니다.",
+    "globalNote": "K-컬처와 K-라이프, 재즈 라운지를 인스타그램·스레드·틱톡·유튜브·샤오홍슈로 다시 씁니다.",
     "tableHeaders": {
       "channel": "채널",
       "account": "계정",

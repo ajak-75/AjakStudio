@@ -69,7 +69,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               src="/art/showcase-camellia-1125.jpg"
               alt={dict.home.showcaseArtAlt}
               width={1760}
-              height={894}
+              height={880}
               loading="lazy"
               decoding="async"
             />
