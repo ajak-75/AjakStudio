@@ -83,7 +83,7 @@ Non-negotiable constraints inherited from the brief:
 | `/{locale}/apps/` | OUR APPS | SSG | `apps` | full list, 5 live |
 | `/{locale}/games/` | GAMES | SSG | `apps` where category = game | 1 live + 2 in production |
 | `/{locale}/k-culture/` | K-CULTURE | SSG | `content_items`, `projects` | three pillars drafted |
-| `/{locale}/media/` | MEDIA | SSG | `media_channels` | 8 channels, notes on unverified handles |
+| `/{locale}/media/` | MEDIA | SSG | `media_channels` | 11 channels, notes on unverified handles |
 | `/{locale}/news/` | NEWS | SSG | `content_items` where type = news | 1 published note |
 | `/{locale}/contact/` | CONTACT | SSG | `brand_settings`, `media_channels` | channels + "email 준비 중" honest state |
 
@@ -338,7 +338,7 @@ Font note: the Korean serif ships as many unicode-range slices, and only the sli
 | Phase | Scope | Exit criteria |
 | --- | --- | --- |
 | **2 (this)** | Docs, schema, project scaffold, i18n, design tokens, 9 public routes drafted | `tsc --noEmit` 0 errors, `npm run build` 0 errors, 20 static pages |
-| **3** | Final public site: hero with real content, 5 app pages, 8 channels, K-culture, news, contact | Mobile 390 px and desktop 1440 px reviewed; no placeholder text without an honest "준비 중" label |
+| **3** | Final public site: hero with real content, 9 app pages, 11 channels, K-culture, news, contact | Mobile 390 px and desktop 1440 px reviewed; no placeholder text without an honest "준비 중" label |
 | **4** | Control Center 15 menus + Hero Studio, Supabase project created, schema applied | Owner can log in, edit an app, upload an image, publish a hero, see it live without a rebuild |
 | **5** | Notion read-only integration, CSP, backups, Lighthouse, free-limit audit, custom domain | Security headers verified, backup restore rehearsed, quota headroom documented |
 
@@ -386,7 +386,7 @@ work/global-digital-universe/
 │  ├─ components/
 │  │  ├─ home/Hero.tsx
 │  │  └─ site/{Header,Footer,Editorial}.tsx
-│  ├─ config/brand.ts             ← brand, 8 menus, 5 apps, 3 games, 8 channels, news seeds
+│  ├─ config/brand.ts             ← brand, 8 menus, 9 apps, 3 games, 11 channels, news seeds
 │  ├─ i18n/{ko.json,en.json,index.ts}
 │  └─ lib/
 │     ├─ env.ts                   ← public env, no secrets

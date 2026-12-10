@@ -33,8 +33,8 @@ Version 1.0 · 2026-11-20 · phase 4 deliverable
 | # | 메뉴 | 하는 일 | 저장 위치 |
 | --- | --- | --- | --- |
 | 01 | 전체 사업 현황 | 앱·채널·콘텐츠·이미지·프로젝트·할 일·이번 달 지출 요약, 히어로 게시 상태, 시스템 상태, 마감 임박 | 파생 계산 |
-| 02 | 앱 관리 | 5개 앱(Ajak·KOMI-Diary·KOMI & MOMO POP·K-Sajoo·ABI) + 새 앱/게임 추가·수정·삭제·정렬 | `apps` |
-| 03 | SNS 채널 | 8개 채널의 주소·핸들·국가·언어·분야·상태, 새 플랫폼 추가 | `channels` |
+| 02 | 앱 관리 | 9개 앱·게임(Ajak·KOMI-Diary·KOMI & MOMO POP·KOMI & MOMO BUBBLE SHOOTER·MOMO ADVENTURE RUN·SnapRate·K-Sajoo·ABI·Kiddo Gallery) + 새 앱/게임 추가·수정·삭제·정렬 | `apps` |
+| 03 | SNS 채널 | 11개 채널의 주소·핸들·국가·언어·분야·상태, 새 플랫폼 추가 | `channels` |
 | 04 | Hero Studio | 이미지 업로드·레이어·크롭·텍스트·PC/모바일·버전·게시 | `heroLayouts` + 이미지 |
 | 05 | 콘텐츠 | HOME/ABOUT/NEWS 문구·소식, 상태(draft/review/published) | `contents` |
 | 06 | 이미지 자료실 | JPG·PNG·WebP 5MB 이하 업로드, 미리보기, 원본 보존, 보관/복원/완전 삭제 | `images` + blob |
