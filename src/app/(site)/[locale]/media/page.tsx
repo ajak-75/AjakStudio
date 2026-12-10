@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { ArrowGlyph, PageHeader, SectionLabel, StatusTag } from "@/components/site/Editorial";
 import { domesticChannels, globalChannels } from "@/config/brand";
 import { getDictionary, isLocale, type Locale } from "@/i18n";
+import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({
   params,
@@ -12,11 +13,12 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dict = getDictionary(locale);
-  return {
+  return pageMetadata({
+    locale,
+    path: "media",
     title: dict.media.title,
     description: dict.media.lead,
-    alternates: { canonical: `/${locale}/media/` },
-  };
+  });
 }
 
 export default async function MediaPage({ params }: { params: Promise<{ locale: string }> }) {

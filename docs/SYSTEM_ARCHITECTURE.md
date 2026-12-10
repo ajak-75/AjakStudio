@@ -49,7 +49,7 @@ Non-negotiable constraints inherited from the brief:
         │  Supabase session + admin_users allow-list
         ▼
    ┌──────────────────────────────────────────────────────────────┐
-   │  /control-center/  (private, client-rendered, no index)       │
+   │  /ko/admin/  (private, client-rendered, no index)             │
    │  15 menus · Hero Studio · 자료실 · 재무 · 백업                 │
    └──────────────────────────────────────────────────────────────┘
 
@@ -124,14 +124,15 @@ No section repeats the previous section's background: paper → porcelain → pa
 
 ## 4. Private surface — CONTROL CENTER (15 menus)
 
-Entry: `/{locale}/control-center/` (no public navigation, `noindex`, no sitemap entry).
+Entry: `/{locale}/admin/` (no public navigation, `noindex`, no sitemap entry, and excluded from the
+production static export unless `NEXT_PUBLIC_ENABLE_ADMIN=1`).
 Gate: Supabase session **and** an active row in `admin_users`. Both are enforced by RLS, not by the UI.
 
 | # | Menu | Backing tables | Core actions | Phase |
 | --- | --- | --- | --- | --- |
-| 1 | 전체 사업 현황 | aggregate views over all tables | 5 apps / 8 channels / published hero / next schedule / monthly finance delta | 4 |
-| 2 | 앱 5개 관리 | `apps` | add/edit app, set status (live/beta/coming soon), sort, hide, open URL | 4 |
-| 3 | SNS 8개 채널 관리 | `media_channels` | add platform (any new platform), handle/URL, region, languages, status, notes | 4 |
+| 1 | 전체 사업 현황 | aggregate views over all tables | 9 apps & games / 11 channels / published hero / next schedule / monthly finance delta | 4 |
+| 2 | 앱 9개 관리 | `apps` | add/edit app, set status (live/beta/coming soon), sort, hide, open URL | 4 |
+| 3 | SNS 11개 채널 관리 | `media_channels` | add platform (any new platform), handle/URL, region, languages, status, notes | 4 |
 | 4 | Hero Studio | `hero_assets`, `hero_layouts` | upload, compose, preview PC/mobile, save draft, publish, restore | 4 |
 | 5 | 콘텐츠 관리 | `content_items` | news/pages per locale, draft → review → publish, schedule publish time | 4 |
 | 6 | 이미지 자료실 | `archive_items` (kind=image), Storage | upload originals, tags, project link, thumbnail grid | 4 |
@@ -150,19 +151,19 @@ Every menu reads and writes real rows. No screen is a static mock-up — a menu 
 ### 4.1 Route skeleton for phase 4
 
 ```
-/{locale}/control-center/                  → dashboard
-/{locale}/control-center/apps/
-/{locale}/control-center/channels/
-/{locale}/control-center/hero/             → asset library
-/{locale}/control-center/hero/studio/      → canvas editor
-/{locale}/control-center/content/
-/{locale}/control-center/archive/{kind}/
-/{locale}/control-center/prompts/
-/{locale}/control-center/projects/
-/{locale}/control-center/schedule/
-/{locale}/control-center/integrations/     → GitHub + Notion
-/{locale}/control-center/finance/
-/{locale}/control-center/backup/
+/{locale}/admin/                  → dashboard
+/{locale}/admin/apps/
+/{locale}/admin/channels/
+/{locale}/admin/hero/             → asset library
+/{locale}/admin/hero/studio/      → canvas editor
+/{locale}/admin/content/
+/{locale}/admin/archive/{kind}/
+/{locale}/admin/prompts/
+/{locale}/admin/projects/
+/{locale}/admin/schedule/
+/{locale}/admin/integrations/     → GitHub + Notion
+/{locale}/admin/finance/
+/{locale}/admin/backup/
 ```
 
 These routes are client components (`"use client"`) because they need a session and live queries. They are **not** prerendered with data; the static export ships the shell, and RLS refuses data without an authorised session.

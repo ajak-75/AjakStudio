@@ -817,8 +817,8 @@ on conflict (slug) do nothing;
 insert into public.projects (slug, title, summary_ko, summary_en, status, phase, sort_order)
 values
   ('global-digital-universe', 'GLOBAL DIGITAL UNIVERSE',
-   '다섯 앱과 여덟 채널을 잇는 공식 사이트와 비공개 관리자 시스템.',
-   'The official site and private control centre connecting five apps and eight channels.',
+   '아홉 개의 앱과 게임, 열한 개의 채널을 잇는 공식 사이트와 비공개 관리자 시스템.',
+   'The official site and private control centre connecting nine apps and games with eleven channels.',
    'in_progress', 2, 10)
 on conflict (slug) do nothing;
 
@@ -826,7 +826,7 @@ insert into public.content_items (slug, type, locale, title, excerpt, status, pu
 values
   ('site-build-01', 'news', 'ko',
    'GLOBAL DIGITAL UNIVERSE, 공식 사이트 구축을 시작합니다',
-   '다섯 개 앱과 여덟 개 채널을 하나로 잇는 공식 사이트의 설계와 기반 공사를 시작했습니다.',
+   '흩어져 있던 아홉 개의 앱과 게임, 열한 개의 채널을 하나로 잇는 공식 사이트의 설계와 기반 공사를 시작했습니다.',
    'published', '2026-11-20T00:00:00+09:00', 'GDU Studio')
 on conflict (slug, locale) do nothing;
 

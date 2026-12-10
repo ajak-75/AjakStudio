@@ -7,7 +7,8 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false, nocache: true },
 };
 
-/** `/{locale}/admin/` — the whole screen is client-rendered against the local store or Supabase. */
+/** `/{locale}/admin/` — the whole screen is client-rendered against the local store or Supabase.
+ *  In a production export `AdminApp` resolves to `AdminLocked` (next.config.ts). */
 export default function AdminPage() {
   return <AdminApp />;
 }

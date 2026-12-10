@@ -122,7 +122,7 @@ export const brand = {
   /** Official inbox — rendered as a `mailto:` link on the contact page, home and footer. */
   email: "ajakstudio.lab@gmail.com" as string | null,
   domain: null as string | null,
-  controlCenterPath: "/control-center",
+  controlCenterPath: "/ko/admin/",
 } as const;
 
 export const menus: readonly MenuItem[] = [
@@ -179,7 +179,7 @@ export const apps: readonly AppEntry[] = [
   },
   {
     id: "komi-momo-bubble-merge",
-    name: "KOMI & MOMO BUBBLE MERGE",
+    name: "KOMI & MOMO BUBBLE SHOOTER",
     group: "universe",
     tagline: { ko: "손가락으로 조준해 터뜨리는 버블슈터", en: "Aim-and-shoot Komi & Momo bubble puzzle" },
     summary: {
@@ -206,7 +206,7 @@ export const apps: readonly AppEntry[] = [
     platform: "web",
     status: "live",
     url: "https://ajak-75.github.io/momo-run/",
-    repo: "https://github.com/ajak-75/momo-run",
+    repo: null,
     year: "2026",
   },
 
@@ -247,10 +247,10 @@ export const apps: readonly AppEntry[] = [
     id: "abi",
     name: "ABI",
     group: "independent",
-    tagline: { ko: "폰 안에서 기억하는 안드로이드 에이전트", en: "An Android agent that remembers on the phone" },
+    tagline: { ko: "1인 사업자의 AI 직원 사령부", en: "An AI staff headquarters for a business of one" },
     summary: {
-      ko: "대화·기억·작업 기록을 기기 안 SQLite에 두고 필요할 때만 클라우드로 넘기는 독립형 AI 에이전트. 1단계 APK로 배포됩니다.",
-      en: "A standalone AI agent that keeps conversations, memory and tasks in the device's SQLite, syncing only when needed. Distributed as a phase-one APK.",
+      ko: "이름과 역할을 붙인 AI 직원을 채용해 1:1 대화와 전체 회의로 일하고, 회사 서류·상세페이지·카드뉴스·PPT·미니앱까지 만드는 안드로이드 앱. 키 없이 기본 AI가 붙고, 모든 기록은 기기 안에 남습니다.",
+      en: "Hire AI staff by name and role, work through one-to-one chats and all-hands meetings, and produce company documents, detail pages, card news, decks and mini-apps. A default AI needs no key, and every record stays on the device.",
     },
     category: "utility",
     platform: "android",
@@ -291,7 +291,7 @@ export const apps: readonly AppEntry[] = [
     platform: "web",
     status: "live",
     url: "https://kiddo-gallery.pages.dev",
-    repo: "https://github.com/ajak-75/kiddo-gallery",
+    repo: null,
     year: "2026",
   },
 ] as const;
@@ -311,7 +311,7 @@ export const games = [
   },
   {
     id: "komi-momo-bubble-merge",
-    name: "KOMI & MOMO BUBBLE MERGE",
+    name: "KOMI & MOMO BUBBLE SHOOTER",
     tagline: {
       ko: "손가락으로 조준해 터뜨리는 버블슈터",
       en: "Aim-and-shoot Komi & Momo bubble puzzle",

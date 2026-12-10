@@ -161,16 +161,16 @@ function near(a, b, eps = 0.001) {
 
 {
   const data = seed.createSeedData();
-  check("seed: five apps", data.apps.length === 5);
-  check("seed: five live or beta apps", data.apps.filter((a) => a.status !== "coming_soon").length === 5);
-  check("seed: eight channels", data.channels.length === 8);
+  check("seed: nine apps", data.apps.length === 9);
+  check("seed: nine live or beta apps", data.apps.filter((a) => a.status !== "coming_soon").length === 9);
+  check("seed: eleven channels", data.channels.length === 11);
   check("seed: two built-in images", data.images.length === 2);
   check("seed: builtin images resolve to public files", data.images.every((i) => i.publicUrl && i.publicUrl.startsWith("/hero/")));
   check("seed: builtin image bytes are recorded", data.images.every((i) => i.byteSize > 0 && i.width === 1100));
   check("seed: one hero version", data.heroLayouts.length === 1);
   check("seed: hero not published by default", data.heroLayouts.every((l) => !l.published));
   check("seed: three prompts", data.prompts.length === 3);
-  check("seed: projects include the site itself", data.projects.some((p) => p.title.includes("GLOBAL DIGITAL UNIVERSE")));
+  check("seed: projects include the site itself", data.projects.some((p) => p.title.includes("AjakStudio")));
   check("seed: notion workspace recorded", data.notion.workspace.length > 0);
   check("seed: six repositories", data.repos.length === 6);
   check("seed: backup log empty", data.backups.length === 0);
@@ -196,8 +196,8 @@ function near(a, b, eps = 0.001) {
   check("layout: mobile text starts below the artwork", snapshot.mobile.text.y * 1200 >= rectMobile.dy + rectMobile.dh - 1, `${snapshot.mobile.text.y * 1200} vs ${rectMobile.dy + rectMobile.dh}`);
 
   const metricsData = metrics.overviewMetrics(data);
-  check("overview: app count", metricsData.apps === 5);
-  check("overview: channel count", metricsData.channels === 8);
+  check("overview: app count", metricsData.apps === 9);
+  check("overview: channel count", metricsData.channels === 11);
   check("overview: hero versions", metricsData.heroVersions === 1);
   check("overview: no monthly cost", metricsData.monthlyCost === 0);
   check("overview: due soon counts", metricsData.dueSoon >= 0);

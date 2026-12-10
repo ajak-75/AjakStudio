@@ -142,8 +142,8 @@ disables all of it globally.
   in the design.
 - Right 4 columns: **INDEX — SERVICES**, a five-row list of app names with index numbers and a
   status word; the arrow appears at the row's end.
-- Below: four facts separated by a single top and bottom hairline (05 SERVICES · 08 CHANNELS ·
-  03 GAMES · ₩0 INFRASTRUCTURE COST).
+- Below: four facts separated by a single top and bottom hairline (09 APPS & GAMES · 11 CHANNELS ·
+  14 LANGUAGES · ₩0 INFRASTRUCTURE COST).
 
 ### 3.3 List row (the workhorse)
 
@@ -199,7 +199,7 @@ it opens in phase 4.
 
 | Do | Don't |
 | --- | --- |
-| "다섯 개의 앱, 여덟 개의 채널" — concrete numbers | "혁신적인 시너지" — abstraction |
+| "아홉 개의 앱과 게임, 열한 개의 채널" — concrete numbers | "혁신적인 시너지" — abstraction |
 | Short declarative Korean, one idea per sentence | Buzzwords, exclamation marks |
 | English sentence case in body; uppercase only in labels | Title Case Everywhere |
 | Honest states: "준비 중", "확인 중", "공식 문의 주소 준비 중" | Invented email addresses, fake launch dates |

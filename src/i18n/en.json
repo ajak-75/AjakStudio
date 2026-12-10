@@ -61,8 +61,8 @@
     },
     "facts": [
       {
-        "value": "16 LANGUAGES",
-        "label": "A world that opens in 16 languages"
+        "value": "14 LANGUAGES",
+        "label": "A world that opens in 14 languages"
       },
       {
         "value": "9 APPS & GAMES",
@@ -207,77 +207,83 @@
   },
   "abi": {
     "eyebrow": "OUR APPS · ABI",
-    "title": "ABI — an agent that remembers on your phone",
-    "lead": "ABI is a standalone Android agent that keeps conversations and memory in the phone's own SQLite and reaches the cloud only when it needs to. It is in phase-one beta, distributed as an APK rather than through a store.",
+    "title": "ABI — the AI staff headquarters for a one-person business",
+    "lead": "ABI is an Android app for running a one-person business with AI staff you name and assign. One-to-one chats and all-hands meetings, company documents, detail pages, card news and decks, a document vault, and mini-app building all happen in one app. It answers with a real model from the first launch — no API key required.",
     "meta": [
       {
-        "label": "Phase",
-        "value": "Phase 1 Beta"
+        "label": "Stage",
+        "value": "v4.0 · APK release"
       },
       {
         "label": "Platform",
         "value": "Android · APK"
       },
       {
-        "label": "Memory store",
+        "label": "Storage",
         "value": "On-device SQLite"
       },
       {
-        "label": "Built with",
+        "label": "Stack",
         "value": "Expo SDK 58 · React Native · TypeScript"
       }
     ],
     "whyLabel": "WHY ABI",
-    "whyTitle": "A conversation stays where it happened — on the phone",
-    "whyBody": "ABI began with one idea: an assistant that lives inside the phone. Conversations, memory and tasks accumulate in the device's SQLite, so reopening the app restores the context exactly as it was. Only heavy inference is meant for the cloud, and the route is chosen in settings, not by default.",
+    "whyTitle": "A headquarters of hired staff, for a business of one",
+    "whyBody": "A one-person business has no departments. ABI puts named AI staff in that space. Give each one a role, a set of duties and a way of speaking: a one-to-one chat answers from that staff member's point of view, and an all-hands meeting has every participant report one item from their own work. You choose what the app calls you, and the company name, industry and shared rules are injected into every staff member automatically.",
     "architectureLabel": "STRUCTURE",
-    "architectureTitle": "Stored locally first, cloud only when needed",
-    "architectureLead": "ABI is a hybrid by design: memory is collected on the device, and only heavy inference travels to the cloud. Phase one builds the skeleton of that structure — the store, the route-selection logic and the approval policy — and leaves the model connection to phase two.",
+    "architectureTitle": "Stored on the phone first, outward only when needed",
+    "architectureLead": "Chats, documents, mini-apps and to-dos accumulate in the phone's SQLite. Only an answer's reasoning goes out, trying free AI gateways in order and falling back to a zero-cost built-in engine when none answers. Personal API keys live only under Advanced settings (optional), and their full value is never shown on screen.",
     "layers": [
       {
         "title": "On-device memory — SQLite",
-        "body": "Conversations, the user's preferences, facts and instructions, task records and approval logs are written to the app's own SQLite. Reopening the app keeps the conversation, and every memory can be added, edited or deleted directly."
+        "body": "The staff roster, chats, generated documents, mini-apps and to-dos all stay in the phone's SQLite. A document reopens for copying, exports to PDF, prints and shares, and the whole set moves as a backup JSON."
       },
       {
-        "title": "Hybrid route — local · free cloud · automatic",
-        "body": "The route is chosen in settings: work the phone can finish stays local, heavier inference goes to a free cloud tier. The router that decides this already exists in phase one; the model connection itself is phase two."
+        "title": "A keyboard-free default brain",
+        "body": "From the first launch a real model answers without any key. Free public gateways are tried in order; if all fail, the built-in engine computes sourcing margins, social copy, schedules and customer replies itself. Personal Groq or Gemini keys exist only under Advanced settings (optional)."
       },
       {
-        "title": "Approval and key storage — Android Keystore",
-        "body": "API keys are never hardcoded: they live in SecureStore (Android Keystore) and are masked on screen. Tool runs pass through an approval policy that records both approvals and refusals."
+        "title": "Staff and meetings — name, role, report",
+        "body": "Hire staff by giving each a name, role, duties and way of speaking. The chat tab holds one-to-one rooms and the all-hands meeting, where each participant reports one item from their own angle. Every sub-screen returns with the header's ← back and the Android back gesture."
+      },
+      {
+        "title": "No number without a source",
+        "body": "Before answering, ABI searches in real time and separates what it confirmed from what it could not, marked [verified] and [unverified]. Missing costs, fees or prices are requested rather than invented, and a blocked search is reported as “live search unavailable — not estimating”."
       }
     ],
-    "phaseLabel": "PHASE 1",
-    "phaseTitle": "What phase one does, and what was left out on purpose",
-    "phaseInTitle": "Working today",
-    "phaseIn": [
-      "Four tabs: conversation, memory, tasks, settings",
-      "Input → SQLite → the conversation survives a restart",
-      "Add, edit and delete preferences, facts and instructions",
-      "Approval policy, approval and refusal records, run audit log",
-      "Route selection, key masking and data deletion"
+    "scopeLabel": "V4.0 SCOPE",
+    "scopeTitle": "What works now, and what comes next",
+    "scopeInTitle": "Working now",
+    "scopeIn": [
+      "First-launch onboarding — your title and company, an empty team or four recommended starters",
+      "Hiring, renaming, editing roles and duties, deactivating staff",
+      "One-to-one chats and all-hands meetings, with copy and phone actions on every answer",
+      "Seven company documents (quote, purchase order, transaction statement, contract, business plan, minutes, proposal)",
+      "Detail pages, card news and decks, a document vault, PDF, print and share",
+      "Mini-apps from one sentence — input, calculation and checklists inside a WebView",
+      "Per-staff to-do checklists and today's status, on-device storage and backup JSON"
     ],
-    "phaseOutTitle": "Left out on purpose",
-    "phaseOut": [
-      "Local AI inference (an LLM runtime) — deferred to phase two.",
-      "Outbound API code — there is no HTTP client in the app at all.",
-      "Real tool execution (notifications, calendar, messages) — the tool registry is empty."
+    "scopeNextTitle": "Next",
+    "scopeNext": [
+      "Google Play listing — the release ships as an APK, not through the store, for now.",
+      "Sync between phones — every record stays on the device and moves as backup JSON.",
+      "An iOS build — Android ships first."
     ],
-    "phaseNote": "Phase-one chat replies are guidance text marked 'PHASE 1 · TEST RESPONSE', not model output. What is being validated now is the structure of storage, memory and approval — not conversational quality.",
+    "scopeNote": "The current release is v4.0 (2026-12-10): zero type errors, and zero console or page errors at 390×844. It is not in the store yet.",
     "installLabel": "ANDROID APK",
-    "installTitle": "Installing the APK",
+    "installTitle": "Installing",
     "installSteps": [
-      "Clone the repository and install dependencies with npm install.",
-      "Check the setup with npm run typecheck, npm run config and npm run doctor.",
-      "Build a development APK with npx eas-cli login → npx eas-cli init → npm run build:apk:eas. With JDK 17 and the Android SDK installed, npm run prebuild:android followed by gradlew assembleDebug builds it locally.",
-      "Install the APK on the phone and connect it to the development build server with npm start. Expo Go alone will not run it."
+      "Download the ABI APK you received on an Android phone. It is not in the store yet.",
+      "If Chrome blocks the install from an unknown source, allow that source in the prompt and open the file again.",
+      "The signing key is unchanged, so a new version installs straight over the previous ABI.",
+      "Developer builds are documented in the repository's docs/CI_ANDROID_APK.md and GitHub Actions workflow."
     ],
-    "installNote": "This is a test APK, not a store release. The build procedure is documented in the repository under docs/CI_ANDROID_APK.md and ci/android-debug-apk.yml.",
+    "installNote": "The APK arrives through a private cloud link. The web preview exists to check the same screens in a browser.",
     "repoLabel": "REFERENCE",
     "repoTitle": "Source and design documents",
-    "repoBody": "This page is an introduction. ABI's source, its seven design documents and the verification record live in the repository below.",
+    "repoBody": "This page is an introduction. ABI's source, design and verification documents and CI build history live in the repository below.",
     "repoCta": "Open the GitHub repository",
-    "backToApps": "View all apps"
+    "backToApps": "All apps"
   },
   "games": {
     "eyebrow": "GAMES",
@@ -344,9 +350,11 @@
     "lead": "For partnerships, collaborations and press, reach us by email or through the channels below.",
     "emailLabel": "EMAIL",
     "channelsLabel": "CONTACT CHANNELS",
-    "note": "An enquiry form opens in phase four, together with the Control Center inbox.",
-    "formLabel": "Enquiry form",
-    "formPending": "Coming soon"
+    "directLabel": "Write to us",
+    "directBody": "Project proposals, character licensing and content collaborations all come in by email. We usually reply within two working days.",
+    "emailCta": "Send an email",
+    "studioLabel": "STUDIO",
+    "studioNote": "Planned and built in Korea, in-house."
   },
   "pages": {
     "placeholderEyebrow": "IN PREPARATION",

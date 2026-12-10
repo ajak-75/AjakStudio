@@ -3,6 +3,9 @@
 Version 1.0 · 2026-11-20 · phase 4 deliverable
 주소: **`/ko/admin/`** (한국어) · **`/en/admin/`** · `/admin/`은 `/ko/admin/`으로 포워딩합니다.
 `noindex, nofollow` — 검색에 노출되지 않습니다.
+프로덕션 정적 export에는 **포함되지 않습니다** (`NEXT_PUBLIC_SITE_ENV=production`). 내부 사업 수치가 공개 URL에 뜨지 않도록
+`/{locale}/admin/` 경로 자체를 만들지 않으며, `/admin`은 안내문만 보여 줍니다. 로컬 작업은 `npm run dev`, 잠금 장치가 있는
+배포는 `NEXT_PUBLIC_ENABLE_ADMIN=1`로 빌드합니다.
 
 > **요약 (Korean summary)**
 > 비공개 관리자 15개 메뉴와 Hero Studio를 정적 export 구조 위에서 구현했습니다. Supabase 키가 없으면 **로컬 미리보기 모드**로 브라우저(IndexedDB)에 저장하고, 키가 있으면 Supabase Auth 로그인 + `admin_users` 권한 확인을 거칩니다. Hero Studio에서 **게시(Publish)** 한 시안만 공개 HOME에 반영되며, 게시 전에는 기본 에디토리얼 히어로(까치 호랑이 클린본)가 그대로 보입니다. 원본 이미지는 삭제하지 않고 보관(archive)만 하며, JSON 한 파일로 전체 백업·복구가 됩니다.

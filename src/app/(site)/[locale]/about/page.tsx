@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowGlyph, BrandText, PageHeader, SectionLabel } from "@/components/site/Editorial";
 import { appHref, apps, brand } from "@/config/brand";
 import { getDictionary, isLocale, type Locale } from "@/i18n";
+import { pageMetadata } from "@/lib/seo";
 import { localeHref } from "@/lib/utils";
 
 export async function generateMetadata({
@@ -14,11 +15,12 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dict = getDictionary(locale);
-  return {
+  return pageMetadata({
+    locale,
+    path: "about",
     title: dict.about.title,
     description: dict.about.lead,
-    alternates: { canonical: `/${locale}/about/` },
-  };
+  });
 }
 
 export default async function AboutPage({ params }: { params: Promise<{ locale: string }> }) {

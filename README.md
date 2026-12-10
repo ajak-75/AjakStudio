@@ -3,10 +3,11 @@
 글로벌 디지털 사업 통합 플랫폼 — 공식 홈페이지와 비공개 관리자(Control Center)를 하나의 저장소에서 운영합니다.
 Next.js 15 (정적 export) · TypeScript · Tailwind CSS · Supabase Free · Cloudflare Pages Free · **운영비 0원**.
 
-- 공개 사이트: 8개 메뉴 (HOME · ABOUT · OUR APPS · GAMES · K-CULTURE · MEDIA · NEWS · CONTACT), 한국어/영어
-- 비공개 관리자: **`/ko/admin/`** · 15개 메뉴 + Hero Studio (4단계 완료) — 운영 안내는 [docs/CONTROL_CENTER.md](./docs/CONTROL_CENTER.md)
+- 공개 사이트: 8개 메뉴 (HOME · ABOUT · OUR APPS · GAMES · K-CULTURE · MEDIA · NEWS · CONTACT) + 앱 소개 페이지, 한국어/영어, 방문 언어 12종 자동 번역
+- 비공개 관리자: **`/ko/admin/`** · 15개 메뉴 + Hero Studio (4단계 완료) — 운영 안내는 [docs/CONTROL_CENTER.md](./docs/CONTROL_CENTER.md).
+  프로덕션 정적 export에는 포함하지 않습니다(공개 URL에 내부 수치가 노출되지 않도록). 로컬은 `npm run dev`, 잠금 배포는 `NEXT_PUBLIC_ENABLE_ADMIN=1`.
 - 기본 히어로 아트워크: `까치 호랑이 클린본` (보관용 `일월오봉도 클린본`), Hero Studio에서 게시하면 즉시 교체
-- 기존 앱 5개(`Ajak`, `KOMI-Diary`, `KOMI & MOMO POP`, `K-Sajoo`, `ABI`)는 **수정하지 않고 링크만** 연결합니다.
+- 앱과 게임 9종(`Ajak`, `KOMI-Diary`, `KOMI & MOMO POP`, `KOMI & MOMO BUBBLE SHOOTER`, `MOMO ADVENTURE RUN`, `K-Sajoo`, `ABI`, `SnapRate`, `Kiddo Gallery`)은 **수정하지 않고 링크만** 연결합니다.
   - `ABI`는 스토어 배포 전이라 GitHub 직링크 대신 사이트 안 소개 페이지(`/ko/apps/abi/` · `/en/apps/abi/`)로 연결합니다.
 
 ---
@@ -17,7 +18,7 @@ Next.js 15 (정적 export) · TypeScript · Tailwind CSS · Supabase Free · Clo
 npm ci            # 또는 npm install
 npm run dev       # http://localhost:3000 → /ko/ 로 이동
 npm run typecheck # tsc --noEmit
-npm run test:admin  # 관리자 순수 로직 82검사
+npm run test:admin  # 관리자 순수 로직 셀프테스트
 npm run test:render # 관리자 15개 화면 렌더 스모크
 npm run build     # 정적 export → out/
 ```
@@ -33,7 +34,7 @@ npm run build     # 정적 export → out/
 | Build command | `npm ci && npm run build` |
 | Build output directory | `out` |
 | Node version | 20 이상 (환경변수 `NODE_VERSION=22`) |
-| 환경변수 | `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` |
+| 환경변수 | `NEXT_PUBLIC_SITE_URL`(예: `https://ajakstudio.com`), `NEXT_PUBLIC_SITE_ENV=production`, `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` |
 
 `next.config.ts`에 `output: "export"`, `trailingSlash: true`가 설정되어 있어 모든 경로가
 `/ko/apps/index.html` 형태로 생성됩니다. 서버 런타임·Functions는 사용하지 않습니다.
@@ -48,13 +49,13 @@ docs/
   FREE_INFRA_AND_LIMITS.md  무료 한도 · 7일 정지 대응 · 영상 정책 · 백업/복구
 src/
   app/(root)/               "/" → /ko/ 정적 포워딩
-  app/(gate)/admin/         "/admin" → /ko/admin/ 정적 포워딩
+  app/(gate)/admin/         "/admin" 게이트 (프로덕션 export에는 관리자 화면이 없고 안내문만)
   app/(site)/[locale]/      공개 8개 메뉴 (SSG, ko/en)
   app/(control)/[locale]/admin/  비공개 CONTROL CENTER (noindex)
   app/globals.css           디자인 토큰 단일 소스
   components/               Header · Footer · Hero · HomeHero · Editorial
   components/admin/         관리자 셸 · 15개 섹션 · Hero Studio · 공용 UI
-  config/brand.ts           브랜드 · 메뉴 · 앱 5 · 게임 3 · 채널 8 · 뉴스 시드
+  config/brand.ts           브랜드 · 메뉴 · 앱 9 · 게임 3 · 채널 11 · 뉴스 시드
   i18n/                     ko.json · en.json · 타입 안전 사전
   lib/admin/                데이터 모델 · 시드 · IndexedDB · 저장소 · 히어로 캔버스 · 백업
   lib/supabase/             client · server · types · guard

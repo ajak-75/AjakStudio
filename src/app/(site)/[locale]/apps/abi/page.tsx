@@ -4,16 +4,18 @@ import Link from "next/link";
 import { ArrowGlyph, PageHeader, SectionLabel, StatusTag } from "@/components/site/Editorial";
 import { apps } from "@/config/brand";
 import { getDictionary, isLocale, type Locale } from "@/i18n";
+import { pageMetadata } from "@/lib/seo";
 import { localeHref } from "@/lib/utils";
 
 /**
  * ABI introduction — `/ko/apps/abi/`, `/en/apps/abi/`.
  *
  * ABI ships as an Android APK rather than a web app, so the app catalogue links
- * here instead of to GitHub: the page tells the whole story (on-device SQLite,
- * the hybrid local/cloud route, the phase-one beta scope, how to install the
- * APK) and keeps the repository as a reference at the bottom. Every fact below
- * is taken from the ABI repository's README, not assumed.
+ * here instead of to GitHub: the page tells the whole story (hired AI staff,
+ * one-to-one chats and all-hands meetings, documents and mini-apps, the
+ * key-free default brain, on-device SQLite, how the APK arrives) and keeps the
+ * repository as a reference at the bottom. Every fact below is read from the
+ * ABI repository (package.json 4.0.0 and README, 2026-12-10), not assumed.
  */
 export async function generateMetadata({
   params,
@@ -23,14 +25,12 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dict = getDictionary(locale);
-  return {
+  return pageMetadata({
+    locale,
+    path: "apps/abi",
     title: dict.abi.title,
     description: dict.abi.lead,
-    alternates: {
-      canonical: `/${locale}/apps/abi/`,
-      languages: { ko: "/ko/apps/abi/", en: "/en/apps/abi/", "x-default": "/ko/apps/abi/" },
-    },
-  };
+  });
 }
 
 export default async function AbiPage({ params }: { params: Promise<{ locale: string }> }) {
@@ -110,17 +110,17 @@ export default async function AbiPage({ params }: { params: Promise<{ locale: st
         </ol>
       </section>
 
-      {/* Phase one scope ------------------------------------------------- */}
+      {/* What v4.0 ships, and what is next ------------------------------ */}
       <section className="border-y border-line bg-porcelain">
         <div className="shell py-section">
-          <SectionLabel>{dict.abi.phaseLabel}</SectionLabel>
-          <h2 className="mt-6 max-w-[24ch] font-serif text-display-m text-ink">{dict.abi.phaseTitle}</h2>
+          <SectionLabel>{dict.abi.scopeLabel}</SectionLabel>
+          <h2 className="mt-6 max-w-[24ch] font-serif text-display-m text-ink">{dict.abi.scopeTitle}</h2>
 
           <div className="grid-12 mt-12 gap-y-12">
             <div className="col-span-12 md:col-span-6">
-              <h3 className="eyebrow text-brass">{dict.abi.phaseInTitle}</h3>
+              <h3 className="eyebrow text-brass">{dict.abi.scopeInTitle}</h3>
               <ul className="mt-4 border-t border-line">
-                {dict.abi.phaseIn.map((item) => (
+                {dict.abi.scopeIn.map((item) => (
                   <li
                     key={item}
                     className="border-b border-line py-3 font-sans text-[0.875rem] leading-[1.7] text-ink"
@@ -131,9 +131,9 @@ export default async function AbiPage({ params }: { params: Promise<{ locale: st
               </ul>
             </div>
             <div className="col-span-12 md:col-span-6">
-              <h3 className="eyebrow">{dict.abi.phaseOutTitle}</h3>
+              <h3 className="eyebrow">{dict.abi.scopeNextTitle}</h3>
               <ul className="mt-4 border-t border-line">
-                {dict.abi.phaseOut.map((item) => (
+                {dict.abi.scopeNext.map((item) => (
                   <li
                     key={item}
                     className="border-b border-line py-3 font-sans text-[0.875rem] leading-[1.7] text-muted"
@@ -146,7 +146,7 @@ export default async function AbiPage({ params }: { params: Promise<{ locale: st
           </div>
 
           <p className="mt-10 max-w-measure font-sans text-[0.8125rem] leading-relaxed text-muted">
-            {dict.abi.phaseNote}
+            {dict.abi.scopeNote}
           </p>
         </div>
       </section>

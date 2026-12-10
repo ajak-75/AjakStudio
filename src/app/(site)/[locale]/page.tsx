@@ -14,6 +14,7 @@ import {
   showcase,
 } from "@/config/brand";
 import { getDictionary, isLocale, type Locale } from "@/i18n";
+import { pageMetadata } from "@/lib/seo";
 import { formatEditorialDate, localeHref } from "@/lib/utils";
 
 export async function generateMetadata({
@@ -24,10 +25,12 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dict = getDictionary(locale);
-  return {
+  return pageMetadata({
+    locale,
     title: `${brand.name} — ${dict.meta.tagline}`,
     description: dict.meta.description,
-  };
+    absolute: true,
+  });
 }
 
 const universeApps = apps.filter((app) => app.group === "universe");

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { PageHeader } from "@/components/site/Editorial";
 import { news } from "@/config/brand";
 import { getDictionary, isLocale, type Locale } from "@/i18n";
+import { pageMetadata } from "@/lib/seo";
 import { formatEditorialDate } from "@/lib/utils";
 
 export async function generateMetadata({
@@ -13,11 +14,12 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dict = getDictionary(locale);
-  return {
+  return pageMetadata({
+    locale,
+    path: "news",
     title: dict.news.title,
     description: dict.news.lead,
-    alternates: { canonical: `/${locale}/news/` },
-  };
+  });
 }
 
 export default async function NewsPage({ params }: { params: Promise<{ locale: string }> }) {

@@ -6,7 +6,8 @@ import { Footer } from "@/components/site/Footer";
 import { Header } from "@/components/site/Header";
 import { brand } from "@/config/brand";
 import { getDictionary, isLocale, localeMeta, locales, type Locale } from "@/i18n";
-import { siteUrl } from "@/lib/env";
+import { SITE_URL } from "@/lib/env";
+import { pageMetadata } from "@/lib/seo";
 
 import "../../globals.css";
 
@@ -53,36 +54,16 @@ export async function generateMetadata({
   if (!isLocale(raw)) return {};
   const locale: Locale = raw;
   const dict = getDictionary(locale);
+  const title = `${brand.name} — ${dict.meta.tagline}`;
 
   return {
-    metadataBase: new URL(siteUrl || "http://localhost:3000"),
+    metadataBase: new URL(SITE_URL),
+    ...pageMetadata({ locale, title, description: dict.meta.description, absolute: true }),
     title: {
-      default: `${brand.name} — ${dict.meta.tagline}`,
+      default: title,
       template: `%s — ${brand.name}`,
     },
-    description: dict.meta.description,
     applicationName: brand.name,
-    alternates: {
-      canonical: `/${locale}/`,
-      languages: {
-        ko: "/ko/",
-        en: "/en/",
-        "x-default": "/ko/",
-      },
-    },
-    openGraph: {
-      type: "website",
-      siteName: brand.name,
-      locale: localeMeta[locale].ogLocale,
-      title: `${brand.name} — ${dict.meta.tagline}`,
-      description: dict.meta.description,
-      url: `/${locale}/`,
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: `${brand.name} — ${dict.meta.tagline}`,
-      description: dict.meta.description,
-    },
     icons: {
       icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
     },

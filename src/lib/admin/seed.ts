@@ -62,9 +62,9 @@ export const defaultHeroSnapshot: HeroSnapshot = {
       headline: "디지털 세계를\n하나의 브랜드로\n엮어 갑니다",
       headlineEn: "The digital world,\nwoven into one brand",
       subcopy:
-        "다섯 개의 앱, 여덟 개의 채널, 그리고 아직 이름 없는 다음 프로젝트까지. 흩어져 있던 디지털 사업을 한곳에 모아 세계에 보여 주는 본부를 만듭니다.",
+        "아홉 개의 앱과 게임, 열한 개의 채널, 그리고 아직 이름 없는 다음 프로젝트까지. 흩어져 있던 디지털 사업을 한곳에 모아 세계에 보여 주는 본부를 만듭니다.",
       subcopyEn:
-        "Five apps, eight channels, and a next project that has no name yet — one headquarters for a scattered digital business.",
+        "Nine apps and games, eleven channels, and a next project that has no name yet — one headquarters for a scattered digital business.",
       x: 0.055,
       y: 0.245,
       align: "left",
@@ -97,8 +97,8 @@ export const defaultHeroSnapshot: HeroSnapshot = {
       kicker: "AjakStudio",
       headline: "디지털 세계를\n하나의 브랜드로\n엮어 갑니다",
       headlineEn: "The digital world,\ninto one brand",
-      subcopy: "다섯 개의 앱, 여덟 개의 채널, 그리고 다음 프로젝트까지. 흩어진 디지털 사업을 한곳에 모읍니다.",
-      subcopyEn: "Five apps, eight channels, and the next project — one place for a scattered digital business.",
+      subcopy: "아홉 개의 앱과 게임, 열한 개의 채널, 그리고 다음 프로젝트까지. 흩어진 디지털 사업을 한곳에 모읍니다.",
+      subcopyEn: "Nine apps and games, eleven channels, and the next project — one place for a scattered digital business.",
       x: 0.07,
       y: 0.57,
       align: "left",
@@ -156,8 +156,8 @@ function seedContents(): ContentRecord[] {
     {
       key: "hero.lead",
       slot: "HOME",
-      ko: "다섯 개의 앱, 여덟 개의 채널, 그리고 아직 이름 없는 다음 프로젝트까지.",
-      en: "Five apps, eight channels, and a next project that has no name yet.",
+      ko: "아홉 개의 앱과 게임, 열한 개의 채널, 그리고 아직 이름 없는 다음 프로젝트까지.",
+      en: "Nine apps and games, eleven channels, and a next project that has no name yet.",
     },
     {
       key: "about.lead",
@@ -247,7 +247,7 @@ function seedProjects(): ProjectRecord[] {
   }> = [
     {
       title: "AjakStudio 공식 사이트",
-      goal: "5개 앱·8개 채널을 잇는 공개 사이트와 비공개 Control Center를 0원 인프라로 운영",
+      goal: "9개 앱·게임과 11개 채널을 잇는 공개 사이트와 비공개 Control Center를 0원 인프라로 운영",
       status: "in_progress",
       phase: 4,
       target: "2026-11-30",
@@ -375,8 +375,8 @@ function seedRepos(): RepoRecord[] {
     {
       name: "ajak-75/ABI-ai-agent",
       url: "https://github.com/ajak-75/ABI-ai-agent",
-      role: "ABI — Android AI Agent",
-      visibility: "private",
+      role: "ABI — 1인 사업자 AI 직원 (Android)",
+      visibility: "public",
       branch: "main",
       note: "APK 배포 저장소",
     },

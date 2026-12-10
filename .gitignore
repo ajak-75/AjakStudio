@@ -44,3 +44,9 @@ supabase/.temp/
 
 # local scratch (plate build previews)
 .tmp-plate/
+
+# local scratch (showcase / studio capture scripts, deploy bundles)
+.tmp-showcase/
+.tmp-swglobal/
+.tmp-shot.py
+ajakstudio-deploy-*.zip

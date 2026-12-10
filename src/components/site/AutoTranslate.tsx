@@ -33,9 +33,8 @@ const STORAGE_KEY = "gdu-autolang";
 const CACHE_KEY = "gdu-tr-cache-v1";
 const BASE_LANGS = ["ko", "en"];
 
-/** Brand marks and numerals that must never be rewritten. */
+/** Brand marks, Korean culture terms and numerals that must never be rewritten. */
 const PROTECT = [
-  "AjakStudio",
   "AjakStudio",
   "Ajak Studio",
   "AjakStudioKFN",
@@ -43,16 +42,24 @@ const PROTECT = [
   "KOMI & MOMO",
   "KOMI-Diary",
   "KOMI & MOMO POP",
-  "KOMI & MOMO BUBBLE MERGE",
+  "KOMI & MOMO BUBBLE SHOOTER",
   "MOMO ADVENTURE RUN",
   "K-Sajoo",
   "ABI",
   "Ajak",
   "HOJAKDO",
   "Danjjan Sallim",
+  "단짠살림",
   "KFN",
   "KOMI's Unnie",
   "SQLite",
+  // Korean terms a machine translator turns into the wrong word: 사주 became 社主
+  // (company owner) and 단청 is a Korean pattern untranslatable out of context
+  // (audit 2026-12-11, P-6).
+  "사주",
+  "만세력",
+  "단청",
+  "민화",
 ];
 
 type Cache = Record<string, string>;

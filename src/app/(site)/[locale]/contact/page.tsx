@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { ArrowGlyph, PageHeader, SectionLabel } from "@/components/site/Editorial";
 import { brand, channels } from "@/config/brand";
 import { getDictionary, isLocale, type Locale } from "@/i18n";
+import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({
   params,
@@ -12,13 +13,22 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dict = getDictionary(locale);
-  return {
+  return pageMetadata({
+    locale,
+    path: "contact",
     title: dict.contact.title,
     description: dict.contact.lead,
-    alternates: { canonical: `/${locale}/contact/` },
-  };
+  });
 }
 
+/**
+ * `/ko/contact/`, `/en/contact/`.
+ *
+ * One direct route in — the studio inbox — and the official channels. No form:
+ * a form needs somewhere to receive and keep the message, and until that inbox
+ * exists a placeholder box on a public page reads as unfinished work
+ * (audit 2026-12-11, LB-3). The email is a `mailto:` so it works with no server.
+ */
 export default async function ContactPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale: raw } = await params;
   if (!isLocale(raw)) return null;
@@ -75,15 +85,27 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
 
           <div className="col-span-12 md:col-span-6 md:col-start-7">
             <div className="border border-line bg-porcelain p-8 md:p-10">
-              <div className="flex items-center justify-between">
-                <p className="eyebrow">{dict.contact.formLabel}</p>
-                <span className="font-sans text-[0.5625rem] uppercase tracking-[0.16em] text-brass">
-                  {dict.contact.formPending}
-                </span>
+              <div>
+                <p className="eyebrow">{dict.contact.directLabel}</p>
+                <p className="mt-6 font-serif text-[1.375rem] leading-snug text-ink">
+                  {dict.contact.directBody}
+                </p>
+
+                {brand.email ? (
+                  <a
+                    href={`mailto:${brand.email}?subject=AjakStudio`}
+                    className="mt-10 inline-flex items-center gap-3 border border-ink px-6 py-3 font-sans text-[0.6875rem] uppercase tracking-[0.16em] text-ink transition-colors hover:bg-ink hover:text-paper"
+                  >
+                    {dict.contact.emailCta}
+                    <ArrowGlyph />
+                  </a>
+                ) : null}
               </div>
-              <p className="mt-6 font-serif text-[1.375rem] leading-snug text-ink">{dict.contact.note}</p>
-              <p className="mt-8 border-t border-line pt-4 font-sans text-[0.75rem] leading-relaxed text-muted">
-                {brand.name} · {brand.base[locale]}
+
+              <p className="mt-10 border-t border-line pt-4 font-sans text-[0.75rem] leading-relaxed text-muted">
+                <span className="uppercase tracking-[0.16em]">{dict.contact.studioLabel}</span>
+                <span className="mx-2 text-line">/</span>
+                {dict.contact.studioNote}
               </p>
             </div>
           </div>

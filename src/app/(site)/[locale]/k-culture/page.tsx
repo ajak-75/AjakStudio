@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowGlyph, PageHeader, SectionLabel } from "@/components/site/Editorial";
 import { appHref, apps } from "@/config/brand";
 import { getDictionary, isLocale, type Locale } from "@/i18n";
+import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({
   params,
@@ -13,11 +14,12 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dict = getDictionary(locale);
-  return {
+  return pageMetadata({
+    locale,
+    path: "k-culture",
     title: dict.kCulture.title,
     description: dict.kCulture.lead,
-    alternates: { canonical: `/${locale}/k-culture/` },
-  };
+  });
 }
 
 export default async function KCulturePage({ params }: { params: Promise<{ locale: string }> }) {

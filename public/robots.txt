@@ -1,3 +1,7 @@
 User-agent: *
+Allow: /
 Disallow: /ko/admin/
 Disallow: /en/admin/
+Disallow: /admin
+
+Sitemap: https://ajakstudio.com/sitemap.xml

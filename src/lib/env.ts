@@ -21,4 +21,24 @@ export const isSupabaseConfigured =
 /** Canonical origin for absolute URLs (OG tags, canonical links). Optional. */
 export const siteUrl = trimmed(process.env.NEXT_PUBLIC_SITE_URL).replace(/\/+$/, "");
 
+/**
+ * The origin every absolute URL is built from. `.env.production` sets
+ * `NEXT_PUBLIC_SITE_URL=https://ajakstudio.com`; this fallback means a build
+ * without the variable still emits the launch domain instead of `localhost`,
+ * which used to leak into canonical, og:url and hreflang (audit B-2).
+ */
+export const SITE_URL = siteUrl || "https://ajakstudio.com";
+
 export const siteEnvironment = trimmed(process.env.NEXT_PUBLIC_SITE_ENV) || "development";
+
+/**
+ * Whether the Control Center (`/{locale}/admin/`) is part of this build.
+ *
+ * The admin screen is local-first (IndexedDB) but it shows internal figures, so
+ * it is kept out of the public static export unless a build explicitly asks for
+ * it (`NEXT_PUBLIC_ENABLE_ADMIN=1`, for an access-locked deploy or a local
+ * build). Audit 2026-12-11, LB-4.
+ */
+export const adminInExport =
+  trimmed(process.env.NEXT_PUBLIC_ENABLE_ADMIN) === "1" || siteEnvironment !== "production";
+
