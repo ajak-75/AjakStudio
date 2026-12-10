@@ -376,7 +376,7 @@
    */
   @media (max-aspect-ratio: 21 / 20) {
     .showcase-plate img {
-      object-position: 100% 100%;
+      object-position: 97% 100%;
     }
   }
 
