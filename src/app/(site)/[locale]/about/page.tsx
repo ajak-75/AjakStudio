@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { ArrowGlyph, BrandText, PageHeader, SectionLabel } from "@/components/site/Editorial";
+import { OperatingCompanyMark } from "@/components/site/OperatingCompanyMark";
 import { appHref, apps, brand } from "@/config/brand";
 import { getDictionary, isLocale, type Locale } from "@/i18n";
 import { pageMetadata } from "@/lib/seo";
@@ -185,6 +186,8 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
             <p className="mt-4 font-sans text-[0.875rem] text-graphite">
               {brand.name} · {brand.base[locale]}
             </p>
+            {/* The operating company closes the page with its own mark. */}
+            <OperatingCompanyMark className="mt-7" logoHeight={22} />
           </div>
           <div className="col-span-12 md:col-span-7 md:col-start-6">
             <p className="font-serif text-display-s leading-snug text-ink">

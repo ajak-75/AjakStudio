@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { BrandText } from "@/components/site/Editorial";
+import { OperatingCompanyMark } from "@/components/site/OperatingCompanyMark";
 import { brand, domesticChannels, globalChannels, menus, showcase } from "@/config/brand";
 import type { Dictionary, Locale } from "@/i18n";
 import { localeHref } from "@/lib/utils";
@@ -26,9 +26,8 @@ export function Footer({ locale, dict }: FooterProps) {
             <p className="font-sans text-[0.8125rem] font-medium leading-[1.6] tracking-[0.14em]">
               {brand.name}
             </p>
-            <p className="mt-1.5 font-sans text-[0.625rem] uppercase tracking-[0.16em] text-brass">
-              <BrandText text={dict.footer.operatedBy} />
-            </p>
+            {/* The parent company as its own mark, not as a second line of words. */}
+            <OperatingCompanyMark className="mt-4" logoHeight={22} />
             <p className="mt-6 max-w-[22rem] font-serif text-[1.5rem] leading-[1.25] text-ink">
               {dict.footer.tagline}
             </p>
