@@ -249,8 +249,8 @@ export const apps: readonly AppEntry[] = [
     group: "independent",
     tagline: { ko: "1인 사업자의 AI 직원 사령부", en: "An AI staff headquarters for a business of one" },
     summary: {
-      ko: "이름과 역할을 붙인 AI 직원을 채용해 1:1 대화와 전체 회의로 일하고, 회사 서류·상세페이지·카드뉴스·PPT·미니앱까지 만드는 안드로이드 앱. 키 없이 기본 AI가 붙고, 모든 기록은 기기 안에 남습니다.",
-      en: "Hire AI staff by name and role, work through one-to-one chats and all-hands meetings, and produce company documents, detail pages, card news, decks and mini-apps. A default AI needs no key, and every record stays on the device.",
+      ko: "이름과 역할을 붙인 AI 직원을 채용해 1:1 대화와 전체 회의로 일하고, 내 가게 1페이지 영업 사이트부터 회사 서류·상세페이지·카드뉴스·PPT·미니앱까지 만드는 안드로이드 앱. 키 없이 기본 AI가 붙고, 모든 기록은 기기 안에 남습니다.",
+      en: "Hire AI staff by name and role, work through one-to-one chats and all-hands meetings, and produce everything from a one-page sales site for your shop to company documents, detail pages, card news, decks and mini-apps. A default AI needs no key, and every record stays on the device.",
     },
     category: "utility",
     platform: "android",

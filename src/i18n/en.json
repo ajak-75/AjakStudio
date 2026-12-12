@@ -132,7 +132,7 @@
     "story": [
       "The world I carried for twenty years — in 2026, I began bringing it into reality.",
       "MOMO, my beloved long-haired chihuahua, became the motif for two characters, KOMI and MOMO — and with them a diary app and its games opened in sixteen languages.",
-      "Beside them I set apps no language barrier can stop: Ajak, the fifteen-language mini social network; K-Sajoo, read through the manse calendar; and ABI, the agent that remembers inside your phone.",
+      "Beside them I set apps no language barrier can stop: Ajak, the fifteen-language mini social network; K-Sajoo, read through the manse calendar; and ABI, the AI staff headquarters for a one-person business.",
       "More than one person can carry alone, so the ideas I have held for twenty years come out one by one, together with my AI employees. Planning, drawing, writing code, shipping, fixing — we divide the work every day.",
       "The work of making it known I have given to the channels: on the global channels K-culture is rewritten in each country's language, and in Korea the name Danjjan Sallim looks after the home and its goods. Where content meets people and commerce meets daily life. And next comes the brand that carries this world's name."
     ],
@@ -208,11 +208,11 @@
   "abi": {
     "eyebrow": "OUR APPS · ABI",
     "title": "ABI — the AI staff headquarters for a one-person business",
-    "lead": "ABI is an Android app for running a one-person business with AI staff you name and assign. One-to-one chats and all-hands meetings, company documents, detail pages, card news and decks, a document vault, and mini-app building all happen in one app. It answers with a real model from the first launch — no API key required.",
+    "lead": "ABI is an Android app for running a one-person business with AI staff you name and assign. From a one-page sales site for your shop to company documents, detail pages, card news and decks, a document vault, and mini-app building — it all happens in one app. Work with your staff through one-to-one chats and all-hands meetings, and it answers with a real model from the first launch — no API key required.",
     "meta": [
       {
         "label": "Stage",
-        "value": "v4.0 · APK release"
+        "value": "v4.1 · beta APK"
       },
       {
         "label": "Platform",
@@ -239,7 +239,7 @@
         "body": "The staff roster, chats, generated documents, mini-apps and to-dos all stay in the phone's SQLite. A document reopens for copying, exports to PDF, prints and shares, and the whole set moves as a backup JSON."
       },
       {
-        "title": "A keyboard-free default brain",
+        "title": "A key-free default brain",
         "body": "From the first launch a real model answers without any key. Free public gateways are tried in order; if all fail, the built-in engine computes sourcing margins, social copy, schedules and customer replies itself. Personal Groq or Gemini keys exist only under Advanced settings (optional)."
       },
       {
@@ -251,10 +251,12 @@
         "body": "Before answering, ABI searches in real time and separates what it confirmed from what it could not, marked [verified] and [unverified]. Missing costs, fees or prices are requested rather than invented, and a blocked search is reported as “live search unavailable — not estimating”."
       }
     ],
-    "scopeLabel": "V4.0 SCOPE",
+    "scopeLabel": "V4.1 SCOPE",
     "scopeTitle": "What works now, and what comes next",
     "scopeInTitle": "Working now",
     "scopeIn": [
+      "A one-page sales site for your shop — name, one-line intro, strengths and contacts in, a real HTML file out: share it, copy the code, PDF, print, keep and regenerate",
+      "Five tabs — Staff, Chat, Docs & Apps, To-dos, Company",
       "First-launch onboarding — your title and company, an empty team or four recommended starters",
       "Hiring, renaming, editing roles and duties, deactivating staff",
       "One-to-one chats and all-hands meetings, with copy and phone actions on every answer",
@@ -269,7 +271,7 @@
       "Sync between phones — every record stays on the device and moves as backup JSON.",
       "An iOS build — Android ships first."
     ],
-    "scopeNote": "The current release is v4.0 (2026-12-10): zero type errors, and zero console or page errors at 390×844. It is not in the store yet.",
+    "scopeNote": "The current release is the v4.1 beta. It is not in the store yet and there is no public download link — the APK arrives through a private link.",
     "installLabel": "ANDROID APK",
     "installTitle": "Installing",
     "installSteps": [

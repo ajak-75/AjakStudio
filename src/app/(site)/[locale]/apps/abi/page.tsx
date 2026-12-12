@@ -12,10 +12,11 @@ import { localeHref } from "@/lib/utils";
  *
  * ABI ships as an Android APK rather than a web app, so the app catalogue links
  * here instead of to GitHub: the page tells the whole story (hired AI staff,
- * one-to-one chats and all-hands meetings, documents and mini-apps, the
- * key-free default brain, on-device SQLite, how the APK arrives) and keeps the
- * repository as a reference at the bottom. Every fact below is read from the
- * ABI repository (package.json 4.0.0 and README, 2026-12-10), not assumed.
+ * one-to-one chats and all-hands meetings, the one-page shop sales site,
+ * documents and mini-apps, the key-free default brain, on-device SQLite, how
+ * the APK arrives) and keeps the repository as a reference at the bottom.
+ * Every fact below is read from the ABI repository (package.json 4.1.0 and
+ * README, 2026-12-12), not assumed.
  */
 export async function generateMetadata({
   params,
@@ -110,7 +111,7 @@ export default async function AbiPage({ params }: { params: Promise<{ locale: st
         </ol>
       </section>
 
-      {/* What v4.0 ships, and what is next ------------------------------ */}
+      {/* What v4.1 ships, and what is next ------------------------------ */}
       <section className="border-y border-line bg-porcelain">
         <div className="shell py-section">
           <SectionLabel>{dict.abi.scopeLabel}</SectionLabel>
