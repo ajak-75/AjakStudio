@@ -162,7 +162,7 @@ function near(a, b, eps = 0.001) {
 {
   const data = seed.createSeedData();
   check("seed: nine apps", data.apps.length === 9);
-  check("seed: nine live or beta apps", data.apps.filter((a) => a.status !== "coming_soon").length === 9);
+  check("seed: eight live or beta apps", data.apps.filter((a) => a.status !== "coming_soon").length === 8);
   check("seed: eleven channels", data.channels.length === 11);
   check("seed: two built-in images", data.images.length === 2);
   check("seed: builtin images resolve to public files", data.images.every((i) => i.publicUrl && i.publicUrl.startsWith("/hero/")));

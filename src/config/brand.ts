@@ -107,11 +107,6 @@ export const brand = {
    */
   parent: {
     name: "SW Global",
-    /**
-     * The official wordmark, cut out of its white sheet (transparent PNG, trimmed)
-     * and served as-is: the static export has no image optimizer.
-     */
-    logo: { src: "/brand/sw-global-logo.png", width: 840, height: 97 } as const,
     /** The one-line brand attribution, in each locale's own grammar. */
     attribution: {
       ko: "AjakStudio는 SW Global이 운영하는 브랜드 스튜디오입니다.",
@@ -294,8 +289,10 @@ export const apps: readonly AppEntry[] = [
     },
     category: "culture",
     platform: "web",
-    status: "live",
-    url: "https://kiddo-gallery.pages.dev",
+    // Paused 2026-12-14: the site serves a blank page for now, so the row
+    // shows "준비 중 / Coming soon" with no link. Restore the URL to reopen.
+    status: "coming_soon",
+    url: null,
     repo: null,
     year: "2026",
   },
