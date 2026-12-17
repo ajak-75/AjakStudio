@@ -6,25 +6,46 @@ import { localeHref } from "@/lib/utils";
 
 /**
  * The hojakdo plate: one square canvas holding the clay pine, magpie and tiger
- * exactly as the artist's final original — a single still image, no cut-out
- * parts and no motion. Its outer paper margin is feathered into the hero hanji,
- * so the sheet has no visible square edge.
+ * exactly as the artist's final original — a single still image, and over it the
+ * artist's own short film of the same sheet: the magpie stirring on the branch,
+ * the paper and the tiger holding still. The film was tone-matched to this
+ * hero's hanji (its own paper moved from #EDDCC1 to the page's #F0E7D3), so the
+ * sheet lies on the page with no card, no frame and no square edge.
  */
 function HojakdoPlate({ alt, className = "" }: { alt: string; className?: string }) {
   return (
     <div className={`hojakdo-plate ${className}`}>
-      <picture>
-        <source srcSet="/hero/hojakdo-plate.webp" type="image/webp" />
+      <picture className="hojakdo-still">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           className="hojakdo-base"
-          src="/hero/hojakdo-plate.png"
+          src="/videos/hero-hojakdo-poster.jpg"
           alt={alt}
-          width={1600}
-          height={1600}
+          width={720}
+          height={720}
           fetchPriority="high"
         />
       </picture>
+      {/*
+       * The film sits on the still. It is the same opening frame, so nothing
+       * jumps when playback starts, and the still is what a visitor sees when
+       * they have asked the system for less motion, when the browser declines
+       * to start it, or when the file cannot be fetched.
+       */}
+      <video
+        className="hojakdo-film"
+        poster="/videos/hero-hojakdo-poster.jpg"
+        aria-hidden="true"
+        autoPlay
+        loop
+        muted
+        playsInline
+        preload="auto"
+        tabIndex={-1}
+        disablePictureInPicture
+      >
+        <source src="/videos/hero-hojakdo.mp4" type="video/mp4" />
+      </video>
     </div>
   );
 }
@@ -37,32 +58,28 @@ function HojakdoPlate({ alt, className = "" }: { alt: string; className?: string
  * anchored to the left and bottom and is tall enough to leave through the top
  * edge, with the story in the right half.
  *
+ * One plate, one film: the same element is in the flow on a phone and taken out
+ * of it on a computer, so the browser fetches and decodes the film once.
+ *
  * Right: the story — the worldview this studio is building, not a list.
  */
 export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   return (
     <section className="hanji-hero relative isolate overflow-hidden border-b border-line">
-      {/* Phone plate — full width, flush under the header --------------------- */}
-      <figure className="relative lg:hidden">
-        <HojakdoPlate alt={dict.home.plate.alt} />
-        <figcaption className="border-t border-line">
-          <div className="shell flex items-baseline justify-between gap-4 py-2.5">
-            <span className="eyebrow text-graphite">{dict.home.plate.title}</span>
-            <span className="font-sans text-[0.5625rem] uppercase tracking-[0.16em] text-muted">
-              {dict.home.plate.meta}
-            </span>
-          </div>
-        </figcaption>
-      </figure>
-
       <div className="relative">
-        {/* Desktop plate — leaves through the left and top edges ------------- */}
-        <div
-          aria-hidden
-          className="pointer-events-none absolute bottom-0 left-0 hidden aspect-square h-[102%] max-h-[min(44rem,52vw)] select-none lg:block"
-        >
-          <HojakdoPlate alt="" />
-        </div>
+        {/* Phone: plate full width, flush under the header. Computer: anchored
+            to the left and bottom, leaving through the top edge. ------------ */}
+        <figure className="relative lg:pointer-events-none lg:absolute lg:bottom-0 lg:left-0 lg:aspect-square lg:h-[102%] lg:max-h-[min(44rem,52vw)] lg:select-none">
+          <HojakdoPlate alt={dict.home.plate.alt} />
+          <figcaption className="border-t border-line lg:hidden">
+            <div className="shell flex items-baseline justify-between gap-4 py-2.5">
+              <span className="eyebrow text-graphite">{dict.home.plate.title}</span>
+              <span className="font-sans text-[0.5625rem] uppercase tracking-[0.16em] text-muted">
+                {dict.home.plate.meta}
+              </span>
+            </div>
+          </figcaption>
+        </figure>
 
         {/* Words — right on desktop, below the plate on a phone -------------- */}
         <div className="shell relative">

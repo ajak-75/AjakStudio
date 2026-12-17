@@ -540,28 +540,70 @@
 /* ==========================================================================
    HOME hero — the hojakdo plate.
 
-   One square still image: the clay pine, magpie and tiger exactly as the
-   artist's final original. The sheet's own paper is tone-matched to this
-   hero's hanji and its outer margin feathered to alpha 0, so the plate lies
-   on the page with no card, no frame and no square edge. Nothing on it moves.
+   One square canvas: the clay pine, magpie and tiger exactly as the artist's
+   final original, now the artist's own film of that sheet. Its paper is
+   tone-matched to this hero's hanji, so the plate lies on the page with no
+   card, no frame and no square edge — on a phone it runs edge to edge, and on
+   a computer it leaves through the left and top edges.
+
+   Two layers, one sheet: the still (the film's opening frame, also its poster)
+   and the film over it. The still is what shows when a visitor asked the system
+   for less motion, when the browser declines to start playback, or when the
+   film cannot be fetched — so the hero is never empty and never jumps.
    ========================================================================== */
 .hojakdo-plate {
   position: relative;
   aspect-ratio: 1 / 1;
   width: 100%;
+
+  /*
+   * The sheet's inner edges — right and bottom — are feathered into the hanji
+   * along the artwork's own paper margin, so the film's square edge never
+   * draws a line on the page. The left and top edges stay cut: there the sheet
+   * runs out of the screen on a phone, and out of the page's top edge on a
+   * computer. The masks are the plate's own 7% feather curve, with each edge
+   * held inside the paper the artwork leaves around the tiger.
+   */
+  -webkit-mask-image: url("/videos/hero-hojakdo-mask-phone.png");
+  mask-image: url("/videos/hero-hojakdo-mask-phone.png");
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+@media (min-width: 1024px) {
+  .hojakdo-plate {
+    -webkit-mask-image: url("/videos/hero-hojakdo-mask-wide.png");
+    mask-image: url("/videos/hero-hojakdo-mask-wide.png");
+  }
 }
 .hojakdo-plate > picture,
 .hojakdo-plate picture img,
-.hojakdo-plate .hojakdo-base {
+.hojakdo-plate .hojakdo-base,
+.hojakdo-plate .hojakdo-film {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
 }
 .hojakdo-plate picture img,
-.hojakdo-plate .hojakdo-base {
+.hojakdo-plate .hojakdo-base,
+.hojakdo-plate .hojakdo-film {
   object-fit: contain;
   user-select: none;
+}
+
+/* The film is decoration over the still: no controls, no clicks, no drag. */
+.hojakdo-plate .hojakdo-film {
+  pointer-events: none;
+  background: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hojakdo-plate .hojakdo-film {
+    display: none;
+  }
 }
 
   /* Scroll cue — a hairline that draws itself downward, once per beat. */
