@@ -107,6 +107,11 @@ export const brand = {
    */
   parent: {
     name: "SW Global",
+    /**
+     * The official wordmark, cut out of its white sheet (transparent PNG, trimmed)
+     * and served as-is: the static export has no image optimizer.
+     */
+    logo: { src: "/brand/sw-global-logo.png", width: 840, height: 97 } as const,
     /** The one-line brand attribution, in each locale's own grammar. */
     attribution: {
       ko: "AjakStudio는 SW Global이 운영하는 브랜드 스튜디오입니다.",
