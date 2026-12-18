@@ -132,7 +132,7 @@
     "story": [
       "The world I carried for twenty years — in 2026, I began bringing it into reality.",
       "MOMO, my beloved long-haired chihuahua, became the motif for two characters, KOMI and MOMO — and with them a diary app and its games opened in sixteen languages.",
-      "Beside them I set apps no language barrier can stop: Ajak, the fifteen-language mini social network; K-Sajoo, read through the manse calendar; and ABI, the AI staff headquarters for a one-person business.",
+      "Beside them I set apps no language barrier can stop: Ajak, the fifteen-language mini social network; K-Sajoo, read through the manse calendar; and ABI, Director Abi for shop owners.",
       "More than one person can carry alone, so the ideas I have held for twenty years come out one by one, together with my AI employees. Planning, drawing, writing code, shipping, fixing — we divide the work every day.",
       "The work of making it known I have given to the channels: on the global channels K-culture is rewritten in each country's language, and in Korea the name Danjjan Sallim looks after the home and its goods. Where content meets people and commerce meets daily life. And next comes the brand that carries this world's name."
     ],
@@ -207,80 +207,76 @@
   },
   "abi": {
     "eyebrow": "OUR APPS · ABI",
-    "title": "ABI — the AI staff headquarters for a one-person business",
-    "lead": "ABI is an Android app for running a one-person business with AI staff you name and assign. From a one-page sales site for your shop to company documents, detail pages, card news and decks, a document vault, and mini-app building — it all happens in one app. Work with your staff through one-to-one chats and all-hands meetings, and it answers with a real model from the first launch — no API key required.",
+    "title": "ABI — Abi, a director who quietly gets it done",
+    "lead": "“Abi” is a traditional Korean word elders used for a married man — a father figure: gruff and quiet, but doing everything with love. ABI is an Android app made only for shop owners. It is not an app that teaches you AI; it is an app you can use without knowing AI at all. You know your shop — Director Abi does the rest.",
     "meta": [
       {
         "label": "Stage",
-        "value": "v4.1 · beta APK"
+        "value": "Beta APK"
       },
       {
         "label": "Platform",
         "value": "Android · APK"
       },
       {
-        "label": "Storage",
-        "value": "On-device SQLite"
+        "label": "Language",
+        "value": "Korean first"
       },
       {
-        "label": "Stack",
-        "value": "Expo SDK 58 · React Native · TypeScript"
+        "label": "For",
+        "value": "Shop owners only"
       }
     ],
     "whyLabel": "WHY ABI",
-    "whyTitle": "A headquarters of hired staff, for a business of one",
-    "whyBody": "A one-person business has no departments. ABI puts named AI staff in that space. Give each one a role, a set of duties and a way of speaking: a one-to-one chat answers from that staff member's point of view, and an all-hands meeting has every participant report one item from their own work. You choose what the app calls you, and the company name, industry and shared rules are injected into every staff member automatically.",
+    "whyTitle": "Not an app to learn AI — an app to delegate to",
+    "whyBody": "ABI is built so owners who do not know AI yet can use it easily. No complicated menus: large, comfortable text and few buttons. Just ask, the way you would talk to a person, and receive the result. Customers only ever see your shop — Director Abi appears only on the owner's screens.",
     "architectureLabel": "STRUCTURE",
-    "architectureTitle": "Stored on the phone first, outward only when needed",
-    "architectureLead": "Chats, documents, mini-apps and to-dos accumulate in the phone's SQLite. Only an answer's reasoning goes out, trying free AI gateways in order and falling back to a zero-cost built-in engine when none answers. Personal API keys live only under Advanced settings (optional), and their full value is never shown on screen.",
+    "architectureTitle": "Four things on the home screen. That is all.",
+    "architectureLead": "The home screen has four large buttons, in order, from making your homepage to replying to customers.",
     "layers": [
       {
-        "title": "On-device memory — SQLite",
-        "body": "The staff roster, chats, generated documents, mini-apps and to-dos all stay in the phone's SQLite. A document reopens for copying, exports to PDF, prints and shares, and the whole set moves as a backup JSON."
+        "title": "1. Make my homepage",
+        "body": "Type your shop's name and one line about it, and a one-page homepage is finished together with its link address. The top of the page is generated as an elegant design card matched to your trade, and you can swap in your own photo with one button. Story, strengths, contact details and a booking button, all on one page."
       },
       {
-        "title": "A key-free default brain",
-        "body": "From the first launch a real model answers without any key. Free public gateways are tried in order; if all fail, the built-in engine computes sourcing margins, social copy, schedules and customer replies itself. Personal Groq or Gemini keys exist only under Advanced settings (optional)."
+        "title": "2. Send the homepage link",
+        "body": "The finished link appears on one line with a copy button beside it. Send by text message or KakaoTalk from the same screen, with a photo, your greeting and the link together."
       },
       {
-        "title": "Staff and meetings — name, role, report",
-        "body": "Hire staff by giving each a name, role, duties and way of speaking. The chat tab holds one-to-one rooms and the all-hands meeting, where each participant reports one item from their own angle. Every sub-screen returns with the header's ← back and the Android back gesture."
+        "title": "3. Write my Instagram / Threads post",
+        "body": "Note your shop's news and ABI writes the post for Instagram and Threads. One large copy button, then paste."
       },
       {
-        "title": "No number without a source",
-        "body": "Before answering, ABI searches in real time and separates what it confirmed from what it could not, marked [verified] and [unverified]. Missing costs, fees or prices are requested rather than invented, and a blocked search is reported as “live search unavailable — not estimating”."
+        "title": "4. Write my customer reply",
+        "body": "Paste a customer's message and ABI drafts the reply. Copy and send as is, or adjust a little first."
       }
     ],
-    "scopeLabel": "V4.1 SCOPE",
+    "scopeLabel": "ABI SCOPE",
     "scopeTitle": "What works now, and what comes next",
     "scopeInTitle": "Working now",
     "scopeIn": [
-      "A one-page sales site for your shop — name, one-line intro, strengths and contacts in, a real HTML file out: share it, copy the code, PDF, print, keep and regenerate",
-      "Five tabs — Staff, Chat, Docs & Apps, To-dos, Company",
-      "First-launch onboarding — your title and company, an empty team or four recommended starters",
-      "Hiring, renaming, editing roles and duties, deactivating staff",
-      "One-to-one chats and all-hands meetings, with copy and phone actions on every answer",
-      "Seven company documents (quote, purchase order, transaction statement, contract, business plan, minutes, proposal)",
-      "Detail pages, card news and decks, a document vault, PDF, print and share",
-      "Mini-apps from one sentence — input, calculation and checklists inside a WebView",
-      "Per-staff to-do checklists and today's status, on-device storage and backup JSON"
+      "Make my homepage — one-page homepage and its link address in one go",
+      "Send the homepage link — one-line link with copy button, text message and KakaoTalk sending",
+      "Instagram / Threads posts — written for easy copy-and-paste",
+      "Customer replies — drafted for easy copy-and-send",
+      "See bookings customers leave on your homepage, inside the app",
+      "No login at first — after your first homepage link, link a Google account so your shop info can be recovered on a new phone"
     ],
-    "scopeNextTitle": "Next",
+    "scopeNextTitle": "Next steps",
     "scopeNext": [
-      "Google Play listing — the release ships as an APK, not through the store, for now.",
-      "Sync between phones — every record stays on the device and moves as backup JSON.",
-      "An iOS build — Android ships first."
+      "Google Play listing — for now it ships as an APK, not through the store.",
+      "A notification the moment a new booking arrives",
+      "English version — the Korean core comes first."
     ],
-    "scopeNote": "The current release is the v4.1 beta. It is not in the store yet and there is no public download link — the APK arrives through a private link.",
+    "scopeNote": "ABI is currently in beta. It is not in the store yet and there is no public download link — the install file is shared privately. New versions install straight over the previous ABI, keeping your data.",
     "installLabel": "ANDROID APK",
     "installTitle": "Installing",
     "installSteps": [
-      "Download the ABI APK you received on an Android phone. It is not in the store yet.",
-      "If Chrome blocks the install from an unknown source, allow that source in the prompt and open the file again.",
-      "The signing key is unchanged, so a new version installs straight over the previous ABI.",
-      "Developer builds are documented in the repository's docs/CI_ANDROID_APK.md and GitHub Actions workflow."
+      "Download the ABI APK you received on your Android phone. It is not in the store yet.",
+      "If Chrome blocks installs from unknown sources, allow that source as guided and open the file again.",
+      "The signing key is the same, so new versions install straight over the previous ABI."
     ],
-    "installNote": "The APK arrives through a private cloud link. The web preview exists to check the same screens in a browser.",
+    "installNote": "The APK is shared through a private link. The app itself is Korean-first while its core is strengthened.",
     "repoLabel": "REFERENCE",
     "repoTitle": "Source and design documents",
     "repoBody": "This page is an introduction. ABI's source, design and verification documents and CI build history live in the repository below.",

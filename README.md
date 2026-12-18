@@ -34,7 +34,7 @@ npm run build     # 정적 export → out/
 | Build command | `npm ci && npm run build` |
 | Build output directory | `out` |
 | Node version | 20 이상 (환경변수 `NODE_VERSION=22`) |
-| 환경변수 | `NEXT_PUBLIC_SITE_URL`(예: `https://ajakstudio.com`), `NEXT_PUBLIC_SITE_ENV=production`, `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` |
+| 환경변수 | `NEXT_PUBLIC_SITE_URL`(예: `https://ajakstudio-web.pages.dev`), `NEXT_PUBLIC_SITE_ENV=production`, `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` |
 
 `next.config.ts`에 `output: "export"`, `trailingSlash: true`가 설정되어 있어 모든 경로가
 `/ko/apps/index.html` 형태로 생성됩니다. 서버 런타임·Functions는 사용하지 않습니다.
