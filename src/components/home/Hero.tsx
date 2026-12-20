@@ -19,7 +19,7 @@ function HojakdoPlate({ alt, className = "" }: { alt: string; className?: string
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           className="hojakdo-base"
-          src="/videos/hero-hojakdo-poster.jpg"
+          src="/videos/hero-hojakdo-poster.jpg?v=20261220"
           alt={alt}
           width={720}
           height={720}
@@ -34,7 +34,7 @@ function HojakdoPlate({ alt, className = "" }: { alt: string; className?: string
        */}
       <video
         className="hojakdo-film"
-        poster="/videos/hero-hojakdo-poster.jpg"
+        poster="/videos/hero-hojakdo-poster.jpg?v=20261220"
         aria-hidden="true"
         autoPlay
         loop
@@ -44,7 +44,7 @@ function HojakdoPlate({ alt, className = "" }: { alt: string; className?: string
         tabIndex={-1}
         disablePictureInPicture
       >
-        <source src="/videos/hero-hojakdo.mp4" type="video/mp4" />
+        <source src="/videos/hero-hojakdo.mp4?v=20261220" type="video/mp4" />
       </video>
     </div>
   );
