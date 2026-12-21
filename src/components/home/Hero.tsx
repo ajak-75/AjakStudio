@@ -44,7 +44,7 @@ function HojakdoPlate({ alt, className = "" }: { alt: string; className?: string
         tabIndex={-1}
         disablePictureInPicture
       >
-        <source src="/videos/hero-hojakdo.mp4?v=20261220c" type="video/mp4" />
+        <source src="/videos/hero-hojakdo.mp4?v=20261221a" type="video/mp4" />
       </video>
     </div>
   );
