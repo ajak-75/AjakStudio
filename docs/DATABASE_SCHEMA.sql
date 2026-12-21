@@ -779,10 +779,6 @@ on conflict do nothing;
 insert into public.apps
   (slug, name, tagline_ko, tagline_en, summary_ko, summary_en, category, platform, status, url, repo_url, launched_on, sort_order)
 values
-  ('ajak', 'Ajak', '한국형 소셜, 아작', 'A Korean social feed, Ajak',
-   '사진과 글로 가볍게 이어지는 소셜 피드. 기기 언어를 자동으로 감지해 15개 언어로 열립니다.',
-   'A light social feed for photos and words, in fifteen languages.',
-   'social', 'web', 'live', 'https://ajak-75.github.io/diary/', 'https://github.com/ajak-75/diary', '2026-11-18', 10),
   ('komi-diary', 'KOMI-Diary', '코미의 K-컬처 다이어리', 'KOMI''s K-culture diary',
    '세계의 팬이 모이는 K-컬처 커뮤니티. 케미, 실시간 번역, 단청 스티커, 모모 샵까지 한 앱에 담았습니다.',
    'A K-culture community for a worldwide fandom.',
@@ -790,15 +786,7 @@ values
   ('komi-momo-pop', 'KOMI & MOMO POP', '코미와 모모의 합치기 퍼즐', 'A merge puzzle with KOMI and MOMO',
    '3D 캐릭터를 합쳐 점수를 쌓는 캐주얼 퍼즐.',
    'A casual merge puzzle: drop, combine and grow.',
-   'game', 'web', 'live', 'https://ajak-75.github.io/komi-pop/', 'https://github.com/ajak-75/ajak-75.github.io', '2026-11-18', 30),
-  ('k-sajoo', 'K-Sajoo', '글로벌 사주 리딩', 'Korean saju, read globally',
-   '실제 만세력 계산으로 사주와 궁합을 풀어내는 글로벌 리딩 앱.',
-   'A global saju reading app built on real astronomical calendars.',
-   'culture', 'web', 'live', 'https://ajak-75.github.io/k-sajoo/', 'https://github.com/ajak-75/ajak-75.github.io', '2026-11-19', 40),
-  ('abi', 'ABI', '안드로이드 AI 비서', 'An Android AI assistant',
-   '대화·기억·작업 기록을 기기 안 SQLite에 두는 독립형 AI 에이전트. 1단계 APK.',
-   'A standalone AI agent keeping its memory on the device.',
-   'utility', 'android', 'beta', 'https://github.com/ajak-75/ABI-ai-agent', 'https://github.com/ajak-75/ABI-ai-agent', '2026-11-20', 50)
+   'game', 'web', 'live', 'https://ajak-75.github.io/komi-pop/', 'https://github.com/ajak-75/ajak-75.github.io', '2026-11-18', 30)
 on conflict (slug) do nothing;
 
 insert into public.media_channels

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { ArrowGlyph, PageHeader, SectionLabel } from "@/components/site/Editorial";
-import { appHref, apps } from "@/config/brand";
+import { appHref, apps, isLiveApp, type LiveAppEntry } from "@/config/brand";
 import { getDictionary, isLocale, type Locale } from "@/i18n";
 import { pageMetadata } from "@/lib/seo";
 
@@ -28,7 +28,7 @@ export default async function KCulturePage({ params }: { params: Promise<{ local
   const locale: Locale = raw;
   const dict = getDictionary(locale);
   const cultureApps = apps.filter(
-    (app) => app.group === "universe" || app.id === "k-sajoo",
+    (app): app is LiveAppEntry => app.group === "universe" && isLiveApp(app),
   );
 
   return (

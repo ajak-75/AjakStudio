@@ -12,44 +12,66 @@ import type { Locale } from "@/i18n";
 
 export type Localized = Record<Locale, string>;
 
-export type AppStatus = "live" | "beta" | "coming_soon" | "archived";
-export type AppCategory = "social" | "community" | "game" | "culture" | "utility";
-export type AppPlatform = "web" | "android";
+export type AppStatus = "live" | "coming_soon" | "archived" | "locked";
+/** Categories that still appear on the public site — the live apps are a community diary and games. */
+export type AppCategory = "community" | "game";
+export type AppPlatform = "web";
 
 /**
  * Two groups, one studio:
  * - `universe`    — the KOMI & MOMO character universe (K-culture IP + games)
- * - `independent` — standalone apps (social, reading, AI)
+ * - `independent` — the apps locked until the next launch (icon, name and notice only)
  */
 export type AppGroup = "universe" | "independent";
 
-export interface AppEntry {
+interface AppEntryBase {
   id: string;
   name: string;
   group: AppGroup;
+  status: AppStatus;
+  year: string;
+}
+
+/** A live app: tagline, summary, category and its own link. */
+export interface LiveAppEntry extends AppEntryBase {
+  status: "live";
   tagline: Localized;
   summary: Localized;
   category: AppCategory;
   platform: AppPlatform;
-  status: AppStatus;
-  /** Public URL. `null` renders as "coming soon" — never a guess. */
+  /** Public URL. `null` renders without a link — never a guess. */
   url: string | null;
   /**
-   * Locale-relative path of this site's own introduction page (`"apps/abi"`).
-   * When set, the app row links inside the site instead of to `url`, and the
-   * page `/{locale}/{detail}/` carries the full story.
+   * Locale-relative path of this site's own introduction page, when an app has
+   * one. Kept for future app pages; no app currently uses one.
    */
   detail?: string;
   repo: string | null;
-  year: string;
 }
 
 /**
+ * An app locked before the 12/24 launch: the public site shows only its icon,
+ * name and the two-line "in development" notice — no tagline, summary,
+ * category hint, platform, URL or repository.
+ */
+export interface LockedAppEntry extends AppEntryBase {
+  status: "locked";
+  /** 3D app icon under /public/apps. */
+  icon: string;
+}
+
+export type AppEntry = LiveAppEntry | LockedAppEntry;
+
+export const isLockedApp = (app: AppEntry): app is LockedAppEntry => app.status === "locked";
+export const isLiveApp = (app: AppEntry): app is LiveAppEntry => app.status !== "locked";
+
+/**
  * Where an app row points: the in-site introduction page when the app has one,
- * otherwise its own public URL. `null` means no destination yet — the caller
- * renders "coming soon" rather than a guessed link.
+ * otherwise its own public URL. `null` means no destination — locked apps never
+ * link anywhere.
  */
 export function appHref(app: AppEntry, locale: Locale): { href: string; external: boolean } | null {
+  if (isLockedApp(app)) return null;
   if (app.detail) return { href: `/${locale}/${app.detail.replace(/^\/+|\/+$/g, "")}/`, external: false };
   if (app.url) return { href: app.url, external: true };
   return null;
@@ -142,11 +164,12 @@ export const menus: readonly MenuItem[] = [
 ] as const;
 
 /**
- * Nine apps in two groups.
+ * Nine app cards in two groups.
  *
- * Group A — KOMI & MOMO Universe: the character IP, its diary app and its games.
- * Group B — Independent & agent apps: apps a visitor would never guess belong to the
- * same studio, which is the point of this site.
+ * Group A — KOMI & MOMO Universe: the character IP, its diary app and its games,
+ * live and open to visitors.
+ * Group B — Locked until launch: the public site shows only the icon, the name
+ * and the two-line "in development" notice. Nothing about them is described here.
  */
 export const apps: readonly AppEntry[] = [
   /* ── Group A · KOMI & MOMO Universe ─────────────────────────────────── */
@@ -215,90 +238,45 @@ export const apps: readonly AppEntry[] = [
     year: "2026",
   },
 
-  /* ── Group B · Independent & agent apps ─────────────────────────────── */
+  /* ── Group B · Locked until launch (icon · name · notice only) ───────── */
   {
     id: "ajak",
     name: "Ajak",
     group: "independent",
-    tagline: { ko: "가볍게 일상과 생각을 나누는 한국판 미니 SNS", en: "A light Korean mini social feed for everyday thoughts" },
-    summary: {
-      ko: "사진과 글로 가볍게 이어지는 스레드형 피드. 기기 언어를 자동으로 감지해 15개 언어로 열립니다.",
-      en: "A threads-style feed for photos and words, opening in fifteen languages through automatic device-language detection.",
-    },
-    category: "social",
-    platform: "web",
-    status: "live",
-    url: "https://ajak-75.github.io/diary/",
-    repo: "https://github.com/ajak-75/diary",
+    status: "locked",
+    icon: "/apps/ajak.png",
     year: "2026",
   },
   {
     id: "k-sajoo",
     name: "K-Sajoo",
     group: "independent",
-    tagline: { ko: "만세력으로 읽는 글로벌 사주", en: "Korean saju, read from the real calendar" },
-    summary: {
-      ko: "실제 만세력 계산으로 사주와 궁합을 풀어내는 글로벌 리딩 앱. 한자를 쓰지 않고 읽는 사람의 언어로 풀어냅니다.",
-      en: "A global reading app that computes saju and compatibility from real astronomical calendars, without a single Chinese character.",
-    },
-    category: "culture",
-    platform: "web",
-    status: "live",
-    url: "https://ajak-75.github.io/k-sajoo/",
-    repo: "https://github.com/ajak-75/ajak-75.github.io",
+    status: "locked",
+    icon: "/apps/k-sajoo.png",
     year: "2026",
   },
   {
     id: "abi",
     name: "ABI",
     group: "independent",
-    tagline: { ko: "1인 사업자의 AI 직원 사령부", en: "An AI staff headquarters for a business of one" },
-    summary: {
-      ko: "이름과 역할을 붙인 AI 직원을 채용해 1:1 대화와 전체 회의로 일하고, 내 가게 1페이지 영업 사이트부터 회사 서류·상세페이지·카드뉴스·PPT·미니앱까지 만드는 안드로이드 앱. 키 없이 기본 AI가 붙고, 모든 기록은 기기 안에 남습니다.",
-      en: "Hire AI staff by name and role, work through one-to-one chats and all-hands meetings, and produce everything from a one-page sales site for your shop to company documents, detail pages, card news, decks and mini-apps. A default AI needs no key, and every record stays on the device.",
-    },
-    category: "utility",
-    platform: "android",
-    status: "beta",
-    // The APK is not distributed through the store yet, so the row opens the
-    // introduction page below instead of sending visitors straight to GitHub.
-    url: null,
-    detail: "apps/abi",
-    repo: "https://github.com/ajak-75/ABI-ai-agent",
+    status: "locked",
+    icon: "/apps/abi.png",
     year: "2026",
   },
   {
     id: "snap-rate",
     name: "SnapRate",
     group: "independent",
-    tagline: { ko: "여행지 가격을 내 돈으로 바로", en: "Any price abroad, in your own money" },
-    summary: {
-      ko: "여행지 가격표를 카메라로 읽어 내 통화로 바꾸는 앱. 큰 숫자 키패드, 양방향 실시간 환율, 한국 택스프리 계산을 한 화면에 담았습니다.",
-      en: "It reads a price tag abroad with the camera and shows it in your own currency: a large keypad, two-way live exchange rates and Korean tax-free refunds on one screen.",
-    },
-    category: "utility",
-    platform: "web",
-    status: "live",
-    url: "https://ajak-75.github.io/snap-rate/",
-    repo: "https://github.com/ajak-75/ajak-75.github.io",
+    status: "locked",
+    icon: "/apps/snap-rate.png",
     year: "2026",
   },
   {
     id: "kiddo-gallery",
     name: "Kiddo Gallery",
     group: "independent",
-    tagline: { ko: "아이 작품을 거는 작은 미술관", en: "A child’s own small gallery" },
-    summary: {
-      ko: "아이의 그림과 만들기를 나무 액자에 걸어 두고 나이·연도로 모아 보는 갤러리. 마음에 드는 작품은 티셔츠·에코백 굿즈로 이어지고, 300 DPI 인쇄 규격은 앱이 맞춰 줍니다.",
-      en: "A gallery that hangs a child’s drawings and makes in real wooden frames, sorted by age and year. A favourite can become a T-shirt or tote bag, with the 300 DPI print standard handled for you.",
-    },
-    category: "culture",
-    platform: "web",
-    // Paused 2026-12-14: the site serves a blank page for now, so the row
-    // shows "준비 중 / Coming soon" with no link. Restore the URL to reopen.
-    status: "coming_soon",
-    url: null,
-    repo: null,
+    status: "locked",
+    icon: "/apps/kiddo-gallery.png",
     year: "2026",
   },
 ] as const;
@@ -312,7 +290,7 @@ export const games = [
       ko: "한붓그리기 팡! 스테이지 퍼즐",
       en: "One-stroke link & pop stage puzzle",
     } satisfies Localized,
-    status: "live" as AppStatus,
+    status: "live",
     url: "https://ajak-75.github.io/komi-pop/",
     year: "2026",
   },
@@ -323,7 +301,7 @@ export const games = [
       ko: "손가락으로 조준해 터뜨리는 버블슈터",
       en: "Aim-and-shoot Komi & Momo bubble puzzle",
     } satisfies Localized,
-    status: "live" as AppStatus,
+    status: "live",
     url: "https://ajak-75.github.io/komi-momo-bubble-merge/",
     year: "2026",
   },
@@ -334,7 +312,7 @@ export const games = [
       ko: "명동·북촌·남산·부산 자갈치·제주를 달리는 러너",
       en: "A runner across Myeongdong, Bukchon, Namsan, Busan Jagalchi & Jeju",
     } satisfies Localized,
-    status: "live" as AppStatus,
+    status: "live",
     url: "https://ajak-75.github.io/momo-run/",
     year: "2026",
   },
@@ -555,6 +533,6 @@ export const news: readonly NewsEntry[] = [
 /** Brand axes, not tallies — the list keeps growing, so no fixed counts here. */
 export const siteFacts = [
   { value: "KOMI & MOMO", labelKey: "UNIVERSE" },
-  { value: "APPS & AGENT", labelKey: "TOOLS" },
+  { value: "APPS & GAMES", labelKey: "TOOLS" },
   { value: "KR & GLOBAL", labelKey: "CHANNELS" },
 ] as const;

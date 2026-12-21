@@ -61,7 +61,7 @@ export function GitHubSection() {
 
       <Panel title="지켜야 할 경계" note="이 저장소가 다른 앱을 건드리지 않는 이유">
         <ul className="space-y-2 font-sans text-[0.75rem] leading-relaxed text-graphite">
-          <li>· <span className="text-ink">Ajak</span> · <span className="text-ink">KOMI-Diary</span> · <span className="text-ink">KOMI &amp; MOMO POP</span> · <span className="text-ink">K-Sajoo</span> · <span className="text-ink">ABI</span>는 각자의 저장소에서 배포됩니다. 여기서는 링크만 겁니다.</li>
+          <li>· <span className="text-ink">KOMI-Diary</span> · <span className="text-ink">KOMI &amp; MOMO POP</span> · <span className="text-ink">KOMI &amp; MOMO BUBBLE SHOOTER</span> · <span className="text-ink">MOMO ADVENTURE RUN</span>은 각자의 저장소에서 배포됩니다. 여기서는 링크만 겁니다.</li>
           <li>· 공개 페이지는 DB가 없어도 시드로 뜹니다. Supabase가 멈춰도 사이트는 살아 있습니다.</li>
           <li>· service_role 키는 이 저장소에 존재하지 않습니다. 모든 접근은 anon 키 + RLS입니다.</li>
         </ul>

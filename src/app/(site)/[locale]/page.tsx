@@ -10,8 +10,11 @@ import {
   domesticChannels,
   games,
   globalChannels,
+  isLiveApp,
   news,
   showcase,
+  type LiveAppEntry,
+  type LockedAppEntry,
 } from "@/config/brand";
 import { getDictionary, isLocale, type Locale } from "@/i18n";
 import { pageMetadata } from "@/lib/seo";
@@ -33,8 +36,12 @@ export async function generateMetadata({
   });
 }
 
-const universeApps = apps.filter((app) => app.group === "universe");
-const independentApps = apps.filter((app) => app.group === "independent");
+const universeApps = apps.filter(
+  (app): app is LiveAppEntry => app.group === "universe" && isLiveApp(app),
+);
+const upcomingApps = apps.filter(
+  (app): app is LockedAppEntry => app.group === "independent" && !isLiveApp(app),
+);
 
 /** Which section each of the three axes opens into. */
 const worldLinks = ["apps", "apps", "media"] as const;
@@ -176,8 +183,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
         {[
           { key: "universe", list: universeApps, title: dict.home.groupUniverse, note: dict.home.groupUniverseNote },
-          { key: "independent", list: independentApps, title: dict.home.groupIndependent, note: dict.home.groupIndependentNote },
-        ].map((group, groupIndex) => (
+        ].map((group) => (
           <div key={group.key} className="mt-14">
             <div className="flex flex-wrap items-baseline justify-between gap-3 border-b border-ink/80 pb-3">
               <p className="font-sans text-[0.625rem] uppercase tracking-[0.18em] text-ink">{group.title}</p>
@@ -239,20 +245,57 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                 );
               })}
             </ol>
-
-            {groupIndex === 1 ? (
-              <div className="mt-6 flex justify-end">
-                <Link
-                  href={localeHref(locale, "apps")}
-                  className="link-rule inline-flex items-center gap-2 font-sans text-[0.6875rem] uppercase tracking-[0.16em]"
-                >
-                  {dict.common.allApps}
-                  <ArrowGlyph />
-                </Link>
-              </div>
-            ) : null}
           </div>
         ))}
+
+        {/* Group B — locked until launch: icon, name and the two-line notice only */}
+        <div className="mt-14">
+          <div className="flex flex-wrap items-baseline justify-between gap-3 border-b border-ink/80 pb-3">
+            <p className="font-sans text-[0.625rem] uppercase tracking-[0.18em] text-ink">{dict.home.groupIndependent}</p>
+            <p className="font-sans text-[0.6875rem] text-muted">{dict.home.groupIndependentNote}</p>
+          </div>
+
+          <ol>
+            {upcomingApps.map((app) => (
+              <li key={app.id} className="border-b border-line">
+                <div className="flex items-center gap-5 px-2 py-5 md:px-4">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={app.icon}
+                    alt=""
+                    width={64}
+                    height={64}
+                    loading="lazy"
+                    decoding="async"
+                    className="h-14 w-14 shrink-0 md:h-16 md:w-16"
+                  />
+                  <div>
+                    <span className="block font-serif text-[1.5rem] leading-tight text-ink md:text-[1.625rem]">
+                      {app.name}
+                    </span>
+                    <p className="mt-1 font-sans text-[0.8125rem] leading-relaxed text-muted">
+                      {dict.apps.lockedNote.map((line) => (
+                        <span key={line} className="block">
+                          {line}
+                        </span>
+                      ))}
+                    </p>
+                  </div>
+                </div>
+              </li>
+            ))}
+          </ol>
+
+          <div className="mt-6 flex justify-end">
+            <Link
+              href={localeHref(locale, "apps")}
+              className="link-rule inline-flex items-center gap-2 font-sans text-[0.6875rem] uppercase tracking-[0.16em]"
+            >
+              {dict.common.allApps}
+              <ArrowGlyph />
+            </Link>
+          </div>
+        </div>
       </section>
 
       {/* Games ----------------------------------------------------------- */}

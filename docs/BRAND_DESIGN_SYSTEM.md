@@ -199,11 +199,11 @@ it opens in phase 4.
 
 | Do | Don't |
 | --- | --- |
-| "아홉 개의 앱과 게임, 열한 개의 채널" — concrete numbers | "혁신적인 시너지" — abstraction |
+| "네 개의 앱과 게임, 열한 개의 채널" — concrete numbers | "혁신적인 시너지" — abstraction |
 | Short declarative Korean, one idea per sentence | Buzzwords, exclamation marks |
 | English sentence case in body; uppercase only in labels | Title Case Everywhere |
 | Honest states: "준비 중", "확인 중", "공식 문의 주소 준비 중" | Invented email addresses, fake launch dates |
-| Name things the way the owner does (Ajak, KOMI-Diary, K-Sajoo, ABI) | Renaming existing products for the site |
+| Name things the way the owner does (KOMI-Diary, KOMI & MOMO POP, MOMO ADVENTURE RUN) | Renaming existing products for the site |
 | Korean uses `keep-all` and generous line breaks | Justified Korean text |
 
 Bilingual parity: the Korean version is the source; the English version is rewritten, not

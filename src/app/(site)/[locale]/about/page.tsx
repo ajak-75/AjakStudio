@@ -3,7 +3,7 @@ import Link from "next/link";
 
 import { ArrowGlyph, BrandText, PageHeader, SectionLabel } from "@/components/site/Editorial";
 import { OperatingCompanyMark } from "@/components/site/OperatingCompanyMark";
-import { appHref, apps, brand } from "@/config/brand";
+import { appHref, apps, brand, isLiveApp, type LiveAppEntry } from "@/config/brand";
 import { getDictionary, isLocale, type Locale } from "@/i18n";
 import { pageMetadata } from "@/lib/seo";
 import { localeHref } from "@/lib/utils";
@@ -30,7 +30,9 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
   const locale: Locale = raw;
   const dict = getDictionary(locale);
 
-  const universe = apps.filter((app) => app.group === "universe");
+  const universe = apps.filter(
+    (app): app is LiveAppEntry => app.group === "universe" && isLiveApp(app),
+  );
 
   return (
     <>

@@ -1,4 +1,4 @@
-import { apps as brandApps, brand, channels as brandChannels, news } from "@/config/brand";
+import { apps as brandApps, brand, channels as brandChannels, isLiveApp, news } from "@/config/brand";
 import { BUILTIN_HERO_IMAGES } from "./builtinImages";
 import {
   bi,
@@ -97,8 +97,8 @@ export const defaultHeroSnapshot: HeroSnapshot = {
       kicker: "AjakStudio",
       headline: "디지털 세계를\n하나의 브랜드로\n엮어 갑니다",
       headlineEn: "The digital world,\ninto one brand",
-      subcopy: "아홉 개의 앱과 게임, 열한 개의 채널, 그리고 다음 프로젝트까지. 흩어진 디지털 사업을 한곳에 모읍니다.",
-      subcopyEn: "Nine apps and games, eleven channels, and the next project — one place for a scattered digital business.",
+      subcopy: "네 개의 앱과 게임, 열한 개의 채널, 그리고 다음 프로젝트까지. 흩어진 디지털 사업을 한곳에 모입니다.",
+      subcopyEn: "Four apps and games, eleven channels, and the next project — one place for a scattered digital business.",
       x: 0.07,
       y: 0.57,
       align: "left",
@@ -111,7 +111,7 @@ export const defaultHeroSnapshot: HeroSnapshot = {
 };
 
 function seedApps(): AppRecord[] {
-  return brandApps.map((app, index) => ({
+  return brandApps.filter(isLiveApp).map((app, index) => ({
     ...base("app", index),
     name: app.name,
     slug: app.id,
@@ -247,7 +247,7 @@ function seedProjects(): ProjectRecord[] {
   }> = [
     {
       title: "AjakStudio 공식 사이트",
-      goal: "9개 앱·게임과 11개 채널을 잇는 공개 사이트와 비공개 Control Center를 0원 인프라로 운영",
+      goal: "4개 앱·게임과 11개 채널을 잇는 공개 사이트와 비공개 Control Center를 0원 인프라로 운영",
       status: "in_progress",
       phase: 4,
       target: "2026-11-30",
@@ -262,15 +262,6 @@ function seedProjects(): ProjectRecord[] {
       target: "2026-11-22",
       link: "",
       note: "촬영·보유 이미지 중 세로·가로 비율이 모두 살아나는 컷으로 시작.",
-    },
-    {
-      title: "Ajak (한국형 소셜)",
-      goal: "사진과 글로 이어지는 가벼운 소셜 피드, 15개 언어 자동",
-      status: "live",
-      phase: 6,
-      target: "",
-      link: "https://ajak-75.github.io/diary/",
-      note: "Supabase 공용 DB 전환은 이용자 반응을 본 뒤.",
     },
     {
       title: "KOMI-Diary",
@@ -289,24 +280,6 @@ function seedProjects(): ProjectRecord[] {
       target: "",
       link: "https://ajak-75.github.io/komi-pop/",
       note: "남은 검증: 게임 오버 → 결과 → 다시하기 실화면.",
-    },
-    {
-      title: "K-Sajoo",
-      goal: "한자 없는 글로벌 사주 리딩, 실제 만세력 계산",
-      status: "live",
-      phase: 2,
-      target: "",
-      link: "https://ajak-75.github.io/k-sajoo/",
-      note: "121/121 유닛 테스트 통과. 음력 변환표는 추후.",
-    },
-    {
-      title: "ABI — Android AI Agent",
-      goal: "기기 안 SQLite에 기억을 두는 독립형 AI 비서",
-      status: "in_progress",
-      phase: 1,
-      target: "",
-      link: "https://github.com/ajak-75/ABI-ai-agent",
-      note: "1단계 APK 배포.",
     },
     {
       title: "단짠살림 스마트스토어",
@@ -349,14 +322,6 @@ function seedRepos(): RepoRecord[] {
       note: "Next.js 정적 export · 이 저장소만 이 프로젝트에서 수정합니다.",
     },
     {
-      name: "ajak-75/diary",
-      url: "https://github.com/ajak-75/diary",
-      role: "Ajak — 한국형 소셜 앱",
-      visibility: "public",
-      branch: "main",
-      note: "GitHub Pages /diary/ · 읽기 전용 링크",
-    },
-    {
       name: "ajak-75/KOMI-Diary",
       url: "https://github.com/ajak-75/KOMI-Diary",
       role: "KOMI-Diary — K-컬처 커뮤니티",
@@ -367,26 +332,10 @@ function seedRepos(): RepoRecord[] {
     {
       name: "ajak-75/ajak-75.github.io",
       url: "https://github.com/ajak-75/ajak-75.github.io",
-      role: "Ajak Studio 쇼케이스 · komi-pop/ · k-sajoo/",
+      role: "Ajak Studio 쇼케이스",
       visibility: "public",
       branch: "main",
       note: "GitHub Pages 루트 · 읽기 전용 링크",
-    },
-    {
-      name: "ajak-75/ABI-ai-agent",
-      url: "https://github.com/ajak-75/ABI-ai-agent",
-      role: "ABI — 1인 사업자 AI 직원 (Android)",
-      visibility: "public",
-      branch: "main",
-      note: "APK 배포 저장소",
-    },
-    {
-      name: "ajak-75/personalstylist-studio",
-      url: "https://github.com/ajak-75/personalstylist-studio",
-      role: "11-08 첫 소셜 앱 초안 (보관)",
-      visibility: "private",
-      branch: "main",
-      note: "실제 앱은 diary로 새로 제작. 저장소명 변경 여부 미확인.",
     },
   ];
 

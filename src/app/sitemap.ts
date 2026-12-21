@@ -7,9 +7,9 @@ import { SITE_URL } from "@/lib/env";
 /**
  * `/sitemap.xml` for the static export.
  *
- * Only public pages are listed: the eight menu pages (HOME included) plus the
- * ABI introduction page, for both locales — eighteen URLs. The Control Center
- * is never listed and is not part of the production export at all.
+ * Only public pages are listed: the eight menu pages (HOME included), for both
+ * locales — sixteen URLs. The Control Center is never listed and is not part
+ * of the production export at all.
  */
 
 export const dynamic = "force-static";
@@ -17,13 +17,12 @@ export const dynamic = "force-static";
 /** Menu pages that exist as their own route, in menu order. */
 const MENU_PAGES = menus.map((menu) => menu.path).filter((path) => path.length > 0);
 
-/** Pages reachable from the apps list but not from the main menu. */
-const DETAIL_PAGES = ["apps/abi"];
+/** No app has its own introduction page; locked apps link nowhere. */
+const DETAIL_PAGES: string[] = [];
 
 const PRIORITY: Record<string, number> = {
   "": 1,
   apps: 0.9,
-  "apps/abi": 0.8,
   games: 0.8,
   "k-culture": 0.7,
   about: 0.7,

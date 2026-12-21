@@ -44,20 +44,13 @@ const PROTECT = [
   "KOMI & MOMO POP",
   "KOMI & MOMO BUBBLE SHOOTER",
   "MOMO ADVENTURE RUN",
-  "K-Sajoo",
-  "ABI",
-  "Ajak",
   "HOJAKDO",
   "Danjjan Sallim",
   "단짠살림",
   "KFN",
   "KOMI's Unnie",
-  "SQLite",
-  // Korean terms a machine translator turns into the wrong word: 사주 became 社主
-  // (company owner) and 단청 is a Korean pattern untranslatable out of context
-  // (audit 2026-12-11, P-6).
-  "사주",
-  "만세력",
+  // Korean terms a machine translator turns into the wrong word: 단청 is a Korean
+  // pattern untranslatable out of context (audit 2026-12-11, P-6).
   "단청",
   "민화",
 ];

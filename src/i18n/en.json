@@ -2,7 +2,7 @@
   "meta": {
     "siteName": "AjakStudio",
     "tagline": "The studio where apps and channels from around the world gather in one place",
-    "description": "Everyday apps and games, the KOMI & MOMO K-culture IP, Korean and global social channels and Danjjan Sallim commerce — AjakStudio, the one studio where a scattered digital business is gathered."
+    "description": "The KOMI & MOMO K-culture IP and games, global channels and Danjjan Sallim commerce — AjakStudio, the one studio where a scattered digital business is gathered."
   },
   "common": {
     "language": "Language",
@@ -17,7 +17,6 @@
     "readMore": "Read more",
     "comingSoon": "Coming soon",
     "live": "Live",
-    "beta": "Beta",
     "planned": "Planned",
     "external": "Opens in a new tab",
     "emailPending": "Official contact address coming soon",
@@ -42,7 +41,7 @@
       "and build one world",
       "with my own hands."
     ],
-    "lead": "There is a dream I have carried for a long time: a world where the borders and the languages are gone. Where people in different countries laugh at the same stories, meet the same characters and share the same culture. Social apps without a language barrier, the KOMI & MOMO K-culture world, saju and agent apps, and the media and commerce that carry it outward. Planned, built and run with AjakStudio. Apps, games and global channels are already growing inside this world, one at a time.",
+    "lead": "There is a dream I have carried for a long time: a world where people in different countries laugh at the same stories, meet the same characters and share the same culture. The KOMI & MOMO K-culture diary and its games, and the media and commerce that carry it outward — planned, built and run with AjakStudio. Apps, games and global channels are already growing inside this world, one at a time.",
     "primaryCta": "Explore the apps",
     "secondaryCta": "The studio story",
     "heroNote": "CREATOR-LED DIGITAL STUDIO — KOREA, SINCE 2026",
@@ -65,8 +64,8 @@
         "label": "A world that opens in 14 languages"
       },
       {
-        "value": "9 APPS & GAMES",
-        "label": "Play instantly, no install"
+        "value": "4 APPS & GAMES",
+        "label": "A diary and three games, open right now"
       },
       {
         "value": "11 CHANNELS",
@@ -88,10 +87,10 @@
         "meta": "CHARACTER · DIARY · GAMES"
       },
       {
-        "kicker": "APPS · NO LANGUAGE BARRIER",
-        "title": "Apps that cross languages",
-        "body": "Apps anyone can open at once, whatever the language or the device: a fifteen-language mini social network, a saju reading built on the real calendar, and an agent that remembers inside the phone. They open in the reader's own language, anywhere.",
-        "meta": "SOCIAL · SAJU · AGENT"
+        "kicker": "APPS · IN DEVELOPMENT",
+        "title": "Apps opening next",
+        "body": "For now, the KOMI & MOMO diary and its games are the first to open their doors. Beside them, new apps are taking shape one by one — and this is where they will be introduced first when they are ready.",
+        "meta": "IN DEVELOPMENT · NEXT LAUNCH"
       },
       {
         "kicker": "REACH · MEDIA & COMMERCE",
@@ -102,11 +101,11 @@
     ],
     "servicesLabel": "OUR APPS",
     "servicesTitle": "Where worlds meet as one",
-    "servicesNote": "From social, saju and agent apps anyone can pick up lightly to the KOMI & MOMO K-culture world, every AjakStudio app meets in one place. Open any of them straight in your browser.",
+    "servicesNote": "Start with the KOMI & MOMO K-culture diary and its games. New apps will open here one by one when they are ready — all of them in the browser, with nothing to install.",
     "groupUniverse": "GROUP A — KOMI & MOMO UNIVERSE",
     "groupUniverseNote": "The character IP, carried into a diary app and its games.",
-    "groupIndependent": "GROUP B — INDEPENDENT & AGENT APPS",
-    "groupIndependentNote": "Apps anyone can use straight away, across languages and devices.",
+    "groupIndependent": "GROUP B — IN DEVELOPMENT",
+    "groupIndependentNote": "Next launches are on the way.",
     "gamesLabel": "GAMES",
     "gamesTitle": "Games you can play right now",
     "gamesNote": "The world of KOMI and MOMO widened into play. All of them open in the browser, with nothing to install.",
@@ -132,7 +131,7 @@
     "story": [
       "The world I carried for twenty years — in 2026, I began bringing it into reality.",
       "MOMO, my beloved long-haired chihuahua, became the motif for two characters, KOMI and MOMO — and with them a diary app and its games opened in sixteen languages.",
-      "Beside them I set apps no language barrier can stop: Ajak, the fifteen-language mini social network; K-Sajoo, read through the manse calendar; and ABI, Director Abi for shop owners.",
+      "Beside them, new apps are being lined up one by one — each will open its doors when it is ready.",
       "More than one person can carry alone, so the ideas I have held for twenty years come out one by one, together with my AI employees. Planning, drawing, writing code, shipping, fixing — we divide the work every day.",
       "The work of making it known I have given to the channels: on the global channels K-culture is rewritten in each country's language, and in Korea the name Danjjan Sallim looks after the home and its goods. Where content meets people and commerce meets daily life. And next comes the brand that carries this world's name."
     ],
@@ -143,7 +142,7 @@
         "label": "UNIVERSE"
       },
       {
-        "value": "APPS & AGENT",
+        "value": "APPS & GAMES",
         "label": "TOOLS"
       },
       {
@@ -165,7 +164,7 @@
       {
         "label": "WHERE WE STAND",
         "title": "Two tracks, one standard",
-        "body": "The KOMI & MOMO universe, everyday apps, the Korean SNS Ajak and the global social channels — AjakStudio is where all of it meets in one place. Characters are the starting point, not the whole brand: this site is the vessel new services keep being born into."
+        "body": "The KOMI & MOMO universe apps and games, new apps in development and the global channels — AjakStudio is where all of it meets in one place. Characters are the starting point, not the whole brand: this site is the vessel new services keep being born into."
       }
     ],
     "principlesLabel": "PRINCIPLES",
@@ -179,109 +178,30 @@
   "apps": {
     "eyebrow": "OUR APPS",
     "title": "The apps",
-    "lead": "The apps of the KOMI & MOMO universe and the independent social, saju and agent apps. Each is built and run on its own; this site introduces and links them.",
+    "lead": "The apps and games of the KOMI & MOMO universe, and the apps still in development. Each is built and run on its own; this site introduces and links them.",
     "labels": {
       "platform": "Platform",
       "category": "Category",
       "status": "Status",
       "languages": "Languages",
-      "open": "Open app",
-      "detail": "Read the introduction"
+      "open": "Open app"
     },
     "categories": {
-      "social": "Social",
       "community": "Community",
-      "game": "Game",
-      "culture": "K-culture",
-      "utility": "Utility"
+      "game": "Game"
     },
     "platforms": {
-      "web": "Web app",
-      "android": "Android"
+      "web": "Web app"
     },
     "groupUniverse": "GROUP A · KOMI & MOMO UNIVERSE",
     "groupUniverseNote": "The character IP — a diary app and its games, all opening in the browser.",
-    "groupIndependent": "GROUP B · INDEPENDENT & AGENT APPS",
-    "groupIndependentNote": "Apps anyone can use straight away — social, a saju reading, an Android agent.",
-    "note": "ABI ships as an Android APK; the others open directly in the browser."
-  },
-  "abi": {
-    "eyebrow": "OUR APPS · ABI",
-    "title": "ABI — Abi, a director who quietly gets it done",
-    "lead": "“Abi” is a traditional Korean word elders used for a married man — a father figure: gruff and quiet, but doing everything with love. ABI is an Android app made only for shop owners. It is not an app that teaches you AI; it is an app you can use without knowing AI at all. You know your shop — Director Abi does the rest.",
-    "meta": [
-      {
-        "label": "Stage",
-        "value": "Beta APK"
-      },
-      {
-        "label": "Platform",
-        "value": "Android · APK"
-      },
-      {
-        "label": "Language",
-        "value": "Korean first"
-      },
-      {
-        "label": "For",
-        "value": "Shop owners only"
-      }
-    ],
-    "whyLabel": "WHY ABI",
-    "whyTitle": "Not an app to learn AI — an app to delegate to",
-    "whyBody": "ABI is built so owners who do not know AI yet can use it easily. No complicated menus: large, comfortable text and few buttons. Just ask, the way you would talk to a person, and receive the result. Customers only ever see your shop — Director Abi appears only on the owner's screens.",
-    "architectureLabel": "STRUCTURE",
-    "architectureTitle": "Four things on the home screen. That is all.",
-    "architectureLead": "The home screen has four large buttons, in order, from making your homepage to replying to customers.",
-    "layers": [
-      {
-        "title": "1. Make my homepage",
-        "body": "Type your shop's name and one line about it, and a one-page homepage is finished together with its link address. The top of the page is generated as an elegant design card matched to your trade, and you can swap in your own photo with one button. Story, strengths, contact details and a booking button, all on one page."
-      },
-      {
-        "title": "2. Send the homepage link",
-        "body": "The finished link appears on one line with a copy button beside it. Send by text message or KakaoTalk from the same screen, with a photo, your greeting and the link together."
-      },
-      {
-        "title": "3. Write my Instagram / Threads post",
-        "body": "Note your shop's news and ABI writes the post for Instagram and Threads. One large copy button, then paste."
-      },
-      {
-        "title": "4. Write my customer reply",
-        "body": "Paste a customer's message and ABI drafts the reply. Copy and send as is, or adjust a little first."
-      }
-    ],
-    "scopeLabel": "ABI SCOPE",
-    "scopeTitle": "What works now, and what comes next",
-    "scopeInTitle": "Working now",
-    "scopeIn": [
-      "Make my homepage — one-page homepage and its link address in one go",
-      "Send the homepage link — one-line link with copy button, text message and KakaoTalk sending",
-      "Instagram / Threads posts — written for easy copy-and-paste",
-      "Customer replies — drafted for easy copy-and-send",
-      "See bookings customers leave on your homepage, inside the app",
-      "No login at first — after your first homepage link, link a Google account so your shop info can be recovered on a new phone"
-    ],
-    "scopeNextTitle": "Next steps",
-    "scopeNext": [
-      "Google Play listing — for now it ships as an APK, not through the store.",
-      "A notification the moment a new booking arrives",
-      "English version — the Korean core comes first."
-    ],
-    "scopeNote": "ABI is currently in beta. It is not in the store yet and there is no public download link — the install file is shared privately. New versions install straight over the previous ABI, keeping your data.",
-    "installLabel": "ANDROID APK",
-    "installTitle": "Installing",
-    "installSteps": [
-      "Download the ABI APK you received on your Android phone. It is not in the store yet.",
-      "If Chrome blocks installs from unknown sources, allow that source as guided and open the file again.",
-      "The signing key is the same, so new versions install straight over the previous ABI."
-    ],
-    "installNote": "The APK is shared through a private link. The app itself is Korean-first while its core is strengthened.",
-    "repoLabel": "REFERENCE",
-    "repoTitle": "Source and design documents",
-    "repoBody": "This page is an introduction. ABI's source, design and verification documents and CI build history live in the repository below.",
-    "repoCta": "Open the GitHub repository",
-    "backToApps": "All apps"
+    "groupIndependent": "GROUP B · IN DEVELOPMENT",
+    "groupIndependentNote": "For now, just the icon and the name.",
+    "note": "Every app opens directly in the browser.",
+    "lockedNote": [
+      "In development.",
+      "Stay tuned for the next launch."
+    ]
   },
   "games": {
     "eyebrow": "GAMES",
@@ -293,7 +213,7 @@
   "kCulture": {
     "eyebrow": "K-CULTURE",
     "title": "Korean texture, in the world's languages",
-    "lead": "Dancheong, minhwa and myeongri — Korean materials translated into forms a global audience can read. No Chinese characters, only the reader's own language.",
+    "lead": "Dancheong, minhwa and hanji — Korean materials translated into forms a global audience can read. No difficult terms, only the reader's own language.",
     "pillarsLabel": "THREE PILLARS",
     "pillars": [
       {
@@ -301,8 +221,8 @@
         "body": "A long-haired chihuahua who loves Korea introduces K-beauty, K-food, K-golf and K-places."
       },
       {
-        "title": "MANSE — Reading",
-        "body": "K-Sajoo reads saju and compatibility from real astronomical calendars, in fifteen languages."
+        "title": "GAMES — Play",
+        "body": "The KOMI & MOMO diary and games bring Korean landmarks and street food to the screen as play."
       },
       {
         "title": "PATTERN — Motif",
@@ -310,7 +230,7 @@
       }
     ],
     "appsLabel": "The apps that carry this world",
-    "appsNote": "The KOMI & MOMO universe apps and games, together with K-Sajoo, carry Korean texture in their own languages."
+    "appsNote": "The KOMI & MOMO universe diary and games carry Korean texture in their own languages."
   },
   "media": {
     "eyebrow": "MEDIA",
@@ -372,7 +292,6 @@
   },
   "status": {
     "live": "Live",
-    "beta": "Beta",
     "coming_soon": "Coming soon",
     "archived": "Archived"
   }
