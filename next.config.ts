@@ -18,6 +18,11 @@ import { adminInExport } from "./src/lib/env";
 const nextConfig: NextConfig = {
   output: "export",
   trailingSlash: true,
+  // Static export: keep the build ID stable across builds so every page whose
+  // content did not change stays byte-identical to the previous Cloudflare
+  // Pages deployment, and a direct upload only has to send the files that
+  // really changed. Pinned to the ID the live deployment already serves.
+  generateBuildId: async () => "LCkdbBo-CvL5h_F60zQfK",
   reactStrictMode: true,
   poweredByHeader: false,
   images: {
