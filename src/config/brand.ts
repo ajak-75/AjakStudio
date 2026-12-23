@@ -221,24 +221,16 @@ export const apps: readonly AppEntry[] = [
     repo: "https://github.com/ajak-75/komi-momo-bubble-merge",
     year: "2026",
   },
+
+  /* ── Group B · Locked until launch (icon · name · notice only) ───────── */
   {
     id: "momo-run",
     name: "MOMO ADVENTURE RUN",
-    group: "universe",
-    tagline: { ko: "명동·북촌·남산·부산 자갈치·제주를 달리는 러너", en: "A runner across Myeongdong, Bukchon, Namsan, Busan Jagalchi & Jeju" },
-    summary: {
-      ko: "모모가 한국의 다섯 명소를 달리는 세로형 2D 러너. 점프와 슬라이드로 장애물을 피하고 한국 길거리 음식을 먹으며 피버 질주와 신기록에 도전합니다.",
-      en: "A portrait 2D runner starring Momo across five Korean landmarks. Jump and slide past obstacles, grab Korean street food, trigger Fever dashes and chase a new record.",
-    },
-    category: "game",
-    platform: "web",
-    status: "live",
-    url: "https://ajak-75.github.io/momo-run/",
-    repo: null,
+    group: "independent",
+    status: "locked",
+    icon: "/apps/momo-run.png",
     year: "2026",
   },
-
-  /* ── Group B · Locked until launch (icon · name · notice only) ───────── */
   {
     id: "ajak",
     name: "Ajak",
@@ -281,7 +273,7 @@ export const apps: readonly AppEntry[] = [
   },
 ] as const;
 
-/** Games slate: all three are playable — the universe reaches past the app. */
+/** Games slate: the two live games — MOMO ADVENTURE RUN is locked until launch. */
 export const games = [
   {
     id: "komi-momo-pop",
@@ -303,17 +295,6 @@ export const games = [
     } satisfies Localized,
     status: "live",
     url: "https://ajak-75.github.io/komi-momo-bubble-merge/",
-    year: "2026",
-  },
-  {
-    id: "momo-run",
-    name: "MOMO ADVENTURE RUN",
-    tagline: {
-      ko: "명동·북촌·남산·부산 자갈치·제주를 달리는 러너",
-      en: "A runner across Myeongdong, Bukchon, Namsan, Busan Jagalchi & Jeju",
-    } satisfies Localized,
-    status: "live",
-    url: "https://ajak-75.github.io/momo-run/",
     year: "2026",
   },
 ] as const;
@@ -510,8 +491,8 @@ export const news: readonly NewsEntry[] = [
       en: "Apps and channels put on two shelves — the site is rewoven",
     },
     excerpt: {
-      ko: "코미·모모 유니버스와 독립 앱, 단짠살림의 국내 채널과 글로벌 채널을 한눈에 나눠 담았습니다. 모모 어드벤처 런이 라이브로 합류했습니다.",
-      en: "The KOMI & MOMO universe and the independent apps, the Korean and the global channels — each on its own shelf. MOMO ADVENTURE RUN joins as a live game.",
+      ko: "코미·모모 유니버스와 독립 앱, 단짠살림의 국내 채널과 글로벌 채널을 한눈에 나눠 담았습니다.",
+      en: "The KOMI & MOMO universe and the independent apps, the Korean and the global channels — each on its own shelf.",
     },
     status: "published",
   },

@@ -97,8 +97,8 @@ export const defaultHeroSnapshot: HeroSnapshot = {
       kicker: "AjakStudio",
       headline: "디지털 세계를\n하나의 브랜드로\n엮어 갑니다",
       headlineEn: "The digital world,\ninto one brand",
-      subcopy: "네 개의 앱과 게임, 열한 개의 채널, 그리고 다음 프로젝트까지. 흩어진 디지털 사업을 한곳에 모입니다.",
-      subcopyEn: "Four apps and games, eleven channels, and the next project — one place for a scattered digital business.",
+      subcopy: "세 개의 앱과 게임, 열한 개의 채널, 그리고 다음 프로젝트까지. 흩어진 디지털 사업을 한곳에 모입니다.",
+      subcopyEn: "Three apps and games, eleven channels, and the next project — one place for a scattered digital business.",
       x: 0.07,
       y: 0.57,
       align: "left",
@@ -247,7 +247,7 @@ function seedProjects(): ProjectRecord[] {
   }> = [
     {
       title: "AjakStudio 공식 사이트",
-      goal: "4개 앱·게임과 11개 채널을 잇는 공개 사이트와 비공개 Control Center를 0원 인프라로 운영",
+      goal: "3개 앱·게임과 11개 채널을 잇는 공개 사이트와 비공개 Control Center를 0원 인프라로 운영",
       status: "in_progress",
       phase: 4,
       target: "2026-11-30",

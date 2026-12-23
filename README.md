@@ -7,8 +7,8 @@ Next.js 15 (정적 export) · TypeScript · Tailwind CSS · Supabase Free · Clo
 - 비공개 관리자: **`/ko/admin/`** · 15개 메뉴 + Hero Studio (4단계 완료) — 운영 안내는 [docs/CONTROL_CENTER.md](./docs/CONTROL_CENTER.md).
   프로덕션 정적 export에는 포함하지 않습니다(공개 URL에 내부 수치가 노출되지 않도록). 로컬은 `npm run dev`, 잠금 배포는 `NEXT_PUBLIC_ENABLE_ADMIN=1`.
 - 기본 히어로 아트워크: `까치 호랑이 클린본` (보관용 `일월오봉도 클린본`), Hero Studio에서 게시하면 즉시 교체
-- 라이브 앱·게임 4종(`KOMI-Diary`, `KOMI & MOMO POP`, `KOMI & MOMO BUBBLE SHOOTER`, `MOMO ADVENTURE RUN`)은 **수정하지 않고 링크만** 연결합니다.
-- 제작 중인 앱 5종(`Ajak`, `K-Sajoo`, `ABI`, `SnapRate`, `Kiddo Gallery`)은 12/24 런칭 전까지 아이콘·이름·`제작 중입니다. / 다음 런칭을 기대해 주세요.` 안내만 표시하고 설명·링크는 두지 않습니다.
+- 라이브 앱·게임 3종(`KOMI-Diary`, `KOMI & MOMO POP`, `KOMI & MOMO BUBBLE SHOOTER`)은 **수정하지 않고 링크만** 연결합니다.
+- 제작 중인 앱 6종(`MOMO ADVENTURE RUN`, `Ajak`, `K-Sajoo`, `ABI`, `SnapRate`, `Kiddo Gallery`)은 12/24 런칭 전까지 아이콘·이름·`제작 중입니다. / 다음 런칭을 기대해 주세요.` 안내만 표시하고 설명·링크는 두지 않습니다.
 
 ---
 

@@ -199,7 +199,7 @@ it opens in phase 4.
 
 | Do | Don't |
 | --- | --- |
-| "네 개의 앱과 게임, 열한 개의 채널" — concrete numbers | "혁신적인 시너지" — abstraction |
+| "세 개의 앱과 게임, 열한 개의 채널" — concrete numbers | "혁신적인 시너지" — abstraction |
 | Short declarative Korean, one idea per sentence | Buzzwords, exclamation marks |
 | English sentence case in body; uppercase only in labels | Title Case Everywhere |
 | Honest states: "준비 중", "확인 중", "공식 문의 주소 준비 중" | Invented email addresses, fake launch dates |

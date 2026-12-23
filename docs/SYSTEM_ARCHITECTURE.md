@@ -20,7 +20,7 @@ Non-negotiable constraints inherited from the brief:
 | Constraint | Architectural consequence |
 | --- | --- |
 | ₩0 initial budget | Cloudflare Pages Free (static) + Supabase Free. No server runtime, no paid image/AI API, no paid fonts (open-source webfonts self-hosted at build). |
-| Existing apps untouched | This project only *links* to the live apps `KOMI-Diary`, `KOMI & MOMO POP`, `KOMI & MOMO BUBBLE SHOOTER`, `MOMO ADVENTURE RUN`. No shared code, no shared database, no writes into their repositories. |
+| Existing apps untouched | This project only *links* to the live apps `KOMI-Diary`, `KOMI & MOMO POP`, `KOMI & MOMO BUBBLE SHOOTER`. No shared code, no shared database, no writes into their repositories. |
 | Brand must not be bound to one character | Brand identity, menus and copy live in `brand_settings` + dictionaries, not in components. KOMI/MOMO are content, not the architecture. |
 | No secrets in code | Browser-only Supabase access with the **anon key**; Row Level Security is the authority. A service-role key does not exist anywhere in this repository. |
 | Works even when the database is unreachable | Every public surface renders from typed seeds in `src/config/brand.ts`; Supabase is an enhancement layer, never a hard dependency for the page to appear. |

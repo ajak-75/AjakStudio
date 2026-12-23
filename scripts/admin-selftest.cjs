@@ -161,8 +161,8 @@ function near(a, b, eps = 0.001) {
 
 {
   const data = seed.createSeedData();
-  check("seed: four live apps", data.apps.length === 4);
-  check("seed: four apps in status live", data.apps.filter((a) => a.status === "live").length === 4);
+  check("seed: three live apps", data.apps.length === 3);
+  check("seed: three apps in status live", data.apps.filter((a) => a.status === "live").length === 3);
   check("seed: eleven channels", data.channels.length === 11);
   check("seed: two built-in images", data.images.length === 2);
   check("seed: builtin images resolve to public files", data.images.every((i) => i.publicUrl && i.publicUrl.startsWith("/hero/")));
@@ -196,7 +196,7 @@ function near(a, b, eps = 0.001) {
   check("layout: mobile text starts below the artwork", snapshot.mobile.text.y * 1200 >= rectMobile.dy + rectMobile.dh - 1, `${snapshot.mobile.text.y * 1200} vs ${rectMobile.dy + rectMobile.dh}`);
 
   const metricsData = metrics.overviewMetrics(data);
-  check("overview: app count", metricsData.apps === 4);
+  check("overview: app count", metricsData.apps === 3);
   check("overview: channel count", metricsData.channels === 11);
   check("overview: hero versions", metricsData.heroVersions === 1);
   check("overview: no monthly cost", metricsData.monthlyCost === 0);
