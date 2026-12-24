@@ -60,8 +60,8 @@
     },
     "facts": [
       {
-        "value": "14 LANGUAGES",
-        "label": "A world that opens in 14 languages"
+        "value": "MULTILINGUAL",
+        "label": "A world that opens in your language"
       },
       {
         "value": "3 APPS & GAMES",
@@ -83,7 +83,7 @@
       {
         "kicker": "CULTURE · K-CULTURE WORLDVIEW",
         "title": "The KOMI & MOMO world",
-        "body": "A world where a long-haired chihuahua and her companion meet fans everywhere. One diary app and its games run in sixteen languages, while the colours of dancheong and minhwa return as stickers and goods.",
+        "body": "A world where a long-haired chihuahua and her companion meet fans everywhere. One diary app and its games open across languages, while the colours of dancheong and minhwa return as stickers and goods.",
         "meta": "CHARACTER · DIARY · GAMES"
       },
       {
@@ -130,7 +130,7 @@
     "storyTitle": "The dream is old; now it is built every day",
     "story": [
       "The world I carried for twenty years — in 2026, I began bringing it into reality.",
-      "MOMO, my beloved long-haired chihuahua, became the motif for two characters, KOMI and MOMO — and with them a diary app and its games opened in sixteen languages.",
+      "MOMO, my beloved long-haired chihuahua, became the motif for two characters, KOMI and MOMO — and with them a diary app and its games opened to fans across languages.",
       "Beside them, new apps are being lined up one by one — each will open its doors when it is ready.",
       "More than one person can carry alone, so the ideas I have held for twenty years come out one by one, together with my AI employees. Planning, drawing, writing code, shipping, fixing — we divide the work every day.",
       "The work of making it known I have given to the channels: on the global channels K-culture is rewritten in each country's language, and in Korea the name Danjjan Sallim looks after the home and its goods. Where content meets people and commerce meets daily life. And next comes the brand that carries this world's name."
@@ -159,7 +159,7 @@
       {
         "label": "HOW WE BUILD",
         "title": "Light to open, ready anywhere",
-        "body": "We build only what the work needs — light and fast. It opens straight in the browser with nothing to install, and carries on in sixteen languages."
+        "body": "We build only what the work needs — light and fast. It opens straight in the browser with nothing to install, and speaks to fans across languages."
       },
       {
         "label": "WHERE WE STAND",
