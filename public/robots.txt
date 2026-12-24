@@ -4,4 +4,4 @@ Disallow: /ko/admin/
 Disallow: /en/admin/
 Disallow: /admin
 
-Sitemap: https://ajakstudio-web.pages.dev/sitemap.xml
+Sitemap: https://ajakstudio.com/sitemap.xml

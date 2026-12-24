@@ -23,11 +23,11 @@ export const siteUrl = trimmed(process.env.NEXT_PUBLIC_SITE_URL).replace(/\/+$/,
 
 /**
  * The origin every absolute URL is built from. `.env.production` sets
- * `NEXT_PUBLIC_SITE_URL=https://ajakstudio-web.pages.dev`; this fallback means a build
+ * `NEXT_PUBLIC_SITE_URL=https://ajakstudio.com`; this fallback means a build
  * without the variable still emits the launch domain instead of `localhost`,
  * which used to leak into canonical, og:url and hreflang (audit B-2).
  */
-export const SITE_URL = siteUrl || "https://ajakstudio-web.pages.dev";
+export const SITE_URL = siteUrl || "https://ajakstudio.com";
 
 export const siteEnvironment = trimmed(process.env.NEXT_PUBLIC_SITE_ENV) || "development";
 
