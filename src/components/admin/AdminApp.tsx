@@ -86,7 +86,7 @@ function SignIn({ onSignedIn }: { onSignedIn: () => void }) {
       </div>
       <div className="flex flex-1 items-center justify-center px-5 py-16">
         <div className="w-full max-w-sm">
-          <p className="font-sans text-[0.625rem] uppercase tracking-[0.24em] text-brass">AjakStudio</p>
+          <p className="font-sans text-[0.625rem] uppercase tracking-[0.24em] text-brass">Ajak Studio</p>
           <h1 className="mt-3 font-serif text-[2rem] leading-tight text-ink">CONTROL CENTER</h1>
           <p className="mt-2 font-sans text-[0.75rem] leading-relaxed text-muted">
             비공개 관리자입니다. 로그인 뒤 `admin_users`에 활성 행이 있는 계정만 들어올 수 있습니다.
@@ -210,7 +210,7 @@ function AdminShell({ auth, onSignedOut }: { auth: AdminAuthState; onSignedOut: 
         <aside className="sticky top-0 hidden h-screen w-[264px] shrink-0 flex-col border-r border-line bg-paper lg:flex">
           <div className="border-b border-line px-5 py-5">
             <a href="/ko/" className="block">
-              <p className="font-sans text-[0.5625rem] uppercase tracking-[0.24em] text-brass">AjakStudio</p>
+              <p className="font-sans text-[0.5625rem] uppercase tracking-[0.24em] text-brass">Ajak Studio</p>
               <p className="mt-1 font-serif text-[1.375rem] leading-none text-ink">CONTROL CENTER</p>
             </a>
             <p className="mt-2 font-sans text-[0.5625rem] uppercase tracking-[0.14em] text-muted">

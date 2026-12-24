@@ -93,7 +93,7 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
 
                 {brand.email ? (
                   <a
-                    href={`mailto:${brand.email}?subject=AjakStudio`}
+                    href={`mailto:${brand.email}?subject=Ajak%20Studio`}
                     className="mt-10 inline-flex items-center gap-3 border border-ink px-6 py-3 font-sans text-[0.6875rem] uppercase tracking-[0.16em] text-ink transition-colors hover:bg-ink hover:text-paper"
                   >
                     {dict.contact.emailCta}

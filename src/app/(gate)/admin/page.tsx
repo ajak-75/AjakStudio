@@ -10,7 +10,7 @@ import { adminInExport } from "@/lib/env";
 export default function AdminGatePage() {
   return (
     <div>
-      <p style={{ letterSpacing: "0.24em", fontSize: "11px", textTransform: "uppercase" }}>AjakStudio</p>
+      <p style={{ letterSpacing: "0.24em", fontSize: "11px", textTransform: "uppercase" }}>Ajak Studio</p>
       <p style={{ marginTop: "1rem", fontSize: "1.25rem" }}>CONTROL CENTER</p>
 
       {adminInExport ? (

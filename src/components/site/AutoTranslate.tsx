@@ -35,7 +35,7 @@ const BASE_LANGS = ["ko", "en"];
 
 /** Brand marks, Korean culture terms and numerals that must never be rewritten. */
 const PROTECT = [
-  "AjakStudio",
+  "Ajak Studio",
   "Ajak Studio",
   "AjakStudioKFN",
   "SW Global",

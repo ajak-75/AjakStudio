@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "페이지를 찾을 수 없습니다 — AjakStudio",
+  title: "페이지를 찾을 수 없습니다 — Ajak Studio",
   robots: { index: false, follow: true },
 };
 
@@ -42,7 +42,7 @@ export default function NotFound() {
               color: "#8a6a3c",
             }}
           >
-            AjakStudio
+            Ajak Studio
           </p>
 
           <h1

@@ -119,9 +119,9 @@ export interface MenuItem {
 
 export const brand = {
   /** Editable from Control Center → 브랜드 설정 once Supabase is connected. */
-  name: "AjakStudio",
-  shortName: "AjakStudio",
-  monogram: "AjakStudio",
+  name: "Ajak Studio",
+  shortName: "Ajak Studio",
+  monogram: "Ajak Studio",
   /**
    * The operating company the studio belongs to. It is written in the footer
    * and on The About page only — the hero, the hojakdo plate and the founder's
@@ -136,8 +136,8 @@ export const brand = {
     logo: { src: "/brand/sw-global-logo.png", width: 840, height: 97 } as const,
     /** The one-line brand attribution, in each locale's own grammar. */
     attribution: {
-      ko: "AjakStudio는 SW Global이 운영하는 브랜드 스튜디오입니다.",
-      en: "AjakStudio is a brand studio operated by SW Global.",
+      ko: "Ajak Studio는 SW Global이 운영하는 브랜드 스튜디오입니다.",
+      en: "Ajak Studio is a brand studio operated by SW Global.",
     } satisfies Localized,
   },
   tagline: {
@@ -179,8 +179,8 @@ export const apps: readonly AppEntry[] = [
     group: "universe",
     tagline: { ko: "코미의 K-컬처 팬덤 다이어리", en: "KOMI's K-culture fandom diary" },
     summary: {
-      ko: "세계의 팬이 모이는 K-컬처 커뮤니티. 케미 매칭, 실시간 번역, 단청 스티커, 모모 샵을 한 앱에 담고 16개 언어로 엽니다.",
-      en: "A K-culture community for a worldwide fandom: Kemi matching, live translation, dancheong stickers and the MOMO shop in one app, in sixteen languages.",
+      ko: "세계의 팬이 모이는 K-컬처 커뮤니티. 케미 매칭, 실시간 번역, 단청 스티커, 모모 샵을 한 앱에 담았습니다.",
+      en: "A K-culture community for a worldwide fandom: Kemi matching, live translation, dancheong stickers and the MOMO shop in one app.",
     },
     category: "community",
     platform: "web",
@@ -407,7 +407,7 @@ export const channels: readonly ChannelEntry[] = [
   {
     id: "tiktok",
     platform: "TIKTOK",
-    account: "AjakStudio",
+    account: "Ajak Studio",
     handle: "@komi_0520",
     url: "https://www.tiktok.com/@komi_0520",
     scope: "global",
@@ -501,7 +501,7 @@ export const news: readonly NewsEntry[] = [
     date: "2026-11-20",
     title: {
       ko: "아작스튜디오, 공식 사이트를 열었습니다",
-      en: "AjakStudio opens its official site",
+      en: "Ajak Studio opens its official site",
     },
     excerpt: {
       ko: "흩어져 있던 앱과 게임, 국내외 채널을 한곳에서 만날 수 있도록 공식 사이트를 열었습니다. 코미와 모모의 세계가 이제 한 주소에서 시작됩니다.",

@@ -1,8 +1,8 @@
 {
   "meta": {
-    "siteName": "AjakStudio",
+    "siteName": "Ajak Studio",
     "tagline": "The studio where apps and channels from around the world gather in one place",
-    "description": "The KOMI & MOMO K-culture IP and games, global channels and Danjjan Sallim commerce — AjakStudio, the one studio where a scattered digital business is gathered."
+    "description": "The KOMI & MOMO K-culture IP and games, global channels and Danjjan Sallim commerce — Ajak Studio, the one studio where a scattered digital business is gathered."
   },
   "common": {
     "language": "Language",
@@ -41,7 +41,7 @@
       "and build one world",
       "with my own hands."
     ],
-    "lead": "There is a dream I have carried for a long time: a world where people in different countries laugh at the same stories, meet the same characters and share the same culture. The KOMI & MOMO K-culture diary and its games, and the media and commerce that carry it outward — planned, built and run with AjakStudio. Apps, games and global channels are already growing inside this world, one at a time.",
+    "lead": "There is a dream I have carried for a long time: a world where people in different countries laugh at the same stories, meet the same characters and share the same culture. The KOMI & MOMO K-culture diary and its games, and the media and commerce that carry it outward — planned, built and run with Ajak Studio. Apps, games and global channels are already growing inside this world, one at a time.",
     "primaryCta": "Explore the apps",
     "secondaryCta": "The studio story",
     "heroNote": "CREATOR-LED DIGITAL STUDIO — KOREA, SINCE 2026",
@@ -111,7 +111,7 @@
     "gamesNote": "The world of KOMI and MOMO widened into play. All of them open in the browser, with nothing to install.",
     "mediaLabel": "MEDIA",
     "mediaTitle": "Two stages, one editorial standard",
-    "mediaNote": "Danjjan Sallim and KFN write daily life and broadcast facts in Korean; KOMI's Unnie, AjakStudio and Ajak Lounge carry K-culture and jazz in local languages.",
+    "mediaNote": "Danjjan Sallim and KFN write daily life and broadcast facts in Korean; KOMI's Unnie, Ajak Studio and Ajak Lounge carry K-culture and jazz in local languages.",
     "domestic": "Korea · Danjjan Sallim & KFN",
     "domesticNote": "A cafe, two blogs, a creator shop and a smart store — home, goods and the things worth buying.",
     "global": "Overseas · Global",
@@ -125,7 +125,7 @@
   "about": {
     "eyebrow": "ABOUT",
     "title": "The person building a world",
-    "lead": "AjakStudio is a one-person digital studio that has started to build, by hand, a dream of connection it carried for a long time — a planner and a creator weaving characters, apps and channels into one worldview.",
+    "lead": "Ajak Studio is a one-person digital studio that has started to build, by hand, a dream of connection it carried for a long time — a planner and a creator weaving characters, apps and channels into one worldview.",
     "storyLabel": "THE STORY",
     "storyTitle": "The dream is old; now it is built every day",
     "story": [
@@ -164,7 +164,7 @@
       {
         "label": "WHERE WE STAND",
         "title": "Two tracks, one standard",
-        "body": "The KOMI & MOMO universe apps and games, new apps in development and the global channels — AjakStudio is where all of it meets in one place. Characters are the starting point, not the whole brand: this site is the vessel new services keep being born into."
+        "body": "The KOMI & MOMO universe apps and games, new apps in development and the global channels — Ajak Studio is where all of it meets in one place. Characters are the starting point, not the whole brand: this site is the vessel new services keep being born into."
       }
     ],
     "principlesLabel": "PRINCIPLES",
@@ -235,7 +235,7 @@
   "media": {
     "eyebrow": "MEDIA",
     "title": "Two stages, home and abroad",
-    "lead": "One piece of content is rewritten for each channel's language and grammar: Danjjan Sallim and KFN in Korea; KOMI's Unnie, AjakStudio and Ajak Lounge overseas.",
+    "lead": "One piece of content is rewritten for each channel's language and grammar: Danjjan Sallim and KFN in Korea; KOMI's Unnie, Ajak Studio and Ajak Lounge overseas.",
     "domesticLabel": "Korea · Danjjan Sallim & KFN",
     "domesticNote": "Life, saving, commerce and broadcast facts, written in Korean.",
     "globalLabel": "Overseas · Global",
@@ -287,7 +287,7 @@
     "global": "Overseas",
     "studio": "STUDIO",
     "showcase": "Ajak Showcase",
-    "legal": "© 2026 SW Global · AjakStudio. ALL RIGHTS RESERVED.",
+    "legal": "© 2026 SW Global · Ajak Studio. ALL RIGHTS RESERVED.",
     "builtLine": "KOREA — DESIGNED AND BUILT IN-HOUSE"
   },
   "status": {

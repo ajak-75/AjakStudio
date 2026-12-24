@@ -16,8 +16,8 @@ export const OG_IMAGE_WIDTH = 1200;
 export const OG_IMAGE_HEIGHT = 630;
 
 const OG_ALT: Record<Locale, string> = {
-  ko: "짙은 한지 위에 붉게 핀 동백꽃과 오른쪽 아래 붉은 낙관 — 아작 스튜디오",
-  en: "Red camellias on dark hanji paper with the studio’s red seal at the lower right — AjakStudio",
+  ko: "따뜻한 한지 위에 소나무와 까치, 웃는 민화 호랑이를 담은 호작도와 Ajak Studio 워드마크",
+  en: "Korean hojakdo folk art with pine branch, magpie and smiling tiger on warm hanji paper beside the Ajak Studio wordmark",
 };
 
 interface PageMetaInput {

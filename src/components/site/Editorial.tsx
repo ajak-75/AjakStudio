@@ -75,7 +75,7 @@ export function StatusTag({ status, label }: { status: string; label: string }) 
 }
 
 /** Brand marks that must survive every translation, ours or the browser's. */
-const BRAND_MARKS = ["AjakStudio", "SW Global"];
+const BRAND_MARKS = ["Ajak Studio", "SW Global"];
 
 /**
  * Renders a sentence with the brand marks wrapped in `notranslate`, so the

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "siteName": "AjakStudio",
+    "siteName": "Ajak Studio",
     "tagline": "세계의 앱과 채널이 한곳에 모이는 스튜디오",
     "description": "코미·모모의 K-컬처 IP와 게임, 글로벌 채널, 단짠살림의 국내 커머스까지 — 흩어져 있던 디지털 사업이 한곳에 모인 아작스튜디오."
   },
@@ -111,7 +111,7 @@
     "gamesNote": "코미와 모모의 세계를 게임으로 넓혔습니다. 모두 설치 없이 브라우저에서 열립니다.",
     "mediaLabel": "MEDIA",
     "mediaTitle": "두 개의 무대, 하나의 편집 기준",
-    "mediaNote": "국내는 단짠살림과 KFN이 생활과 방송 팩트를, 국외는 KOMI's Unnie·AjakStudio·Ajak Lounge가 K-컬처와 재즈 라운지를 맡습니다.",
+    "mediaNote": "국내는 단짠살림과 KFN이 생활과 방송 팩트를, 국외는 KOMI's Unnie·Ajak Studio·Ajak Lounge가 K-컬처와 재즈 라운지를 맡습니다.",
     "domestic": "국내 · 단짠살림 & KFN",
     "domesticNote": "카페·블로그 두 곳·크리에이터샵·스마트스토어로 살림과 물건을 전합니다.",
     "global": "국외 · 글로벌",
@@ -235,7 +235,7 @@
   "media": {
     "eyebrow": "MEDIA",
     "title": "국내와 국외, 두 개의 무대",
-    "lead": "같은 콘텐츠를 채널의 언어와 문법에 맞게 다시 씁니다. 국내는 단짠살림과 KFN, 국외는 KOMI's Unnie와 AjakStudio, 그리고 Ajak Lounge입니다.",
+    "lead": "같은 콘텐츠를 채널의 언어와 문법에 맞게 다시 씁니다. 국내는 단짠살림과 KFN, 국외는 KOMI's Unnie와 Ajak Studio, 그리고 Ajak Lounge입니다.",
     "domesticLabel": "국내 · 단짠살림 & KFN",
     "domesticNote": "생활·절약·커머스와 방송 팩트 콘텐츠를 한국어로 운영합니다.",
     "globalLabel": "국외 · 글로벌",
@@ -287,7 +287,7 @@
     "global": "국외",
     "studio": "STUDIO",
     "showcase": "아작 쇼케이스",
-    "legal": "© 2026 SW Global · AjakStudio. ALL RIGHTS RESERVED.",
+    "legal": "© 2026 SW Global · Ajak Studio. ALL RIGHTS RESERVED.",
     "builtLine": "KOREA — DESIGNED AND BUILT IN-HOUSE"
   },
   "status": {
