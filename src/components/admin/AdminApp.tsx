@@ -349,7 +349,7 @@ function AdminShell({ auth, onSignedOut }: { auth: AdminAuthState; onSignedOut: 
           <main className="px-4 py-6 sm:px-6 sm:py-8">{renderSection(section, navigate)}</main>
 
           <footer className="border-t border-line px-4 py-6 font-sans text-[0.625rem] leading-relaxed text-muted sm:px-6">
-            AJAKSTUDIO · CONTROL CENTER · {supabaseEnabled() ? "Supabase 연결됨" : "로컬 미리보기"} ·{" "}
+            AJAK STUDIO · CONTROL CENTER · {supabaseEnabled() ? "Supabase 연결됨" : "로컬 미리보기"} ·{" "}
             {formatEditorialDate(new Date().toISOString())} · 이 화면은 검색에 노출되지 않습니다 (noindex).
           </footer>
         </div>
