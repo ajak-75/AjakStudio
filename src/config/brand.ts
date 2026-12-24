@@ -185,7 +185,7 @@ export const apps: readonly AppEntry[] = [
     category: "community",
     platform: "web",
     status: "live",
-    url: "https://ajak-75.github.io/KOMI-Diary/",
+    url: "https://komi.ajakstudio.com/",
     repo: "https://github.com/ajak-75/KOMI-Diary",
     year: "2026",
   },

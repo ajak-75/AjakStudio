@@ -269,7 +269,7 @@ function seedProjects(): ProjectRecord[] {
       status: "live",
       phase: 31,
       target: "",
-      link: "https://ajak-75.github.io/KOMI-Diary/",
+      link: "https://komi.ajakstudio.com/",
       note: "케미·실시간 번역·단청 스티커·모모 샵.",
     },
     {
