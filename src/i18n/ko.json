@@ -68,8 +68,8 @@
         "label": "지금 바로 열리는 다이어리와 게임"
       },
       {
-        "value": "11 CHANNELS",
-        "label": "국내 5 · 글로벌 6"
+        "value": "13 CHANNELS",
+        "label": "국내 5 · 글로벌 8"
       },
       {
         "value": "2 CHARACTERS",
@@ -115,7 +115,7 @@
     "domestic": "국내 · 단짠살림 & KFN",
     "domesticNote": "카페·블로그 두 곳·크리에이터샵·스마트스토어로 살림과 물건을 전합니다.",
     "global": "국외 · 글로벌",
-    "globalNote": "인스타그램·스레드·틱톡·유튜브 두 채널·샤오홍슈, 여섯 채널이 각자의 언어로 다시 씁니다.",
+    "globalNote": "인스타그램·스레드·틱톡·유튜브 두 채널·샤오홍슈·X, 그리고 검로드 모모 샵 — 여덟 채널이 각자의 언어로 다시 씁니다.",
     "newsLabel": "NEWS",
     "contactLabel": "CONTACT",
     "contactTitle": "다음 프로젝트를 함께",
@@ -239,7 +239,7 @@
     "domesticLabel": "국내 · 단짠살림 & KFN",
     "domesticNote": "생활·절약·커머스와 방송 팩트 콘텐츠를 한국어로 운영합니다.",
     "globalLabel": "국외 · 글로벌",
-    "globalNote": "K-컬처와 K-라이프, 재즈 라운지를 인스타그램·스레드·틱톡·유튜브·샤오홍슈로 다시 씁니다.",
+    "globalNote": "K-컬처와 K-라이프, 재즈 라운지를 인스타그램·스레드·틱톡·유튜브·샤오홍슈·X로 다시 쓰고, 모모 샵(검로드)에서 디지털 굿즈로 이어 갑니다.",
     "tableHeaders": {
       "channel": "채널",
       "account": "계정",

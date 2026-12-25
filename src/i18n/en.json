@@ -68,8 +68,8 @@
         "label": "A diary and two games, open right now"
       },
       {
-        "value": "11 CHANNELS",
-        "label": "5 in Korea · 6 global"
+        "value": "13 CHANNELS",
+        "label": "5 in Korea · 8 global"
       },
       {
         "value": "2 CHARACTERS",
@@ -115,7 +115,7 @@
     "domestic": "Korea · Danjjan Sallim & KFN",
     "domesticNote": "A cafe, two blogs, a creator shop and a smart store — home, goods and the things worth buying.",
     "global": "Overseas · Global",
-    "globalNote": "Instagram, Threads, TikTok, two YouTube channels and Xiaohongshu — six channels, each in its own language.",
+    "globalNote": "Instagram, Threads, TikTok, two YouTube channels, Xiaohongshu and X — plus the MOMO Shop on Gumroad — eight channels, each in its own language.",
     "newsLabel": "NEWS",
     "contactLabel": "CONTACT",
     "contactTitle": "The next project, together",
@@ -239,7 +239,7 @@
     "domesticLabel": "Korea · Danjjan Sallim & KFN",
     "domesticNote": "Life, saving, commerce and broadcast facts, written in Korean.",
     "globalLabel": "Overseas · Global",
-    "globalNote": "K-culture, K-life and the jazz lounge, rewritten for Instagram, Threads, TikTok, YouTube and Xiaohongshu.",
+    "globalNote": "K-culture, K-life and the jazz lounge, rewritten for Instagram, Threads, TikTok, YouTube, Xiaohongshu and X — and carried into digital goods at the MOMO Shop on Gumroad.",
     "tableHeaders": {
       "channel": "Channel",
       "account": "Account",
