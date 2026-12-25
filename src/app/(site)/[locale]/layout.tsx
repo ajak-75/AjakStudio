@@ -64,6 +64,9 @@ export async function generateMetadata({
       template: `%s — ${brand.name}`,
     },
     applicationName: brand.name,
+    other: {
+      "naver-site-verification": "f28bb9d242f367f685f39171cc218cc11d15249a",
+    },
     icons: {
       icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
     },

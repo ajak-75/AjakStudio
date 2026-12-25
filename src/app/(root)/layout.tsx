@@ -32,6 +32,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <meta httpEquiv="refresh" content="0; url=/ko/" />
         </noscript>
         <link rel="canonical" href="/ko/" />
+        <meta name="naver-site-verification" content="f28bb9d242f367f685f39171cc218cc11d15249a" />
       </head>
       <body>{children}</body>
     </html>
