@@ -17,6 +17,7 @@ import {
   type LockedAppEntry,
 } from "@/config/brand";
 import { getDictionary, isLocale, type Locale } from "@/i18n";
+import { JsonLd, liveAppNodes } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 import { formatEditorialDate, localeHref } from "@/lib/utils";
 
@@ -56,6 +57,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
   return (
     <>
+      <JsonLd data={liveAppNodes(locale)} />
       <Hero locale={locale} dict={dict} />
 
       {/* Ajak Showcase — the artist's camellia sheet, the live shelf under the hero */}

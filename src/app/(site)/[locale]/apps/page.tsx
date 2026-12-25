@@ -10,6 +10,7 @@ import {
   type LockedAppEntry,
 } from "@/config/brand";
 import { getDictionary, isLocale, type Locale } from "@/i18n";
+import { JsonLd, liveAppNodes } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({
@@ -43,6 +44,7 @@ export default async function AppsPage({ params }: { params: Promise<{ locale: s
 
   return (
     <>
+      <JsonLd data={liveAppNodes(locale)} />
       <PageHeader eyebrow={dict.apps.eyebrow} title={dict.apps.title} lead={dict.apps.lead} />
 
       <section className="shell pb-section">

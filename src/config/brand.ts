@@ -301,9 +301,10 @@ export const games = [
 
 /**
  * External channels in two shelves — five at home in Korea under 단짠살림
- * and KFN, six abroad under KOMI's Unnie, AjakStudio and Ajak Lounge. A URL
- * appears only when it is documented in the project record; anything
- * unconfirmed stays `null` and renders as "확인 중".
+ * and KFN, eight abroad under KOMI's Unnie, AjakStudio and Ajak Lounge, plus
+ * X @KCulture75 and the Gumroad MOMO Shop. A URL appears only when it is
+ * documented in the project record; anything unconfirmed stays `null` and
+ * renders as "확인 중".
  */
 export const channels: readonly ChannelEntry[] = [
   /* ── 국내 · 단짠살림 & KFN ─────────────────────────────────────────── */
@@ -463,6 +464,32 @@ export const channels: readonly ChannelEntry[] = [
       ko: "외부 링크·유도 문구 없이 계정 성장용으로만 운영합니다.",
       en: "Kept free of outbound links and calls to action; used purely for account growth.",
     },
+  },
+  {
+    id: "x",
+    platform: "X",
+    account: "Ajak Studio",
+    handle: "@KCulture75",
+    url: "https://x.com/KCulture75",
+    scope: "global",
+    region: { ko: "글로벌", en: "Global" },
+    languages: ["ko", "en"],
+    field: { ko: "K-컬처 · 스튜디오 소식", en: "K-culture · studio news" },
+    status: "active",
+    verified: true,
+  },
+  {
+    id: "gumroad",
+    platform: "GUMROAD",
+    account: "MOMO Shop",
+    handle: "kulture75.gumroad.com",
+    url: "https://kulture75.gumroad.com",
+    scope: "global",
+    region: { ko: "글로벌", en: "Global" },
+    languages: ["en"],
+    field: { ko: "모모 샵 · 디지털 굿즈", en: "MOMO Shop · digital goods" },
+    status: "active",
+    verified: true,
   },
 ] as const;
 

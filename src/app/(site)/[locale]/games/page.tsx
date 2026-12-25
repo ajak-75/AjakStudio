@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { ArrowGlyph, PageHeader, StatusTag } from "@/components/site/Editorial";
 import { games } from "@/config/brand";
 import { getDictionary, isLocale, type Locale } from "@/i18n";
+import { JsonLd, liveGameNodes } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({
@@ -29,6 +30,7 @@ export default async function GamesPage({ params }: { params: Promise<{ locale: 
 
   return (
     <>
+      <JsonLd data={liveGameNodes(locale)} />
       <PageHeader eyebrow={dict.games.eyebrow} title={dict.games.title} lead={dict.games.lead} />
 
       <section className="shell pb-section">

@@ -7,6 +7,7 @@ import { Header } from "@/components/site/Header";
 import { brand } from "@/config/brand";
 import { getDictionary, isLocale, localeMeta, locales, type Locale } from "@/i18n";
 import { SITE_URL } from "@/lib/env";
+import { JsonLd, organizationSchema, websiteSchema } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 
 import "../../globals.css";
@@ -91,6 +92,7 @@ export default async function LocaleLayout({
       className={`${serifLatin.variable} ${serifKorean.variable} ${sans.variable}`}
     >
       <body className="flex min-h-screen flex-col bg-paper text-ink antialiased">
+        <JsonLd data={[organizationSchema(), websiteSchema()]} />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:bg-ink focus:px-4 focus:py-2 focus:text-[0.75rem] focus:uppercase focus:tracking-[0.16em] focus:text-paper"

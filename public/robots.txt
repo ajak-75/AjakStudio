@@ -1,4 +1,50 @@
+# Ajak Studio — https://ajakstudio.com
+# The public site is open to search engines and AI answer engines.
+# The Control Center (/ko/admin/, /en/admin/, /admin) stays closed to everyone.
+
 User-agent: *
+Allow: /
+Disallow: /ko/admin/
+Disallow: /en/admin/
+Disallow: /admin
+
+User-agent: Googlebot
+Allow: /
+Disallow: /ko/admin/
+Disallow: /en/admin/
+Disallow: /admin
+
+User-agent: GPTBot
+Allow: /
+Disallow: /ko/admin/
+Disallow: /en/admin/
+Disallow: /admin
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /ko/admin/
+Disallow: /en/admin/
+Disallow: /admin
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /ko/admin/
+Disallow: /en/admin/
+Disallow: /admin
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /ko/admin/
+Disallow: /en/admin/
+Disallow: /admin
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /ko/admin/
+Disallow: /en/admin/
+Disallow: /admin
+
+User-agent: Yeti
 Allow: /
 Disallow: /ko/admin/
 Disallow: /en/admin/
