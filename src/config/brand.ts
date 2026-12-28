@@ -221,6 +221,22 @@ export const apps: readonly AppEntry[] = [
     repo: "https://github.com/ajak-75/komi-momo-bubble-merge",
     year: "2026",
   },
+  {
+    id: "komi-momo-match",
+    name: "KOMI & MOMO MATCH",
+    group: "universe",
+    tagline: { ko: "네모 보석 타일을 맞추는 매치 3 퍼즐", en: "A match-3 puzzle with square jewel tiles" },
+    summary: {
+      ko: "코미와 모모의 네모 보석 타일을 밀거나 두 번 탭해 바꿔 3개 이상 맞추는 매치 3 퍼즐. 10개 스테이지와 60초 타임어택, 5가지 색 타일, 4개 일렬 단청꽃 줄폭탄·5개 일렬 왕관 코미·ㄱ·ㄴ·T자 왕관 커플(3×3 폭발) 특수 타일이 터집니다.",
+      en: "A match-3 puzzle where you slide or double-tap Komi and Momo's square jewel tiles to line up three or more. Ten stages plus a 60-second time attack, five tile colours, and special tiles: four in a row for a Dancheong flower line bomb, five for a Crown Komi, an L or T shape for a Crown Couple with a 3×3 blast.",
+    },
+    category: "game",
+    platform: "web",
+    status: "live",
+    url: "https://ajak-75.github.io/komi-match/",
+    repo: "https://github.com/ajak-75/ajak-75.github.io",
+    year: "2026",
+  },
 
   /* ── Group B · Locked until launch (icon · name · notice only) ───────── */
   {
@@ -273,7 +289,7 @@ export const apps: readonly AppEntry[] = [
   },
 ] as const;
 
-/** Games slate: the two live games — MOMO ADVENTURE RUN is locked until launch. */
+/** Games slate: the three live games — MOMO ADVENTURE RUN is locked until launch. */
 export const games = [
   {
     id: "komi-momo-pop",
@@ -295,6 +311,17 @@ export const games = [
     } satisfies Localized,
     status: "live",
     url: "https://ajak-75.github.io/komi-momo-bubble-merge/",
+    year: "2026",
+  },
+  {
+    id: "komi-momo-match",
+    name: "KOMI & MOMO MATCH",
+    tagline: {
+      ko: "네모 보석 타일을 맞추는 매치 3 퍼즐",
+      en: "A match-3 puzzle with square jewel tiles",
+    } satisfies Localized,
+    status: "live",
+    url: "https://ajak-75.github.io/komi-match/",
     year: "2026",
   },
 ] as const;

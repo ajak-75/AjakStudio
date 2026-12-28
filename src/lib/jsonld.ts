@@ -101,7 +101,7 @@ function liveItemSchema(app: LiveAppEntry, locale: Locale): JsonLdNode {
   };
 }
 
-/** The LIVE apps and games (KOMI-Diary, KOMI & MOMO POP, KOMI & MOMO BUBBLE SHOOTER). */
+/** The LIVE apps and games (KOMI-Diary, KOMI & MOMO POP, KOMI & MOMO BUBBLE SHOOTER, KOMI & MOMO MATCH). */
 export function liveAppNodes(locale: Locale): JsonLdNode[] {
   return apps.filter(isLiveApp).map((app) => liveItemSchema(app, locale));
 }

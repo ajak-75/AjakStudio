@@ -43,6 +43,7 @@ const PROTECT = [
   "KOMI-Diary",
   "KOMI & MOMO POP",
   "KOMI & MOMO BUBBLE SHOOTER",
+  "KOMI & MOMO MATCH",
   "MOMO ADVENTURE RUN",
   "HOJAKDO",
   "Danjjan Sallim",
