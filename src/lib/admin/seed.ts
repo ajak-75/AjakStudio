@@ -264,7 +264,7 @@ function seedProjects(): ProjectRecord[] {
       note: "촬영·보유 이미지 중 세로·가로 비율이 모두 살아나는 컷으로 시작.",
     },
     {
-      title: "KOMI-Diary",
+      title: "Ajak",
       goal: "세계 팬이 모이는 K-컬처 커뮤니티",
       status: "live",
       phase: 31,
@@ -324,10 +324,10 @@ function seedRepos(): RepoRecord[] {
     {
       name: "ajak-75/KOMI-Diary",
       url: "https://github.com/ajak-75/KOMI-Diary",
-      role: "KOMI-Diary — K-컬처 커뮤니티",
+      role: "Ajak — K-컬처 커뮤니티",
       visibility: "public",
       branch: "main",
-      note: "GitHub Pages /KOMI-Diary/ · 읽기 전용 링크",
+      note: "komi.ajakstudio.com · GitHub Pages 정적 배포 · 읽기 전용 링크",
     },
     {
       name: "ajak-75/ajak-75.github.io",

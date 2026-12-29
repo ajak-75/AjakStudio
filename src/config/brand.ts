@@ -175,9 +175,9 @@ export const apps: readonly AppEntry[] = [
   /* ── Group A · KOMI & MOMO Universe ─────────────────────────────────── */
   {
     id: "komi-diary",
-    name: "KOMI-Diary",
+    name: "Ajak",
     group: "universe",
-    tagline: { ko: "코미의 K-컬처 팬덤 다이어리", en: "KOMI's K-culture fandom diary" },
+    tagline: { ko: "K-컬처 커뮤니티 · 글로벌 팬덤 다이어리", en: "Global K-culture community diary" },
     summary: {
       ko: "세계의 팬이 모이는 K-컬처 커뮤니티. 케미 매칭, 실시간 번역, 단청 스티커, 모모 샵을 한 앱에 담았습니다.",
       en: "A K-culture community for a worldwide fandom: Kemi matching, live translation, dancheong stickers and the MOMO shop in one app.",
@@ -249,10 +249,10 @@ export const apps: readonly AppEntry[] = [
   },
   {
     id: "ajak",
-    name: "Ajak",
+    name: "단디",
     group: "independent",
     status: "locked",
-    icon: "/apps/ajak.png",
+    icon: "/apps/dandi.png",
     year: "2026",
   },
   {

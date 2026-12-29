@@ -26,7 +26,7 @@ const OG_LOGO = `${SITE_URL}/og/ajakstudio-1200x630.jpg`;
 /**
  * The studio's official profiles — every verified channel in brand.ts (domestic
  * and global, including X @KCulture75 and the Gumroad MOMO Shop), plus the
- * Ajak Showcase and the KOMI-Diary site. Used for Organization.sameAs.
+ * Ajak Showcase and the Ajak site (komi.ajakstudio.com). Used for Organization.sameAs.
  */
 export const officialProfiles: string[] = Array.from(
   new Set<string>([
@@ -101,7 +101,7 @@ function liveItemSchema(app: LiveAppEntry, locale: Locale): JsonLdNode {
   };
 }
 
-/** The LIVE apps and games (KOMI-Diary, KOMI & MOMO POP, KOMI & MOMO BUBBLE SHOOTER, KOMI & MOMO MATCH). */
+/** The LIVE apps and games (Ajak, KOMI & MOMO POP, KOMI & MOMO BUBBLE SHOOTER, KOMI & MOMO MATCH). */
 export function liveAppNodes(locale: Locale): JsonLdNode[] {
   return apps.filter(isLiveApp).map((app) => liveItemSchema(app, locale));
 }
