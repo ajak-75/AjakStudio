@@ -7,8 +7,10 @@ import { SITE_URL } from "@/lib/env";
 /**
  * `/sitemap.xml` for the static export.
  *
- * Only public pages are listed: the eight menu pages (HOME included), for both
- * locales — sixteen URLs. The Control Center is never listed and is not part
+ * Only public pages are listed: the four menu pages (home, apps & games,
+ * channels, studio) for both locales — eight URLs. The old games, k-culture,
+ * news and contact addresses are permanent redirects to `/apps/` and `/about/`,
+ * so they are not listed. The Control Center is never listed and is not part
  * of the production export at all.
  */
 
@@ -23,12 +25,8 @@ const DETAIL_PAGES: string[] = [];
 const PRIORITY: Record<string, number> = {
   "": 1,
   apps: 0.9,
-  games: 0.8,
-  "k-culture": 0.7,
-  about: 0.7,
-  media: 0.6,
-  news: 0.5,
-  contact: 0.6,
+  media: 0.7,
+  about: 0.8,
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {

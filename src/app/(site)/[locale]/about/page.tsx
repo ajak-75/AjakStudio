@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 
+import { CopyEmailButton } from "@/components/about/CopyEmailButton";
 import { ArrowGlyph, BrandText, PageHeader, SectionLabel } from "@/components/site/Editorial";
 import { OperatingCompanyMark } from "@/components/site/OperatingCompanyMark";
-import { appHref, apps, brand, isLiveApp, type LiveAppEntry } from "@/config/brand";
+import { brand, news } from "@/config/brand";
 import { getDictionary, isLocale, type Locale } from "@/i18n";
 import { pageMetadata } from "@/lib/seo";
-import { localeHref } from "@/lib/utils";
+import { formatEditorialDate } from "@/lib/utils";
 
 export async function generateMetadata({
   params,
@@ -24,15 +24,22 @@ export async function generateMetadata({
   });
 }
 
+/**
+ * `/ko/about/`, `/en/about/` — the studio page.
+ *
+ * The four-menu hub keeps its story, its craft and its inbox on one page:
+ * the story (01), how the studio works (02), the K-culture it makes (03),
+ * the principles (04), the studio notes (05, `#news`) and the direct inbox
+ * (06, `#contact`). The old `/news/` and `/contact/` addresses land on those
+ * anchors, and the old `/k-culture/` address lands on `#k-culture`.
+ */
 export default async function AboutPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale: raw } = await params;
   if (!isLocale(raw)) return null;
   const locale: Locale = raw;
   const dict = getDictionary(locale);
 
-  const universe = apps.filter(
-    (app): app is LiveAppEntry => app.group === "universe" && isLiveApp(app),
-  );
+  const publishedNews = news.filter((item) => item.status === "published");
 
   return (
     <>
@@ -43,8 +50,8 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
         note={<BrandText text={brand.parent.attribution[locale]} />}
       />
 
-      {/* Story ------------------------------------------------------------ */}
-      <section className="shell py-section">
+      {/* 01 · Story -------------------------------------------------------- */}
+      <section className="shell py-section-lg">
         <div className="grid-12 gap-y-8">
           <div className="col-span-12 md:col-span-3">
             <SectionLabel index="01">{dict.about.storyLabel}</SectionLabel>
@@ -53,14 +60,14 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
             <h2 className="max-w-[22ch] font-serif text-display-m leading-tight text-ink">
               {dict.about.storyTitle}
             </h2>
-            <div className="mt-8 space-y-5 border-t border-line pt-8">
+            <div className="mt-10 space-y-6 border-t border-line pt-8">
               {dict.about.story.map((paragraph, index) => (
                 <p
                   key={paragraph.slice(0, 24)}
                   className={
                     index === 0
-                      ? "max-w-measure font-serif text-[1.25rem] leading-[1.75] text-ink"
-                      : "max-w-measure font-sans text-[0.9375rem] leading-[1.9] text-graphite"
+                      ? "max-w-measure font-serif text-[1.375rem] leading-[1.75] text-ink"
+                      : "max-w-measure font-sans text-[1rem] leading-[1.95] text-graphite"
                   }
                 >
                   {paragraph}
@@ -71,116 +78,176 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
         </div>
       </section>
 
-      {/* Facts ------------------------------------------------------------ */}
+      {/* 02 · How we work -------------------------------------------------- */}
       <section className="border-y border-line bg-porcelain">
-        <div className="shell py-12 md:py-14">
-          <SectionLabel index="02">{dict.about.factsLabel}</SectionLabel>
-          {/*
-           * Three axes, not a tally: the two shelves of the studio sit side by
-           * side, and the channels that join Korea and the world take the full
-           * row beneath them.
-           */}
-          <dl className="mt-8 grid grid-cols-2 gap-x-6 gap-y-10">
-            {dict.about.facts.map((fact, index) => (
-              <div
-                key={fact.label}
-                className={
-                  index === 2
-                    ? "col-span-2 border-t border-line pt-8"
-                    : undefined
-                }
-              >
-                <dd className="font-serif text-[1.5rem] leading-tight text-ink">{fact.value}</dd>
-                <dt className="mt-2 font-sans text-[0.5625rem] uppercase tracking-[0.16em] text-muted">
-                  {fact.label}
-                </dt>
-              </div>
+        <div className="shell py-section-lg">
+          <SectionLabel index="02">{dict.about.workLabel}</SectionLabel>
+          <div className="mt-12 grid-12 gap-y-14">
+            {dict.about.blocks.map((block) => (
+              <article key={block.label} className="col-span-12 md:col-span-4">
+                <p className="font-sans text-[0.625rem] uppercase tracking-[0.18em] text-brass">
+                  {block.label}
+                </p>
+                <h3 className="mt-5 font-serif text-display-s text-ink">{block.title}</h3>
+                <p className="mt-4 font-sans text-[0.9375rem] leading-[1.9] text-graphite">
+                  {block.body}
+                </p>
+              </article>
             ))}
-          </dl>
-        </div>
-      </section>
-
-      {/* How we work ------------------------------------------------------ */}
-      <section className="shell py-section">
-        <div className="grid-12 gap-y-14">
-          {dict.about.blocks.map((block, index) => (
-            <article key={block.label} className="col-span-12 md:col-span-4">
-              <SectionLabel index={String(index + 3).padStart(2, "0")}>{block.label}</SectionLabel>
-              <h2 className="mt-6 font-serif text-display-s text-ink">{block.title}</h2>
-              <p className="mt-4 font-sans text-[0.875rem] leading-[1.8] text-graphite">{block.body}</p>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      {/* The universe, at a glance ---------------------------------------- */}
-      <section className="border-y border-line bg-porcelain">
-        <div className="shell py-section">
-          <div className="grid-12 items-end gap-y-6">
-            <div className="col-span-12 md:col-span-7">
-              <SectionLabel index="06">{dict.home.worldsLabel}</SectionLabel>
-              <h2 className="mt-6 font-serif text-display-m text-ink">{dict.home.worldsTitle}</h2>
-            </div>
-            <p className="col-span-12 max-w-measure-tight font-sans text-[0.8125rem] leading-relaxed text-muted md:col-span-4 md:col-start-9">
-              {dict.home.worldsNote}
-            </p>
-          </div>
-
-          <ul className="mt-10 border-t border-ink/80">
-            {universe.map((app) => {
-              const link = appHref(app, locale);
-              return (
-                <li key={app.id} className="border-b border-line">
-                  <Link
-                    href={link?.href ?? localeHref(locale, "apps")}
-                    {...(link?.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                    className="project-row group flex items-baseline justify-between gap-4 px-2 py-4 md:px-4"
-                  >
-                    <span className="font-serif text-[1.25rem] text-ink">{app.name}</span>
-                    <span className="flex items-center gap-3 font-sans text-[0.5625rem] uppercase tracking-[0.14em] text-muted">
-                      {app.tagline[locale]}
-                      <ArrowGlyph />
-                    </span>
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-
-          <div className="mt-8 flex justify-end">
-            <Link
-              href={localeHref(locale, "apps")}
-              className="link-rule inline-flex items-center gap-2 font-sans text-[0.6875rem] uppercase tracking-[0.16em]"
-            >
-              {dict.common.allApps}
-              <ArrowGlyph />
-            </Link>
           </div>
         </div>
       </section>
 
-      {/* Principles ------------------------------------------------------- */}
-      <section className="shell py-section">
-        <div className="grid-12 gap-y-10">
+      {/* 03 · K-Culture ---------------------------------------------------- */}
+      <section id="k-culture" className="anchor-offset shell py-section-lg">
+        <div className="grid-12 gap-y-8">
           <div className="col-span-12 md:col-span-3">
-            <SectionLabel index="07">{dict.about.principlesLabel}</SectionLabel>
+            <SectionLabel index="03">{dict.about.kCultureLabel}</SectionLabel>
           </div>
-          <ol className="col-span-12 md:col-span-8 md:col-start-5">
-            {dict.about.principles.map((principle, index) => (
-              <li
-                key={principle}
-                className="flex items-baseline gap-6 border-b border-line py-5 first:border-t first:border-line"
-              >
-                <span className="font-sans text-[0.625rem] tracking-[0.18em] text-brass">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <span className="font-serif text-[1.25rem] leading-snug text-ink">{principle}</span>
-              </li>
-            ))}
-          </ol>
+          <div className="col-span-12 md:col-span-8 md:col-start-5">
+            <h2 className="font-serif text-display-m text-ink">{dict.kCulture.title}</h2>
+            <p className="mt-5 max-w-measure font-sans text-[0.9375rem] leading-[1.9] text-graphite">
+              {dict.kCulture.lead}
+            </p>
+            <div className="mt-10 grid gap-10 border-t border-line pt-8 md:grid-cols-3 md:gap-8">
+              {dict.kCulture.pillars.map((pillar) => (
+                <div key={pillar.title}>
+                  <h3 className="font-serif text-[1.375rem] leading-snug text-ink">
+                    {pillar.title}
+                  </h3>
+                  <p className="mt-3 font-sans text-[0.875rem] leading-[1.85] text-graphite">
+                    {pillar.body}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
+      {/* 04 · Principles --------------------------------------------------- */}
+      <section className="border-y border-line bg-porcelain">
+        <div className="shell py-section-lg">
+          <div className="grid-12 gap-y-10">
+            <div className="col-span-12 md:col-span-3">
+              <SectionLabel index="04">{dict.about.principlesLabel}</SectionLabel>
+            </div>
+            <ol className="col-span-12 md:col-span-8 md:col-start-5">
+              {dict.about.principles.map((principle, index) => (
+                <li
+                  key={principle}
+                  className="flex items-baseline gap-6 border-b border-line py-5 first:border-t first:border-line"
+                >
+                  <span className="font-sans text-[0.625rem] tracking-[0.18em] text-brass">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <span className="font-serif text-[1.25rem] leading-snug text-ink">
+                    {principle}
+                  </span>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      {/* 05 · Studio notes (#news) ----------------------------------------- */}
+      <section id="news" className="anchor-offset shell py-section-lg">
+        <div className="grid-12 gap-y-8">
+          <div className="col-span-12 md:col-span-3">
+            <SectionLabel index="05">{dict.about.newsLabel}</SectionLabel>
+          </div>
+          <div className="col-span-12 md:col-span-8 md:col-start-5">
+            <h2 className="font-serif text-display-m text-ink">{dict.news.title}</h2>
+            <p className="mt-5 max-w-measure font-sans text-[0.875rem] leading-relaxed text-muted">
+              {dict.news.lead}
+            </p>
+            {publishedNews.length === 0 ? (
+              <p className="mt-10 font-sans text-[0.875rem] text-muted">{dict.news.empty}</p>
+            ) : (
+              <ul className="mt-10 border-t border-ink/80">
+                {publishedNews.map((item) => (
+                  <li key={item.id} className="border-b border-line py-8">
+                    <div className="flex items-baseline gap-5">
+                      <time
+                        dateTime={item.date}
+                        className="font-sans text-[0.625rem] tracking-[0.18em] text-muted"
+                      >
+                        {formatEditorialDate(item.date, locale)}
+                      </time>
+                      <span aria-hidden className="h-px flex-1 bg-line" />
+                    </div>
+                    <p className="mt-4 font-serif text-[1.5rem] leading-snug text-ink">
+                      {item.title[locale]}
+                    </p>
+                    <p className="mt-3 max-w-measure font-sans text-[0.9375rem] leading-[1.85] text-graphite">
+                      {item.excerpt[locale]}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        </div>
+      </section>
+
+      {/* 06 · Contact (#contact) ------------------------------------------- */}
+      <section id="contact" className="anchor-offset border-t border-line">
+        <div className="shell py-section-lg">
+          <div className="grid-12 gap-y-8">
+            <div className="col-span-12 md:col-span-3">
+              <SectionLabel index="06">{dict.about.contactLabel}</SectionLabel>
+            </div>
+            <div className="col-span-12 md:col-span-8 md:col-start-5">
+              <h2 className="font-serif text-display-m text-ink">{dict.about.contactTitle}</h2>
+              <p className="mt-5 max-w-measure font-sans text-[0.9375rem] leading-[1.9] text-graphite">
+                {dict.contact.directBody}
+              </p>
+
+              {brand.email ? (
+                <>
+                  <p className="mt-10 border-t border-line pt-8">
+                    <a
+                      href={`mailto:${brand.email}`}
+                      className="break-all font-serif text-[1.75rem] leading-tight text-ink underline decoration-brass decoration-1 underline-offset-4 transition-colors duration-300 hover:text-brass"
+                    >
+                      {brand.email}
+                    </a>
+                  </p>
+
+                  <div className="mt-8 flex flex-wrap items-center gap-4">
+                    <a
+                      href={`mailto:${brand.email}?subject=Ajak%20Studio`}
+                      className="inline-flex min-h-[2.75rem] items-center gap-3 border border-ink px-6 py-3 font-sans text-[0.6875rem] uppercase tracking-[0.16em] text-ink transition-colors duration-300 hover:bg-ink hover:text-paper"
+                    >
+                      {dict.contact.emailCta}
+                      <ArrowGlyph />
+                    </a>
+                    <CopyEmailButton
+                      email={brand.email}
+                      label={dict.about.copyEmail}
+                      copiedLabel={dict.about.copied}
+                      className="inline-flex min-h-[2.75rem] items-center gap-3 border border-line px-6 py-3 font-sans text-[0.6875rem] uppercase tracking-[0.16em] text-ink transition-colors duration-300 hover:border-ink"
+                    />
+                  </div>
+                </>
+              ) : (
+                <p className="mt-8 font-serif text-[1.375rem] leading-tight text-muted">
+                  {dict.common.emailPending}
+                </p>
+              )}
+
+              <p className="mt-10 border-t border-line pt-4 font-sans text-[0.75rem] leading-relaxed text-muted">
+                <span className="uppercase tracking-[0.16em]">{dict.contact.studioLabel}</span>
+                <span className="mx-2 text-line">/</span>
+                {dict.contact.studioNote}
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Closing ----------------------------------------------------------- */}
       <section className="border-t border-line bg-porcelain">
         <div className="shell grid-12 gap-y-6 py-section">
           <div className="col-span-12 md:col-span-4">

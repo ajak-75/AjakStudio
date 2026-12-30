@@ -33,9 +33,12 @@
 - NAVER Creator Shop — 단짠살림: https://cshop.naver.com/danjjan
 - NAVER SmartStore — 단짠살림: https://smartstore.naver.com/danjjansallim
 
-## Showcase
+## Site
 
-- All apps & games: https://ajakstudio.com/en/apps/ (한국어: https://ajakstudio.com/ko/apps/)
+- Home: https://ajakstudio.com/en/ (한국어: https://ajakstudio.com/ko/)
+- Apps & Games: https://ajakstudio.com/en/apps/ (한국어: https://ajakstudio.com/ko/apps/)
+- Channels: https://ajakstudio.com/en/media/ (한국어: https://ajakstudio.com/ko/media/)
+- Studio — story, notes and contact: https://ajakstudio.com/en/about/ (한국어: https://ajakstudio.com/ko/about/)
 
 ## Optional
 

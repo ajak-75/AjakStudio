@@ -39,6 +39,8 @@ const config: Config = {
       },
       spacing: {
         section: "var(--gdu-section-y)",
+        // The hub's calmer, roomier rhythm (about 1.5–2× the standard section).
+        "section-lg": "clamp(6.5rem, 12vw, 12rem)",
         gutter: "var(--gdu-gutter)",
       },
       maxWidth: {

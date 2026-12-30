@@ -20,19 +20,15 @@
     "planned": "Planned",
     "external": "Opens in a new tab",
     "emailPending": "Official contact address coming soon",
-    "allApps": "View all apps",
-    "allChannels": "View all channels",
+    "allApps": "View all apps & games",
+    "allChannels": "View channels",
     "backHome": "Back to home"
   },
   "nav": {
-    "home": "HOME",
-    "about": "ABOUT",
-    "apps": "OUR APPS",
-    "games": "GAMES",
-    "kCulture": "K-CULTURE",
-    "media": "MEDIA",
-    "news": "NEWS",
-    "contact": "CONTACT"
+    "home": "Home",
+    "apps": "Apps & Games",
+    "media": "Channels",
+    "about": "Studio"
   },
   "home": {
     "eyebrow": "AJAK STUDIO — INDEPENDENT DIGITAL STUDIO · KOREA",
@@ -46,18 +42,6 @@
     "secondaryCta": "The studio story",
     "heroNote": "CREATOR-LED DIGITAL STUDIO — KOREA, SINCE 2026",
     "scrollCue": "SCROLL — the three axes of this world",
-    "showcaseLabel": "LIVE SHOWCASE · REAL-TIME",
-    "showcaseTitle": "Ajak Showcase",
-    "showcaseNote": "Every live app and game in one place. When a new app or game opens, it lands here first.",
-    "showcaseCta": "Explore all apps & games",
-    "showcaseMeta": "AJAKSTUDIO.COM — ALWAYS CURRENT",
-    "showcaseArtAlt": "A camellia laid on dark hanji, with the Ajak Studio seal at the lower right",
-    "showcaseSealAlt": "The Ajak Studio seal, stamped in red",
-    "plate": {
-      "alt": "A magpie and a tiger, unframed — a Korean hojakdo painting reimagined in digital clay",
-      "title": "Magpie and Tiger",
-      "meta": "HOJAKDO · DIGITAL CLAY · 2026"
-    },
     "facts": [
       {
         "value": "MULTILINGUAL",
@@ -76,54 +60,33 @@
         "label": "KOMI & MOMO"
       }
     ],
-    "worldsLabel": "THE UNIVERSE",
-    "worldsTitle": "One world, three axes",
-    "worldsNote": "Characters and culture, apps that cross every language, and the channels that meet the world. Three axes turning into one digital universe.",
-    "worlds": [
-      {
-        "kicker": "CULTURE · K-CULTURE WORLDVIEW",
-        "title": "The KOMI & MOMO world",
-        "body": "A world where a long-haired chihuahua and her companion meet fans everywhere. One diary app and its games open across languages, while the colours of dancheong and minhwa return as stickers and goods.",
-        "meta": "CHARACTER · DIARY · GAMES"
-      },
-      {
-        "kicker": "APPS · IN DEVELOPMENT",
-        "title": "Apps opening next",
-        "body": "For now, the KOMI & MOMO diary and its games are the first to open their doors. Beside them, new apps are taking shape one by one — and this is where they will be introduced first when they are ready.",
-        "meta": "IN DEVELOPMENT · NEXT LAUNCH"
-      },
-      {
-        "kicker": "REACH · MEDIA & COMMERCE",
-        "title": "Channels that meet the world",
-        "body": "Global channels that keep us in touch with people beyond this world, and Korean channels that look after the home and its goods. Content meets the world; commerce meets daily life.",
-        "meta": "KR & GLOBAL · CHANNELS"
-      }
-    ],
-    "servicesLabel": "OUR APPS",
-    "servicesTitle": "Where worlds meet as one",
-    "servicesNote": "Start with the KOMI & MOMO K-culture diary and its games. New apps will open here one by one when they are ready — all of them in the browser, with nothing to install.",
-    "groupUniverse": "GROUP A — KOMI & MOMO UNIVERSE",
-    "groupUniverseNote": "The character IP, carried into a diary app and its games.",
-    "groupIndependent": "GROUP B — IN DEVELOPMENT",
-    "groupIndependentNote": "Next launches are on the way.",
-    "gamesLabel": "GAMES",
-    "gamesTitle": "Games you can play right now",
-    "gamesNote": "The world of KOMI and MOMO widened into play. All of them open in the browser, with nothing to install.",
-    "mediaLabel": "MEDIA",
-    "mediaTitle": "Two stages, one editorial standard",
-    "mediaNote": "Danjjan Sallim and KFN write daily life and broadcast facts in Korean; KOMI's Unnie, Ajak Studio and Ajak Lounge carry K-culture and jazz in local languages.",
+    "plate": {
+      "alt": "A magpie and a tiger, unframed — a Korean hojakdo painting reimagined in digital clay",
+      "title": "Magpie and Tiger",
+      "meta": "HOJAKDO · DIGITAL CLAY · 2026"
+    },
+    "showcaseLabel": "LIVE SHOWCASE · REAL-TIME",
+    "showcaseTitle": "Ajak Showcase",
+    "showcaseNote": "Every live app and game in one place. When a new app or game opens, it lands here first.",
+    "showcaseCta": "Explore all apps & games",
+    "showcaseArtAlt": "A camellia laid on dark hanji, with the Ajak Studio seal at the lower right",
+    "appsLabel": "APPS & GAMES",
+    "appsTitle": "Four apps and games",
+    "openApp": "Open",
+    "connectLine": "Apps and games build the world; channels and the studio carry it out into the world.",
+    "channelsLabel": "CHANNELS",
+    "channelsTitle": "Thirteen channels, two stages",
+    "channelsNote": "Daily life and broadcast at home, K-culture and jazz abroad — each written in its own language.",
+    "channelsCta": "View channels",
     "domestic": "Korea · Danjjan Sallim & KFN",
-    "domesticNote": "A cafe, two blogs, a creator shop and a smart store — home, goods and the things worth buying.",
     "global": "Overseas · Global",
-    "globalNote": "Instagram, Threads, TikTok, two YouTube channels, Xiaohongshu and X — plus the MOMO Shop on Gumroad — eight channels, each in its own language.",
-    "newsLabel": "NEWS",
-    "contactLabel": "CONTACT",
-    "contactTitle": "The next project, together",
-    "contactBody": "We welcome enquiries about KOMI & MOMO character licensing, brand collaborations and global K-culture content production. We usually reply within two business days.",
-    "contactCta": "Go to contact"
+    "studioLabel": "STUDIO",
+    "studioTitle": "The next project, together",
+    "studioNote": "We welcome proposals for new apps and collaborations — write to us below.",
+    "studioCta": "Studio · Contact"
   },
   "about": {
-    "eyebrow": "ABOUT",
+    "eyebrow": "STUDIO",
     "title": "The person building a world",
     "lead": "Ajak Studio is a one-person digital studio that has started to build, by hand, a dream of connection it carried for a long time — a planner and a creator weaving characters, apps and channels into one worldview.",
     "storyLabel": "THE STORY",
@@ -173,12 +136,20 @@
       "Light and fast, opening with nothing to install.",
       "The same experience, whatever the language.",
       "Keep improving after launch, guided by how people respond."
-    ]
+    ],
+    "workLabel": "HOW WE WORK",
+    "kCultureLabel": "K-CULTURE",
+    "newsLabel": "NEWS",
+    "newsTitle": "Studio notes",
+    "contactLabel": "CONTACT",
+    "contactTitle": "If there is something to build together",
+    "copyEmail": "Copy email address",
+    "copied": "Copied"
   },
   "apps": {
-    "eyebrow": "OUR APPS",
-    "title": "The apps",
-    "lead": "The apps and games of the KOMI & MOMO universe, and the apps still in development. Each is built and run on its own; this site introduces and links them.",
+    "eyebrow": "APPS & GAMES",
+    "title": "Apps & Games",
+    "lead": "Four apps and games live now — and six more in development.",
     "labels": {
       "platform": "Platform",
       "category": "Category",
@@ -194,10 +165,10 @@
       "web": "Web app"
     },
     "groupUniverse": "GROUP A · KOMI & MOMO UNIVERSE",
-    "groupUniverseNote": "The character IP — a diary app and its games, all opening in the browser.",
+    "groupUniverseNote": "Tap an icon to open the app right away.",
     "groupIndependent": "GROUP B · IN DEVELOPMENT",
     "groupIndependentNote": "For now, just the icon and the name.",
-    "note": "Every app opens directly in the browser.",
+    "note": "Each app is built and run on its own; this site introduces and links them.",
     "lockedNote": [
       "In development.",
       "Stay tuned for the next launch."
@@ -233,8 +204,8 @@
     "appsNote": "The KOMI & MOMO universe diary and games carry Korean texture in their own languages."
   },
   "media": {
-    "eyebrow": "MEDIA",
-    "title": "Two stages, home and abroad",
+    "eyebrow": "CHANNELS",
+    "title": "Channels",
     "lead": "One piece of content is rewritten for each channel's language and grammar: Danjjan Sallim and KFN in Korea; KOMI's Unnie, Ajak Studio and Ajak Lounge overseas.",
     "domesticLabel": "Korea · Danjjan Sallim & KFN",
     "domesticNote": "Life, saving, commerce and broadcast facts, written in Korean.",

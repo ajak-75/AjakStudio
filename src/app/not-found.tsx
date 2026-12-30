@@ -84,10 +84,13 @@ export default function NotFound() {
               홈
             </a>
             <a href="/ko/apps/" style={{ color: "#14140f", borderBottom: "1px solid currentColor", paddingBottom: "0.15em", textDecoration: "none" }}>
-              앱 둘러보기
+              앱 & 게임
             </a>
-            <a href="/ko/contact/" style={{ color: "#14140f", borderBottom: "1px solid currentColor", paddingBottom: "0.15em", textDecoration: "none" }}>
-              문의
+            <a href="/ko/media/" style={{ color: "#14140f", borderBottom: "1px solid currentColor", paddingBottom: "0.15em", textDecoration: "none" }}>
+              채널
+            </a>
+            <a href="/ko/about/" style={{ color: "#14140f", borderBottom: "1px solid currentColor", paddingBottom: "0.15em", textDecoration: "none" }}>
+              스튜디오
             </a>
           </nav>
 

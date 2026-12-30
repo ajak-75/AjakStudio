@@ -48,8 +48,11 @@ export default async function AppsPage({ params }: { params: Promise<{ locale: s
       <PageHeader eyebrow={dict.apps.eyebrow} title={dict.apps.title} lead={dict.apps.lead} />
 
       <section className="shell pb-section">
-        {/* Group A — live apps ------------------------------------------- */}
-        <div className="mb-16 last:mb-0">
+        {/*
+         * Group A — live apps & games. The old /games/ URL lands here at
+         * #games, so the anchor sits on this whole shelf.
+         */}
+        <div id="games" className="anchor-offset">
           <div className="flex flex-wrap items-baseline justify-between gap-3 border-b border-ink/80 pb-3">
             <SectionLabel className="flex-1">{dict.apps.groupUniverse}</SectionLabel>
           </div>
@@ -57,55 +60,81 @@ export default async function AppsPage({ params }: { params: Promise<{ locale: s
             {dict.apps.groupUniverseNote}
           </p>
 
-          <div className="mt-6 grid-12 gap-y-14">
+          <div className="mt-2">
             {liveApps.map((app, index) => {
               const link = appHref(app, locale);
 
               return (
-                <article key={app.id} className="col-span-12">
-                  <div className="grid-12 gap-y-8 border-t border-line pt-8">
-                    <div className="col-span-12 md:col-span-6">
-                      <div className="flex items-baseline gap-4">
-                        <span className="font-sans text-[0.625rem] tracking-[0.18em] text-brass">
-                          {String(index + 1).padStart(2, "0")}
-                        </span>
-                        <StatusTag status={app.status} label={dict.status[app.status]} />
+                <article key={app.id} className="border-b border-line py-10 md:py-14">
+                  <div className="grid-12 items-center gap-y-7">
+                    <div className="col-span-12 md:col-span-7">
+                      <div className="flex items-center gap-5 md:gap-7">
+                        {link ? (
+                          <a
+                            href={link.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`${app.name} — ${dict.apps.labels.open}`}
+                            className="shrink-0 transition-transform duration-300 ease-editorial hover:-translate-y-0.5 focus-visible:-translate-y-0.5"
+                          >
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                            <img
+                              src={app.icon}
+                              alt=""
+                              width={88}
+                              height={88}
+                              loading={index === 0 ? "eager" : "lazy"}
+                              decoding="async"
+                              className="h-[4.5rem] w-[4.5rem] md:h-[5.5rem] md:w-[5.5rem]"
+                            />
+                          </a>
+                        ) : (
+                          /* eslint-disable-next-line @next/next/no-img-element */
+                          <img
+                            src={app.icon}
+                            alt=""
+                            width={88}
+                            height={88}
+                            decoding="async"
+                            className="h-[4.5rem] w-[4.5rem] shrink-0 md:h-[5.5rem] md:w-[5.5rem]"
+                          />
+                        )}
+
+                        <div className="min-w-0">
+                          <div className="flex items-baseline gap-4">
+                            <span className="font-sans text-[0.625rem] tracking-[0.18em] text-brass">
+                              {String(index + 1).padStart(2, "0")}
+                            </span>
+                            <StatusTag status={app.status} label={dict.status[app.status]} />
+                          </div>
+                          <h2 className="mt-3 font-serif text-display-s text-ink">
+                            {app.name}
+                          </h2>
+                        </div>
                       </div>
-                      <h2 className="mt-5 font-serif text-display-m text-ink">{app.name}</h2>
-                      <p className="mt-3 font-sans text-[0.9375rem] text-graphite">{app.tagline[locale]}</p>
                     </div>
 
-                    <div className="col-span-12 md:col-span-5 md:col-start-8">
-                      <p className="font-sans text-[0.875rem] leading-[1.8] text-graphite">
+                    <div className="col-span-12 md:col-span-5">
+                      <p className="font-sans text-[0.875rem] leading-[1.85] text-graphite">
                         {app.summary[locale]}
                       </p>
 
-                      <dl className="mt-8 space-y-2 border-t border-line pt-4 font-sans text-[0.75rem]">
-                        <div className="flex justify-between gap-4">
-                          <dt className="uppercase tracking-[0.14em] text-muted">{dict.apps.labels.platform}</dt>
-                          <dd className="text-ink">{dict.apps.platforms[app.platform]}</dd>
-                        </div>
-                        <div className="flex justify-between gap-4">
-                          <dt className="uppercase tracking-[0.14em] text-muted">{dict.apps.labels.category}</dt>
-                          <dd className="text-ink">{dict.apps.categories[app.category]}</dd>
-                        </div>
-                        <div className="flex justify-between gap-4">
-                          <dt className="uppercase tracking-[0.14em] text-muted">{dict.apps.labels.status}</dt>
-                          <dd className="text-ink">{dict.status[app.status]}</dd>
-                        </div>
-                      </dl>
-
-                      {link ? (
-                        <a
-                          href={link.href}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="link-rule mt-8 inline-flex items-center gap-2 font-sans text-[0.6875rem] uppercase tracking-[0.16em]"
-                        >
-                          {dict.apps.labels.open}
-                          <ArrowGlyph />
-                        </a>
-                      ) : null}
+                      <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-5">
+                        <p className="font-sans text-[0.75rem] text-muted">
+                          {dict.apps.platforms[app.platform]} · {dict.apps.categories[app.category]}
+                        </p>
+                        {link ? (
+                          <a
+                            href={link.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex min-h-[2.75rem] items-center gap-2.5 border border-ink px-5 py-3 font-sans text-[0.6875rem] uppercase tracking-[0.16em] text-ink transition-colors duration-300 hover:bg-ink hover:text-paper"
+                          >
+                            {dict.apps.labels.open}
+                            <ArrowGlyph />
+                          </a>
+                        ) : null}
+                      </div>
                     </div>
                   </div>
                 </article>
@@ -115,7 +144,7 @@ export default async function AppsPage({ params }: { params: Promise<{ locale: s
         </div>
 
         {/* Group B — locked apps: icon, name and the two-line notice only -- */}
-        <div>
+        <div className="mt-24 md:mt-32">
           <div className="flex flex-wrap items-baseline justify-between gap-3 border-b border-ink/80 pb-3">
             <SectionLabel className="flex-1">{dict.apps.groupIndependent}</SectionLabel>
           </div>

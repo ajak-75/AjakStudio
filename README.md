@@ -3,11 +3,11 @@
 글로벌 디지털 사업 통합 플랫폼 — 공식 홈페이지와 비공개 관리자(Control Center)를 하나의 저장소에서 운영합니다.
 Next.js 15 (정적 export) · TypeScript · Tailwind CSS · Supabase Free · Cloudflare Pages Free · **운영비 0원**.
 
-- 공개 사이트: 8개 메뉴 (HOME · ABOUT · OUR APPS · GAMES · K-CULTURE · MEDIA · NEWS · CONTACT), 한국어/영어, 방문 언어 12종 자동 번역
+- 공개 사이트: 4개 메뉴 (홈 · 앱 & 게임 · 채널 · 스튜디오), 한국어/영어, 방문 언어 12종 자동 번역. 옛 주소(`/games/`·`/k-culture/`·`/news/`·`/contact/`)는 `/apps/`·`/about/`의 앵커로 301 리다이렉트합니다.
 - 비공개 관리자: **`/ko/admin/`** · 15개 메뉴 + Hero Studio (4단계 완료) — 운영 안내는 [docs/CONTROL_CENTER.md](./docs/CONTROL_CENTER.md).
   프로덕션 정적 export에는 포함하지 않습니다(공개 URL에 내부 수치가 노출되지 않도록). 로컬은 `npm run dev`, 잠금 배포는 `NEXT_PUBLIC_ENABLE_ADMIN=1`.
 - 기본 히어로 아트워크: `까치 호랑이 클린본` (보관용 `일월오봉도 클린본`), Hero Studio에서 게시하면 즉시 교체
-- 라이브 앱·게임 3종(`KOMI-Diary`, `KOMI & MOMO POP`, `KOMI & MOMO BUBBLE SHOOTER`)은 **수정하지 않고 링크만** 연결합니다.
+- 라이브 앱·게임 4종(`Ajak`, `KOMI & MOMO POP`, `KOMI & MOMO BUBBLE SHOOTER`, `KOMI & MOMO MATCH`)은 **수정하지 않고 링크와 공식 아이콘만** 연결합니다(`public/apps/*.png`).
 - 제작 중인 앱 6종(`MOMO ADVENTURE RUN`, `Ajak`, `K-Sajoo`, `ABI`, `SnapRate`, `Kiddo Gallery`)은 12/24 런칭 전까지 아이콘·이름·`제작 중입니다. / 다음 런칭을 기대해 주세요.` 안내만 표시하고 설명·링크는 두지 않습니다.
 
 ---

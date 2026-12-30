@@ -47,6 +47,12 @@ export interface LiveAppEntry extends AppEntryBase {
    */
   detail?: string;
   repo: string | null;
+  /**
+   * The app's own official icon under /public/apps — the same artwork the live
+   * app ships as its app icon (256×256 PNG, transparent, trimmed to the same
+   * optical size as the locked icons). Copied, never redrawn.
+   */
+  icon: string;
 }
 
 /**
@@ -107,7 +113,7 @@ export interface NewsEntry {
   status: "published" | "draft";
 }
 
-export type MenuId = "home" | "about" | "apps" | "games" | "kCulture" | "media" | "news" | "contact";
+export type MenuId = "home" | "apps" | "media" | "about";
 
 export interface MenuItem {
   id: MenuId;
@@ -154,13 +160,9 @@ export const brand = {
 
 export const menus: readonly MenuItem[] = [
   { id: "home", labelKey: "home", path: "" },
-  { id: "about", labelKey: "about", path: "about" },
   { id: "apps", labelKey: "apps", path: "apps" },
-  { id: "games", labelKey: "games", path: "games" },
-  { id: "kCulture", labelKey: "kCulture", path: "k-culture" },
   { id: "media", labelKey: "media", path: "media" },
-  { id: "news", labelKey: "news", path: "news" },
-  { id: "contact", labelKey: "contact", path: "contact" },
+  { id: "about", labelKey: "about", path: "about" },
 ] as const;
 
 /**
@@ -177,64 +179,80 @@ export const apps: readonly AppEntry[] = [
     id: "komi-diary",
     name: "Ajak",
     group: "universe",
-    tagline: { ko: "K-컬처 커뮤니티 · 글로벌 팬덤 다이어리", en: "Global K-culture community diary" },
+    tagline: {
+      ko: "세계의 K-컬처 팬이 함께 나누고 기록하는 커뮤니티 다이어리",
+      en: "A global K-culture diary where fans share and keep their days",
+    },
     summary: {
-      ko: "세계의 팬이 모이는 K-컬처 커뮤니티. 케미 매칭, 실시간 번역, 단청 스티커, 모모 샵을 한 앱에 담았습니다.",
-      en: "A K-culture community for a worldwide fandom: Kemi matching, live translation, dancheong stickers and the MOMO shop in one app.",
+      ko: "K-컬처 팬들과 케미 매칭으로 친구를 찾고, 실시간 번역으로 언어 장벽 없이 대화하며, 단청 스티커로 일상을 꾸미는 다이어리. 모모 샵까지 한 앱에서 이어집니다.",
+      en: "Find your people through kemi matching, talk across languages with live translation and decorate your days with dancheong stickers — the MOMO shop continues in the same app.",
     },
     category: "community",
     platform: "web",
     status: "live",
     url: "https://komi.ajakstudio.com/",
     repo: "https://github.com/ajak-75/KOMI-Diary",
+    icon: "/apps/ajak.png",
     year: "2026",
   },
   {
     id: "komi-momo-pop",
     name: "KOMI & MOMO POP",
     group: "universe",
-    tagline: { ko: "한붓그리기 팡! 스테이지 퍼즐", en: "One-stroke link & pop stage puzzle" },
+    tagline: {
+      ko: "같은 구슬을 한붓으로 이어 터뜨리는 스테이지 퍼즐",
+      en: "Link matching beads in one stroke and pop them",
+    },
     summary: {
-      ko: "같은 코미·모모 유리 구슬을 3개 이상 한붓으로 이어 터뜨리는 퍼즐. 7개 이상 이으면 황금 폭탄이 터지고, 별·코인·도감을 모으며 스테이지를 깨 나갑니다.",
-      en: "Link three or more matching Komi & Momo glass beads in one stroke to pop them. Connect seven or more for a golden bomb, and clear stages while collecting stars, coins and your album.",
+      ko: "같은 색 코미·모모 유리 구슬을 3개 이상 한붓으로 이어 터뜨립니다. 7개 이상을 잇는 순간 황금 폭탄이 터지고, 별과 코인을 모으며 스테이지를 깨 나갑니다.",
+      en: "Connect three or more matching KOMI & MOMO glass beads in one stroke to pop them — link seven or more and a golden bomb goes off. Collect stars and coins as you clear each stage.",
     },
     category: "game",
     platform: "web",
     status: "live",
     url: "https://ajak-75.github.io/komi-pop/",
     repo: "https://github.com/ajak-75/ajak-75.github.io",
+    icon: "/apps/komi-pop.png",
     year: "2026",
   },
   {
     id: "komi-momo-bubble-merge",
     name: "KOMI & MOMO BUBBLE SHOOTER",
     group: "universe",
-    tagline: { ko: "손가락으로 조준해 터뜨리는 버블슈터", en: "Aim-and-shoot Komi & Momo bubble puzzle" },
+    tagline: {
+      ko: "손가락으로 조준해 같은 색 버블을 맞히는 슈팅 퍼즐",
+      en: "Aim and shoot matching bubbles in a shooter puzzle",
+    },
     summary: {
-      ko: "손가락으로 각도를 겨냥해 버블을 쏘아 올리고, 같은 색 코미·모모 버블을 3개 이상 맞춰 터뜨리는 슈팅 퍼즐. 벽 반사와 구슬 교체를 활용해 콤보를 이어 갑니다.",
-      en: "Aim with your finger and shoot bubbles upward to match three or more of the same color. Use wall bounces and bubble swaps to keep your combo going.",
+      ko: "손가락으로 각도를 겨냥해 버블을 쏘아 올리고, 같은 색 코미·모모 버블을 3개 이상 맞춰 터뜨립니다. 벽 반사와 구슬 교체를 활용해 콤보를 이어 가세요.",
+      en: "Aim with your finger and shoot upward to match three or more bubbles of one colour. Use wall bounces and bubble swaps to keep the combo going.",
     },
     category: "game",
     platform: "web",
     status: "live",
     url: "https://ajak-75.github.io/komi-momo-bubble-merge/",
     repo: "https://github.com/ajak-75/komi-momo-bubble-merge",
+    icon: "/apps/bubble-shooter.png",
     year: "2026",
   },
   {
     id: "komi-momo-match",
     name: "KOMI & MOMO MATCH",
     group: "universe",
-    tagline: { ko: "네모 보석 타일을 맞추는 매치 3 퍼즐", en: "A match-3 puzzle with square jewel tiles" },
+    tagline: {
+      ko: "네모 보석 타일을 밀어 세 개 이상 맞추는 매치 3 퍼즐",
+      en: "Slide square jewel tiles to line up three or more",
+    },
     summary: {
-      ko: "코미와 모모의 네모 보석 타일을 밀거나 두 번 탭해 바꿔 3개 이상 맞추는 매치 3 퍼즐. 10개 스테이지와 60초 타임어택, 5가지 색 타일, 4개 일렬 단청꽃 줄폭탄·5개 일렬 왕관 코미·ㄱ·ㄴ·T자 왕관 커플(3×3 폭발) 특수 타일이 터집니다.",
-      en: "A match-3 puzzle where you slide or double-tap Komi and Momo's square jewel tiles to line up three or more. Ten stages plus a 60-second time attack, five tile colours, and special tiles: four in a row for a Dancheong flower line bomb, five for a Crown Komi, an L or T shape for a Crown Couple with a 3×3 blast.",
+      ko: "10개 스테이지와 60초 타임어택에서 코미와 모모의 네모 보석 타일을 밀거나 두 번 탭해 3개 이상 맞춥니다. 4개면 단청꽃 줄폭탄, 5개면 왕관 코미, ㄱ·ㄴ·T자면 3×3 왕관 커플이 터집니다.",
+      en: "Across ten stages and a 60-second time attack, slide or double-tap KOMI & MOMO's square jewel tiles to line up three or more. Four in a row fires a Dancheong flower, five crowns a Komi, and an L or T calls a 3×3 Crown Couple blast.",
     },
     category: "game",
     platform: "web",
     status: "live",
     url: "https://ajak-75.github.io/komi-match/",
     repo: "https://github.com/ajak-75/ajak-75.github.io",
+    icon: "/apps/komi-match.png",
     year: "2026",
   },
 
@@ -285,43 +303,6 @@ export const apps: readonly AppEntry[] = [
     group: "independent",
     status: "locked",
     icon: "/apps/kiddo-gallery.png",
-    year: "2026",
-  },
-] as const;
-
-/** Games slate: the three live games — MOMO ADVENTURE RUN is locked until launch. */
-export const games = [
-  {
-    id: "komi-momo-pop",
-    name: "KOMI & MOMO POP",
-    tagline: {
-      ko: "한붓그리기 팡! 스테이지 퍼즐",
-      en: "One-stroke link & pop stage puzzle",
-    } satisfies Localized,
-    status: "live",
-    url: "https://ajak-75.github.io/komi-pop/",
-    year: "2026",
-  },
-  {
-    id: "komi-momo-bubble-merge",
-    name: "KOMI & MOMO BUBBLE SHOOTER",
-    tagline: {
-      ko: "손가락으로 조준해 터뜨리는 버블슈터",
-      en: "Aim-and-shoot Komi & Momo bubble puzzle",
-    } satisfies Localized,
-    status: "live",
-    url: "https://ajak-75.github.io/komi-momo-bubble-merge/",
-    year: "2026",
-  },
-  {
-    id: "komi-momo-match",
-    name: "KOMI & MOMO MATCH",
-    tagline: {
-      ko: "네모 보석 타일을 맞추는 매치 3 퍼즐",
-      en: "A match-3 puzzle with square jewel tiles",
-    } satisfies Localized,
-    status: "live",
-    url: "https://ajak-75.github.io/komi-match/",
     year: "2026",
   },
 ] as const;

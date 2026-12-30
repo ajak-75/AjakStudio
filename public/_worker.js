@@ -1,16 +1,21 @@
 /**
  * Cloudflare Pages advanced-mode worker (`_worker.js`).
  *
- * Two jobs:
+ * Three jobs:
  *
  * 1. Whatever is asked of the bare apex `/`, answer with a 301 to the Korean
  *    home `/ko/`. The exported `/` page is a JavaScript redirect stub with no
  *    readable content, so a crawler that does not run scripts sees an empty
  *    page; a permanent redirect sends it straight to a real page. ONLY the
  *    exact path `/` is answered here — `/ko/`, `/en/`, static files, `_next/*`,
- *    `llms.txt`, `sitemap.xml` and `robots.txt` all fall through untouched.
+ *    `llms.txt`, `sitemap.txt` and `robots.txt` all fall through untouched.
  *
- * 2. Keep the removed ABI introduction pages from coming back. The
+ * 2. Send the old eight-menu addresses to their home in the four-menu hub:
+ *    `/games/` → `/apps/#games`, `/k-culture/` → `/about/#k-culture`,
+ *    `/news/` → `/about/#news`, `/contact/` → `/about/#contact` (ko and en).
+ *    Bookmarks, search results and old shared links keep working with a 301.
+ *
+ * 3. Keep the removed ABI introduction pages from coming back. The
  *    `/ko/apps/abi/` · `/en/apps/abi/` pages were deleted before the 12/24
  *    launch, but Cloudflare Pages keeps a per-data-center "asset retention" copy
  *    of a removed file for up to seven days and offers no self-service purge for
@@ -20,6 +25,15 @@
  * Every other request goes straight to the static assets.
  */
 const REMOVED = /^\/(?:ko|en)\/apps\/abi(?:\/.*)?$/;
+
+/** Old menu path → the location inside the four-menu hub. */
+const LEGACY = {
+  games: "apps/#games",
+  "k-culture": "about/#k-culture",
+  news: "about/#news",
+  contact: "about/#contact",
+};
+const LEGACY_PATH = /^\/(?:(ko|en)\/)?(games|k-culture|news|contact)\/?$/;
 
 function notFoundResponse(assetResponse) {
   const headers = new Headers();
@@ -42,6 +56,17 @@ export default {
       return new Response(null, {
         status: 301,
         headers: { location: target.toString(), "cache-control": "public, max-age=3600" },
+      });
+    }
+
+    const legacy = url.pathname.match(LEGACY_PATH);
+    if (legacy) {
+      const locale = legacy[1] || "ko";
+      const [pathPart, hash] = LEGACY[legacy[2]].split("#");
+      const location = `/${locale}/${pathPart}${url.search}#${hash}`;
+      return new Response(null, {
+        status: 301,
+        headers: { location, "cache-control": "public, max-age=3600" },
       });
     }
 

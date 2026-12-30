@@ -76,6 +76,7 @@ function liveItemSchema(app: LiveAppEntry, locale: Locale): JsonLdNode {
     "@id": `${siteRoot}#${app.id}`,
     name: app.name,
     url: app.url,
+    image: `${SITE_URL}${app.icon}`,
     description: `${app.tagline[locale]} — ${app.summary[locale]}`,
     publisher: { "@id": ORGANIZATION_ID },
   };

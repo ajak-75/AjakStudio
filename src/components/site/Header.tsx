@@ -71,7 +71,7 @@ export function Header({ locale, dict }: HeaderProps) {
           </span>
         </Link>
 
-        <nav aria-label={dict.common.menu} className="hidden xl:block">
+        <nav aria-label={dict.common.menu} className="hidden lg:block">
           <ul className="flex items-center gap-6 xl:gap-7">
             {menus.map((item) => {
               const active = isActive(item.path);
@@ -126,7 +126,7 @@ export function Header({ locale, dict }: HeaderProps) {
           <button
             type="button"
             onClick={() => setOpen(true)}
-            className="flex items-center gap-3 py-2 font-sans text-[0.6875rem] uppercase tracking-[0.16em] text-ink xl:hidden"
+            className="flex items-center gap-3 py-2 font-sans text-[0.6875rem] uppercase tracking-[0.16em] text-ink lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
           >
@@ -144,7 +144,7 @@ export function Header({ locale, dict }: HeaderProps) {
       <div
         id="mobile-menu"
         className={cn(
-          "fixed inset-0 z-50 bg-paper transition-opacity duration-500 ease-editorial xl:hidden",
+          "fixed inset-0 z-50 bg-paper transition-opacity duration-500 ease-editorial lg:hidden",
           open ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0",
         )}
         aria-hidden={!open}
