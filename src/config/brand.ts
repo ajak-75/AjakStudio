@@ -378,7 +378,7 @@ export const channels: readonly ChannelEntry[] = [
     region: { ko: "대한민국", en: "Korea" },
     languages: ["ko"],
     field: { ko: "생활 · 주방 상품", en: "Home & kitchen goods" },
-    status: "active",
+    status: "paused",
     verified: true,
   },
 

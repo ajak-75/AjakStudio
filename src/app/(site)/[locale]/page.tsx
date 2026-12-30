@@ -41,6 +41,10 @@ const liveApps = apps.filter(
 /** Two-digit editorial index (`05`, `08`). */
 const twoDigit = (count: number) => String(count).padStart(2, "0");
 
+/** The one outlined ink button shared by the section-closing links (01, 02, 03). */
+const inkButton =
+  "inline-flex min-h-[2.75rem] items-center gap-3 border border-ink px-6 py-3 font-sans text-[0.6875rem] uppercase tracking-[0.16em] text-ink transition-colors duration-300 hover:bg-ink hover:text-paper";
+
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale: raw } = await params;
   if (!isLocale(raw)) return null;
@@ -186,7 +190,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         <div className="mt-10 flex justify-end md:mt-12">
           <Link
             href={localeHref(locale, "apps")}
-            className="link-rule inline-flex items-center gap-2 font-sans text-[0.75rem] uppercase tracking-[0.16em] text-ink"
+            className={inkButton}
           >
             {dict.common.allApps}
             <ArrowGlyph />
@@ -228,13 +232,15 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                 </div>
               </dl>
 
-              <Link
-                href={localeHref(locale, "media")}
-                className="link-rule mt-10 inline-flex items-center gap-2 font-sans text-[0.75rem] uppercase tracking-[0.16em] text-ink"
-              >
-                {dict.home.channelsCta}
-                <ArrowGlyph />
-              </Link>
+              <div className="mt-10">
+                <Link
+                  href={localeHref(locale, "media")}
+                  className={inkButton}
+                >
+                  {dict.home.channelsCta}
+                  <ArrowGlyph />
+                </Link>
+              </div>
             </div>
 
             <div className="col-span-12 md:col-span-5 md:col-start-8">
@@ -258,7 +264,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               <div className="mt-8">
                 <Link
                   href={localeHref(locale, "about")}
-                  className="inline-flex min-h-[2.75rem] items-center gap-3 border border-ink px-6 py-3 font-sans text-[0.6875rem] uppercase tracking-[0.16em] text-ink transition-colors duration-300 hover:bg-ink hover:text-paper"
+                  className={inkButton}
                 >
                   {dict.home.studioCta}
                   <ArrowGlyph />

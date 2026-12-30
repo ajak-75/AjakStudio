@@ -57,7 +57,7 @@ const statusStyles: Record<string, string> = {
   preparing: "text-muted",
   planned: "text-muted",
   archived: "text-muted",
-  paused: "text-muted",
+  paused: "text-ink",
 };
 
 export function StatusTag({ status, label }: { status: string; label: string }) {
