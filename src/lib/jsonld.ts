@@ -1,6 +1,6 @@
 import { createElement } from "react";
 
-import { apps, brand, channels, showcase, type LiveAppEntry } from "@/config/brand";
+import { apps, brand, channels, type LiveAppEntry } from "@/config/brand";
 import { isLiveApp } from "@/config/brand";
 import type { Locale } from "@/i18n";
 import { SITE_URL } from "@/lib/env";
@@ -25,15 +25,14 @@ const OG_LOGO = `${SITE_URL}/og/ajakstudio-1200x630-v2.jpg`;
 
 /**
  * The studio's official profiles — every verified channel in brand.ts (domestic
- * and global, including X @KCulture75 and the Gumroad MOMO Shop), plus the
- * Ajak Showcase and the Ajak site (komi.ajakstudio.com). Used for Organization.sameAs.
+ * and global, including X @KCulture75 and the Gumroad MOMO Shop) and the Ajak
+ * site (komi.ajakstudio.com). Used for Organization.sameAs.
  */
 export const officialProfiles: string[] = Array.from(
   new Set<string>([
     ...channels
       .filter((channel) => channel.verified && channel.url)
       .map((channel) => channel.url as string),
-    showcase.url,
     "https://komi.ajakstudio.com/",
   ]),
 );

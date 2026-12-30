@@ -105,20 +105,18 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                 <p className="showcase-note">{dict.home.showcaseNote}</p>
               </div>
               <div className="showcase-actions">
-                <a
-                  href={showcase.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  href={localeHref(locale, showcase.path)}
                   className="showcase-cta group"
                 >
                   {dict.home.showcaseCta}
                   <span
                     aria-hidden
-                    className="showcase-cta-arrow transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                    className="showcase-cta-arrow transition-transform duration-300 group-hover:translate-x-0.5"
                   >
-                    ↗
+                    →
                   </span>
-                </a>
+                </Link>
               </div>
             </div>
           </div>

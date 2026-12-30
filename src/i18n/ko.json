@@ -48,9 +48,9 @@
     "scrollCue": "SCROLL — 이 세계를 이루는 세 개의 축",
     "showcaseLabel": "LIVE SHOWCASE · REAL-TIME",
     "showcaseTitle": "아작 쇼케이스",
-    "showcaseNote": "새로 만든 앱과 게임이 가장 먼저 올라오는 실시간 공간입니다. 이 홈페이지에 아직 반영되지 않은 최신 앱도 여기서 바로 열어 볼 수 있습니다.",
-    "showcaseCta": "쇼케이스 바로 열기",
-    "showcaseMeta": "AJAK-75.GITHUB.IO — 항상 최신",
+    "showcaseNote": "지금 운영 중인 앱과 게임을 한곳에서 모두 볼 수 있습니다. 새 앱과 게임이 문을 열면 이곳에서 가장 먼저 소개합니다.",
+    "showcaseCta": "전체 앱·게임 보기",
+    "showcaseMeta": "AJAKSTUDIO.COM — 항상 최신",
     "showcaseArtAlt": "짙은 한지 위에 놓인 동백꽃 — 오른쪽 아래 아작 스튜디오 낙관",
     "showcaseSealAlt": "아작 스튜디오 — 붉은 낙관 도장",
     "plate": {
@@ -286,7 +286,7 @@
     "domestic": "국내",
     "global": "국외",
     "studio": "STUDIO",
-    "showcase": "아작 쇼케이스",
+    "showcase": "전체 앱·게임 보기",
     "legal": "© 2026 SW Global · Ajak Studio. ALL RIGHTS RESERVED.",
     "builtLine": "KOREA — DESIGNED AND BUILT IN-HOUSE"
   },

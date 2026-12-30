@@ -100,14 +100,12 @@ export function Footer({ locale, dict }: FooterProps) {
                 </li>
               ) : null}
               <li>
-                <a
-                  href={showcase.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  href={localeHref(locale, showcase.path)}
                   className="transition-colors hover:text-ink"
                 >
                   {dict.footer.showcase}
-                </a>
+                </Link>
               </li>
             </ul>
           </div>

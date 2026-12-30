@@ -48,9 +48,9 @@
     "scrollCue": "SCROLL — the three axes of this world",
     "showcaseLabel": "LIVE SHOWCASE · REAL-TIME",
     "showcaseTitle": "Ajak Showcase",
-    "showcaseNote": "The live space where every new app and game lands first. Anything this site has not caught up with yet can be opened there right away.",
-    "showcaseCta": "Open the showcase",
-    "showcaseMeta": "AJAK-75.GITHUB.IO — ALWAYS CURRENT",
+    "showcaseNote": "Every live app and game in one place. When a new app or game opens, it lands here first.",
+    "showcaseCta": "Explore all apps & games",
+    "showcaseMeta": "AJAKSTUDIO.COM — ALWAYS CURRENT",
     "showcaseArtAlt": "A camellia laid on dark hanji, with the Ajak Studio seal at the lower right",
     "showcaseSealAlt": "The Ajak Studio seal, stamped in red",
     "plate": {
@@ -286,7 +286,7 @@
     "domestic": "Korea",
     "global": "Overseas",
     "studio": "STUDIO",
-    "showcase": "Ajak Showcase",
+    "showcase": "All apps & games",
     "legal": "© 2026 SW Global · Ajak Studio. ALL RIGHTS RESERVED.",
     "builtLine": "KOREA — DESIGNED AND BUILT IN-HOUSE"
   },

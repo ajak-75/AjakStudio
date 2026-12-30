@@ -524,14 +524,13 @@ export const channels: readonly ChannelEntry[] = [
 export const domesticChannels = channels.filter((channel) => channel.scope === "domestic");
 export const globalChannels = channels.filter((channel) => channel.scope === "global");
 
-/** The GitHub showcase is not a social channel; the footer and About carry it. */
+/** The showcase now lives inside the hub at /<locale>/apps/ (the old GitHub root redirects here). */
 export const showcase = {
   name: "아작 쇼케이스",
-  handle: "ajak-75.github.io",
-  url: "https://ajak-75.github.io/",
+  path: "apps",
   note: {
-    ko: "아작 쇼케이스 — 새 앱과 게임이 가장 먼저 올라오는 실시간 공간입니다.",
-    en: "Ajak Showcase — the live space where new apps and games land first.",
+    ko: "아작 쇼케이스 — 지금 운영 중인 앱과 게임을 한곳에 모았습니다.",
+    en: "Ajak Showcase — every live app and game in one place.",
   } satisfies Localized,
 };
 
