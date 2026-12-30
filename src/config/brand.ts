@@ -180,11 +180,11 @@ export const apps: readonly AppEntry[] = [
     name: "Ajak",
     group: "universe",
     tagline: {
-      ko: "세계의 K-컬처 팬이 함께 나누고 기록하는 커뮤니티 다이어리",
-      en: "A global K-culture diary where fans share and keep their days",
+      ko: "세계의 K-컬처 팬이 함께 나누고 기록하는 커뮤니티",
+      en: "A global K-culture community where fans share and keep their days",
     },
     summary: {
-      ko: "K-컬처 팬들과 케미 매칭으로 친구를 찾고, 실시간 번역으로 언어 장벽 없이 대화하며, 단청 스티커로 일상을 꾸미는 다이어리. 모모 샵까지 한 앱에서 이어집니다.",
+      ko: "K-컬처 팬들과 케미 매칭으로 친구를 찾고, 실시간 번역으로 언어 장벽 없이 대화하며, 단청 스티커로 일상을 꾸미는 커뮤니티. 모모 샵까지 한 앱에서 이어집니다.",
       en: "Find your people through kemi matching, talk across languages with live translation and decorate your days with dancheong stickers — the MOMO shop continues in the same app.",
     },
     category: "community",

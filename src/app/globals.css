@@ -685,3 +685,43 @@
     scroll-margin-top: calc(var(--gdu-header-h) + 1.5rem);
   }
 }
+
+/* ==========================================================================
+   /apps/ — the white showroom.
+
+   Only the apps & games page turns the paper pure white: the hanji texture
+   is switched off and the surfaces, hairlines and ink step to their white
+   values, while the home, about and media pages keep the hanji sheet exactly
+   as it was. The page wrapper carries `data-surface="white"` in the static
+   HTML, so `html:has(...)` flips every token (body, header, footer, section
+   rules) before first paint — no flash. `html[data-surface-path="white"]` is the
+   same switch set from the Header's pathname effect for engines without
+   :has(). The brass accent is untouched.
+   ========================================================================== */
+html:has([data-surface="white"]),
+html[data-surface-path="white"] {
+  --gdu-paper: #ffffff;
+  --gdu-hanji: #f7f7f5;
+  --gdu-porcelain: #fafafa;
+  --gdu-ink: #111110;
+  --gdu-graphite: #4a4a45;
+  --gdu-muted: #767670;
+  --gdu-line: #eaeae6;
+  --gdu-texture: none;
+}
+
+html:has([data-surface="white"]) body,
+html[data-surface-path="white"] body {
+  background-color: #ffffff;
+  background-image: none;
+}
+
+/* Live app icons: a soft lift so the 3D icons sit clearly on white. */
+[data-surface="white"] article img {
+  filter: drop-shadow(0 6px 14px rgba(17, 17, 16, 0.08));
+}
+
+/* Locked app icons: the same lift, a touch lighter so the list stays calm. */
+[data-surface="white"] ul li img {
+  filter: drop-shadow(0 4px 10px rgba(17, 17, 16, 0.06));
+}

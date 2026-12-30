@@ -19,6 +19,19 @@ export function Header({ locale, dict }: HeaderProps) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
 
+  // /apps/ is the one white surface on the site. The page marks itself with
+  // `data-surface="white"` and globals.css flips the tokens through
+  // `html:has(...)`; this mirrors the same flag on <html> (as
+  // `data-surface-path`) for browsers without :has(), and clears it as soon
+  // as the visitor leaves the page.
+  const whiteSurface = /^\/(ko|en)\/apps\/?$/.test(pathname ?? "");
+
+  useEffect(() => {
+    const root = document.documentElement;
+    if (whiteSurface) root.dataset.surfacePath = "white";
+    else delete root.dataset.surfacePath;
+  }, [whiteSurface]);
+
   // Close the panel on route change and lock the page behind it.
   useEffect(() => {
     setOpen(false);

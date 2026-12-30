@@ -43,7 +43,7 @@ export default async function AppsPage({ params }: { params: Promise<{ locale: s
   );
 
   return (
-    <>
+    <div data-surface="white">
       <JsonLd data={liveAppNodes(locale)} />
       <PageHeader eyebrow={dict.apps.eyebrow} title={dict.apps.title} lead={dict.apps.lead} />
 
@@ -188,6 +188,6 @@ export default async function AppsPage({ params }: { params: Promise<{ locale: s
           {dict.apps.note}
         </p>
       </section>
-    </>
+    </div>
   );
 }
