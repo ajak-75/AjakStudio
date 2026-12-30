@@ -144,7 +144,7 @@ export default async function AppsPage({ params }: { params: Promise<{ locale: s
         </div>
 
         {/* Group B — locked apps: icon, name and the two-line notice only -- */}
-        <div className="mt-24 md:mt-32">
+        <div id="locked" className="anchor-offset mt-24 md:mt-32">
           <div className="flex flex-wrap items-baseline justify-between gap-3 border-b border-ink/80 pb-3">
             <SectionLabel className="flex-1">{dict.apps.groupIndependent}</SectionLabel>
           </div>

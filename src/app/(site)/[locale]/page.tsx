@@ -102,7 +102,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               </div>
               <div className="showcase-actions">
                 <Link
-                  href={localeHref(locale, showcase.path)}
+                  href={`${localeHref(locale, showcase.path)}#locked`}
                   className="showcase-cta group"
                 >
                   {dict.home.showcaseCta}
