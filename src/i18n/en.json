@@ -37,7 +37,7 @@
       "and build one world",
       "with my own hands."
     ],
-    "lead": "There is a dream I have carried for a long time: a world where people in different countries laugh at the same stories, meet the same characters and share the same culture. The KOMI & MOMO K-culture diary and its games, and the media and commerce that carry it outward — planned, built and run with Ajak Studio. Apps, games and global channels are already growing inside this world, one at a time.",
+    "lead": "There is a dream I have carried for a long time: a world where people in different countries laugh at the same stories, meet the same characters and share the same culture. The KOMI & MOMO K-culture community and its games, and the media and commerce that carry it outward — planned, built and run with Ajak Studio. Apps, games and global channels are already growing inside this world, one at a time.",
     "primaryCta": "Explore the apps",
     "secondaryCta": "The studio story",
     "heroNote": "CREATOR-LED DIGITAL STUDIO — KOREA, SINCE 2026",
@@ -49,7 +49,7 @@
       },
       {
         "value": "4 APPS & GAMES",
-        "label": "A diary and three games, open right now"
+        "label": "A community and three games, open right now"
       },
       {
         "value": "13 CHANNELS",
@@ -92,11 +92,10 @@
     "storyLabel": "THE STORY",
     "storyTitle": "The dream is old; now it is built every day",
     "story": [
-      "The world I carried for twenty years — in 2026, I began bringing it into reality.",
-      "MOMO, my beloved long-haired chihuahua, became the motif for two characters, KOMI and MOMO — and with them a diary app and its games opened to fans across languages.",
-      "Beside them, new apps are being lined up one by one — each will open its doors when it is ready.",
-      "More than one person can carry alone, so the ideas I have held for twenty years come out one by one, together with my AI employees. Planning, drawing, writing code, shipping, fixing — we divide the work every day.",
-      "The work of making it known I have given to the channels: on the global channels K-culture is rewritten in each country's language, and in Korea the name Danjjan Sallim looks after the home and its goods. Where content meets people and commerce meets daily life. And next comes the brand that carries this world's name."
+      "The dream of connection I carried for twenty years — in 2026, I began bringing it into reality.",
+      "Inspired by MOMO, my beloved long-haired chihuahua, I created KOMI and MOMO — and now run the K-culture community Ajak, its games, and the digital goods shop MOMO Shop across languages.",
+      "It is more than one person can carry alone, so I share the work every day with the AI employees I built.",
+      "Characters are only the starting point; next comes the brand that carries this world's name."
     ],
     "factsLabel": "AT A GLANCE",
     "facts": [
@@ -115,27 +114,27 @@
     ],
     "blocks": [
       {
-        "label": "WHAT WE DO",
-        "title": "From Planning to Operations, One Founder & AI Team",
-        "body": "One founder and the AI employees they built move as a single team. From product planning and brand design to web engineering, content production, and channel operations, we build directly without outsourcing and refine every week from real user response."
+        "label": "ONE TEAM",
+        "title": "From planning to operations, one team",
+        "body": "From planning and design to engineering, launch, and iteration, we work directly without outsourcing and refine every week from real response."
       },
       {
-        "label": "HOW WE BUILD",
-        "title": "Light to open, ready anywhere",
-        "body": "We build only what the work needs — light and fast. It opens straight in the browser with nothing to install, and speaks to fans across languages."
+        "label": "MOMO SHOP & CHANNELS",
+        "title": "Connected through content and goods",
+        "body": "On our global channels we share K-culture in each country's language, extending it into digital goods at the MOMO Shop."
       },
       {
-        "label": "WHERE WE STAND",
-        "title": "Two tracks, one standard",
-        "body": "The KOMI & MOMO universe apps and games, new apps in development and the global channels — Ajak Studio is where all of it meets in one place. Characters are the starting point, not the whole brand: this site is the vessel new services keep being born into."
+        "label": "PLATFORM",
+        "title": "A vessel for new services",
+        "body": "KOMI & MOMO apps and games, plus new apps in development — gathering our scattered work in one place so it keeps growing."
       }
     ],
     "principlesLabel": "PRINCIPLES",
     "principles": [
-      "Build only what people actually use.",
+      "Build what people actually use.",
       "Light and fast, opening with nothing to install.",
       "The same experience, whatever the language.",
-      "Keep improving after launch, guided by how people respond."
+      "Keep improving after launch, guided by real response."
     ],
     "workLabel": "HOW WE WORK",
     "kCultureLabel": "K-CULTURE",
@@ -184,24 +183,24 @@
   "kCulture": {
     "eyebrow": "K-CULTURE",
     "title": "Korean texture, in the world's languages",
-    "lead": "Dancheong, minhwa and hanji — Korean materials translated into forms a global audience can read. No difficult terms, only the reader's own language.",
+    "lead": "The colors and textures of Korea — dancheong, minhwa, and hanji — carried into today's apps and digital goods.",
     "pillarsLabel": "THREE PILLARS",
     "pillars": [
       {
         "title": "KOMI — Character",
-        "body": "A long-haired chihuahua who loves Korea introduces K-beauty, K-food, K-golf and K-places."
+        "body": "A long-haired chihuahua sharing K-beauty, K-food, K-golf, and K-places."
       },
       {
         "title": "GAMES — Play",
-        "body": "The KOMI & MOMO diary and games bring Korean texture to the screen as play."
+        "body": "Games opened straight in the browser, with nothing to install."
       },
       {
         "title": "PATTERN — Motif",
-        "body": "The colours and patterns of dancheong and minhwa return as stickers, backdrops and goods."
+        "body": "Stickers, wallpapers, and goods shaped by the colors and patterns of dancheong and minhwa."
       }
     ],
     "appsLabel": "The apps that carry this world",
-    "appsNote": "The KOMI & MOMO universe diary and games carry Korean texture in their own languages."
+    "appsNote": "The KOMI & MOMO universe community and games carry Korean texture in their own languages."
   },
   "media": {
     "eyebrow": "CHANNELS",
