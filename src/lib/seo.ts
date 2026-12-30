@@ -10,8 +10,8 @@ import { SITE_URL } from "@/lib/env";
  * can never ship `localhost` into canonical, OG or hreflang tags.
  */
 
-/** The one share card every page falls back to: 1200×630, the camellia sheet. */
-export const OG_IMAGE_PATH = "/og/ajakstudio-1200x630.jpg";
+/** The one share card every page falls back to: 1200×630, the hojakdo hanji sheet (v2, 2026-12-30). */
+export const OG_IMAGE_PATH = "/og/ajakstudio-1200x630-v2.jpg";
 export const OG_IMAGE_WIDTH = 1200;
 export const OG_IMAGE_HEIGHT = 630;
 

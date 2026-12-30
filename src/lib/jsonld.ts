@@ -21,7 +21,7 @@ export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
 
 const siteRoot = `${SITE_URL}/`;
-const OG_LOGO = `${SITE_URL}/og/ajakstudio-1200x630.jpg`;
+const OG_LOGO = `${SITE_URL}/og/ajakstudio-1200x630-v2.jpg`;
 
 /**
  * The studio's official profiles — every verified channel in brand.ts (domestic
