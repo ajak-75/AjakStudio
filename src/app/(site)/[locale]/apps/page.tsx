@@ -119,7 +119,7 @@ export default async function AppsPage({ params }: { params: Promise<{ locale: s
                         {app.summary[locale]}
                       </p>
 
-                      <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-5">
+                      <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
                         <p className="font-sans text-[0.75rem] text-muted">
                           {dict.apps.platforms[app.platform]} · {dict.apps.categories[app.category]}
                         </p>
